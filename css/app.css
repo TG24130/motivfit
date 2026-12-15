@@ -118,3 +118,31 @@ nav.onglets svg { stroke: currentColor; }
 .erreurs li::marker { color: #FF8A66; }
 .lien-ex { display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border-radius: 12px; background: var(--carte2); text-decoration: none;
   color: var(--texte); font-weight: 600; min-height: 44px; justify-content: center; }
+
+/* ---------- séances ---------- */
+.lien-carte { text-decoration: none; color: var(--texte); gap: 4px; }
+.ajout-serie { min-height: 52px; border-radius: 14px; border: 1.5px dashed #3A3D45; background: transparent; color: var(--acc); font-weight: 600; font-size: 15px; }
+.serie { background: var(--carte); border-radius: 16px; padding: 12px; border: 1.5px solid transparent; }
+.serie.ouverte { border-color: var(--acc); }
+.tete-serie { width: 100%; display: flex; align-items: center; gap: 12px; background: transparent; border: none; padding: 0; text-align: left; min-height: 44px; }
+.tete-serie svg { stroke: var(--tres-doux); flex-shrink: 0; }
+.badge { width: 32px; height: 32px; border-radius: 9px; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700;
+  flex-shrink: 0; background: var(--trait); color: #C9CCD3; }
+.badge.lettre { background: var(--acc); color: var(--sur-acc); }
+.corps-serie { display: flex; flex-direction: column; gap: 12px; padding-top: 12px; }
+.corps-serie .puce svg { stroke: currentColor; margin-right: 4px; }
+.reglages { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.liste-exos { display: flex; flex-direction: column; gap: 8px; }
+.ligne-exo { display: flex; align-items: center; gap: 6px; background: var(--carte2); border-radius: 12px; padding: 8px; }
+.ligne-exo a { color: var(--texte); font-weight: 600; font-size: 14px; text-decoration: none; }
+.ligne-exo input { border: none; border-bottom: 1px solid var(--trait); background: transparent; color: var(--doux); font-size: 16px; padding: 4px 0; min-width: 0; }
+.mini { width: 40px; height: 40px; border-radius: 10px; border: none; background: var(--trait); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.mini svg { stroke: var(--texte); }
+.mini:disabled { opacity: .3; }
+.ligne-choix { display: flex; align-items: center; gap: 8px; }
+.ligne-choix .ligne-ex { flex-grow: 1; min-width: 0; }
+.bouton-plus { width: 48px; height: 48px; border-radius: 24px; border: none; background: var(--acc); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.bouton-plus svg { stroke: var(--sur-acc); }
+.bouton-plus.ajoute { background: var(--carte2); border: 1.5px solid var(--acc); }
+.bouton-plus.ajoute svg { stroke: var(--acc); }
+.bouton:disabled { opacity: .45; }

@@ -2,9 +2,11 @@
 import { etatInitial, completer, profilActif, COULEURS, ZONES_SENSIBLES, NIVEAUX, MATERIEL, ZONES, CATEGORIES } from './modele.js';
 import { preparer, filtrer, alternativeDouce, variantes, zonesTouchees } from './catalogue.js';
 import { exporter, lire, nomFichier } from './sauvegarde.js';
+import { nouvelleSeance, nouvelleSerie, changerFormat, dupliquer, deplacer, dureeSerie, dureeSeance, formaterDuree,
+  etiquettes, resumeSerie, verifier, ROLES, FORMATS, REGLAGES } from './seance.js';
 import { charger, enregistrer, protegerStockage } from './db.js';
 
-export const VERSION_APP = '0.2.0';
+export const VERSION_APP = '0.3.0';
 
 let etat = null;
 const app = document.getElementById('app');
@@ -22,7 +24,11 @@ const ICONES = {
   loupe: 'M11 18a7 7 0 100-14 7 7 0 000 14zM20 20l-4-4',
   retour: 'M15 5l-7 7 7 7',
   alerte: 'M12 3l10 18H2zM12 10v5M12 18h.01',
-  feuille: 'M5 19c0-9 6-14 15-14 0 9-5 15-14 15M5 19l7-7'
+  feuille: 'M5 19c0-9 6-14 15-14 0 9-5 15-14 15M5 19l7-7',
+  haut: 'M6 15l6-6 6 6',
+  bas: 'M6 9l6 6 6-6',
+  croix: 'M6 6l12 12M18 6L6 18',
+  coche: 'M5 12l5 5 9-10'
 };
 const ONGLETS = [
   { id: 'aujourdhui', nom: "Aujourd'hui" },
@@ -86,12 +92,7 @@ function ecranAujourdhui(p) {
       <div><div class="gros-titre" style="font-size:17px">${fait} / ${obj} séances cette semaine</div>
         <p>${fait >= obj ? 'Objectif atteint, bravo !' : 'Objectif : ' + obj + ' séances par semaine.'}</p></div>
     </div>
-    <div class="carte accent">
-      <h2 style="color:inherit">Ma séance du jour</h2>
-      <div class="gros-titre">Bientôt ici</div>
-      <p>Vos séances composées de séries enchaînées arriveront aux étapes 5 et 6 du projet.</p>
-      <a class="bouton sombre" href="#/seances">${ic(ICONES.plus, 18)} Voir les séances</a>
-    </div>
+    ${carteSeanceDuJour(p)}
     <div class="grille3">
       <a class="tuile" href="#/seances">${ic(ICONES.plus, 24)}Composer</a>
       <a class="tuile" href="#/exercices">${ic(ICONES.exercices, 24)}Exercices</a>
@@ -175,6 +176,123 @@ function ecranMoi(p) {
   </div>`;
 }
 
+// ---------- séances ----------
+const seanceDuJour = (p) => p.seances.find((s) => s.id === p.seanceDuJour) || p.seances[0] || null;
+const parties = () => location.hash.replace('#/', '').split('/').map(decodeURIComponent);
+let serieOuverte = null;   // série dépliée dans l'éditeur
+let cible = null;          // { sid, serieId } : où vont les exercices ajoutés depuis la fiche
+let depuisChoix = false;   // fiche ouverte depuis le sélecteur d'exercices
+
+function carteSeanceDuJour(p) {
+  const s = seanceDuJour(p);
+  if (!s) return `<div class="carte accent">
+    <h2 style="color:inherit">Ma séance du jour</h2>
+    <div class="gros-titre">Aucune séance</div>
+    <p>Composez votre première séance : échauffement, séries au choix, retour au calme.</p>
+    <button class="bouton sombre" data-action="seance-nouvelle">${ic(ICONES.plus, 18)} Composer ma séance</button></div>`;
+  const lettres = etiquettes(s), av = verifier(s).filter((a) => a.type === 'echauffement');
+  return `<div class="carte accent">
+    <h2 style="color:inherit">Ma séance du jour</h2>
+    <div class="gros-titre">${esc(s.nom)}</div>
+    <p>${s.series.length} série${s.series.length > 1 ? 's' : ''} enchaînée${s.series.length > 1 ? 's' : ''} · ${formaterDuree(dureeSeance(s))}</p>
+    <p>${s.series.map((x, i) => `${lettres[i]}. ${esc(x.nom)}`).join(' → ')}</p>
+    ${av.length ? `<p><strong>${esc(av[0].texte)}</strong></p>` : ''}
+    <a class="bouton sombre" href="#/seances/${encodeURIComponent(s.id)}">Voir ma séance</a>
+    <p style="font-size:12px">Lancement avec minuteur et bips : étape 6.</p></div>`;
+}
+
+function ecranSeances(p) {
+  const jour = seanceDuJour(p);
+  return `<div class="ecran">
+    <div class="entete"><h1>Séances</h1><span class="date">${p.seances.length} séance${p.seances.length > 1 ? 's' : ''}</span></div>
+    ${p.seances.length ? p.seances.map((s) => `<a class="carte lien-carte" href="#/seances/${encodeURIComponent(s.id)}">
+      <div class="entete"><span class="nom-ex">${esc(s.nom)}</span>${s === jour ? '<span class="etiquette acc">Du jour</span>' : ''}</div>
+      <span class="meta-ex">${s.series.length} série${s.series.length > 1 ? 's' : ''} · ${formaterDuree(dureeSeance(s))}</span>
+      <span class="meta-ex">${esc(s.series.map((x) => x.nom).join(' → '))}</span></a>`).join('')
+    : `<div class="carte vide"><p>Aucune séance pour l'instant. Une séance enchaîne des séries : échauffement, circuit, séries × répétitions, Tabata, retour au calme.</p></div>`}
+    <button class="ajout-serie" data-action="seance-nouvelle">+ Nouvelle séance</button>
+  </div>`;
+}
+
+const nomEx = (id) => bib?.parId.get(id)?.nom ?? id;
+
+function blocSerie(s, x, lettre, ouverte) {
+  const f = FORMATS.find((y) => y.id === x.format);
+  return `<div class="serie${ouverte ? ' ouverte' : ''}" data-serie="${esc(x.id)}">
+    <button class="tete-serie" data-action="serie-ouvrir" aria-expanded="${ouverte}">
+      <span class="badge${x.role === 'principale' ? ' lettre' : ''}">${lettre}</span>
+      <span class="texte-ex"><span class="nom-ex">${esc(x.nom)}</span><span class="meta-ex">${esc(resumeSerie(x))} · ${formaterDuree(dureeSerie(x))}</span></span>
+      ${ic(ouverte ? ICONES.haut : ICONES.bas, 18)}</button>
+    ${ouverte ? `<div class="corps-serie">
+      <label class="champ">Nom de la série<input data-serie-champ="nom" value="${esc(x.nom)}" maxlength="40" autocomplete="off"></label>
+      <div class="champ">Type<div class="puces">${ROLES.map((r) => puce('serie-role', r.id, x.role === r.id, r.nom)).join('')}</div></div>
+      <div class="champ">Format<div class="puces">${FORMATS.map((y) => puce('serie-format', y.id, x.format === y.id, y.nom)).join('')}</div></div>
+      <div class="reglages">${f.reglages.map((k) => k === 'charge'
+        ? `<label class="champ">Charge<input data-reglage="charge" value="${esc(x.reglages.charge)}" maxlength="40" placeholder="ex. 6 kg"></label>`
+        : `<label class="champ">${REGLAGES[k].nom}<input type="number" inputmode="numeric" data-reglage="${k}" min="${REGLAGES[k].min}" max="${REGLAGES[k].max}" value="${x.reglages[k]}"></label>`).join('')}</div>
+      ${x.exercices.length ? `<div class="liste-exos">${x.exercices.map((e, i) => `<div class="ligne-exo">
+        <span class="texte-ex"><a href="#/exercices/${encodeURIComponent(e.id)}" data-action="voir-ex">${esc(nomEx(e.id))}</a>
+          <input data-detail="${i}" value="${esc(e.detail)}" maxlength="40" placeholder="Charge, élastique, réglage…" aria-label="Détail pour ${esc(nomEx(e.id))}"></span>
+        <button class="mini" data-action="ex-haut" data-i="${i}" aria-label="Monter"${i ? '' : ' disabled'}>${ic(ICONES.haut, 18)}</button>
+        <button class="mini" data-action="ex-bas" data-i="${i}" aria-label="Descendre"${i < x.exercices.length - 1 ? '' : ' disabled'}>${ic(ICONES.bas, 18)}</button>
+        <button class="mini" data-action="ex-retirer" data-i="${i}" aria-label="Retirer">${ic(ICONES.croix, 18)}</button></div>`).join('')}</div>`
+      : `<p>${x.format === 'duree' ? 'Aucun exercice : la série sera guidée librement pendant la durée choisie.' : 'Aucun exercice pour l\'instant.'}</p>`}
+      <a class="bouton secondaire" href="#/seances/${encodeURIComponent(s.id)}/ajouter/${encodeURIComponent(x.id)}">${ic(ICONES.plus, 18)} Ajouter un exercice</a>
+      <div class="puces">
+        <button class="puce" data-action="serie-haut">${ic(ICONES.haut, 16)} Monter</button>
+        <button class="puce" data-action="serie-bas">${ic(ICONES.bas, 16)} Descendre</button>
+        <button class="puce" data-action="serie-supprimer">${ic(ICONES.croix, 16)} Supprimer la série</button>
+      </div></div>` : ''}
+  </div>`;
+}
+
+function ecranComposer(p, sid) {
+  const s = p.seances.find((x) => x.id === sid);
+  if (!s) return `<div class="ecran"><a class="retour" href="#/seances">${ic(ICONES.retour, 20)} Séances</a><div class="carte vide"><p>Séance introuvable.</p></div></div>`;
+  if (!bib) { chargerBibliotheque().then(() => bib && rendre()); return `<div class="ecran"><p>Chargement…</p></div>`; }
+  const lettres = etiquettes(s), duree = formaterDuree(dureeSeance(s));
+  const av = verifier(s, { exos: bib.parId, zonesSensibles: p.zonesSensibles });
+  const duJour = seanceDuJour(p) === s;
+  return `<div class="ecran">
+    <a class="retour" href="#/seances">${ic(ICONES.retour, 20)} Séances</a>
+    <div><h1>Composer ma séance</h1><span class="date">Séance de ${esc(p.prenom)} · ${s.series.length} série${s.series.length > 1 ? 's' : ''} enchaînée${s.series.length > 1 ? 's' : ''} · ${duree}</span></div>
+    <label class="champ">Nom de la séance<input data-seance-champ="nom" value="${esc(s.nom)}" maxlength="40" autocomplete="off"></label>
+    ${av.length ? `<div class="carte alerte">${ic(ICONES.alerte, 22)}<div>${av.map((a) => `<p>${esc(a.texte)}</p>`).join('')}</div></div>` : ''}
+    ${s.series.map((x, i) => blocSerie(s, x, lettres[i], serieOuverte === x.id)).join('')}
+    <button class="ajout-serie" data-action="serie-ajouter">+ Ajouter une série</button>
+    <div class="puces">
+      ${puce('seance-du-jour', s.id, duJour, duJour ? 'Séance du jour ✓' : 'Choisir pour aujourd\'hui')}
+      <button class="puce" data-action="seance-dupliquer">Dupliquer</button>
+      <button class="puce" data-action="seance-supprimer">Supprimer</button>
+    </div>
+    <p class="date">Enregistrement automatique à chaque modification.</p>
+    <button class="bouton" disabled>Lancer · ${duree}</button>
+    <p class="version">Le lancement (minuteur, bips, musique) arrive à l'étape 6.</p>
+  </div>`;
+}
+
+function ecranChoix(p, sid, serieId) {
+  const s = p.seances.find((x) => x.id === sid), x = s?.series.find((y) => y.id === serieId);
+  if (!x) return ecranComposer(p, sid);
+  if (!bib) { chargerBibliotheque().then(() => bib && rendre()); return `<div class="ecran"><p>Chargement…</p></div>`; }
+  preparerFiltres(p);
+  cible = { sid, serieId };
+  return `<div class="ecran">
+    <a class="retour" href="#/seances/${encodeURIComponent(sid)}">${ic(ICONES.retour, 20)} Terminé</a>
+    <div><h1>Ajouter des exercices</h1><span class="date">Dans « ${esc(x.nom)} » · ${x.exercices.length} exercice${x.exercices.length > 1 ? 's' : ''}</span></div>
+    <label class="recherche">${ic(ICONES.loupe, 18)}<input type="search" id="recherche-ex" placeholder="Rechercher un exercice" aria-label="Rechercher un exercice" value="${esc(cat.texte)}" autocomplete="off" enterkeyhint="search"></label>
+    <div id="filtres-ex" class="ecran" style="gap:12px"></div>
+    <div id="compte-ex" class="date" role="status"></div>
+    <div id="liste-ex" class="liste-ex"></div>
+  </div>`;
+}
+
+// Série visée par le sélecteur ou la fiche (null si elle n'existe plus).
+function serieCible(p) {
+  const s = cible && p.seances.find((x) => x.id === cible.sid), x = s?.series.find((y) => y.id === cible.serieId);
+  return x ? { s, x } : null;
+}
+
 // ---------- catalogue d'exercices ----------
 let bib = null, chargement = null;
 // Filtres gardés en mémoire pendant l'utilisation (matériel = celui du profil au départ).
@@ -234,14 +352,25 @@ function majListe(p) {
   const res = filtrer(bib, { texte: cat.texte, zones: cat.zones, materiel: cat.materielSeul ? cat.materiel : null,
     categorie: cat.categorie, niveau: cat.niveau, doux: cat.doux, zonesSensibles: p.zonesSensibles });
   document.getElementById('compte-ex').textContent = res.length ? `${res.length} exercice${res.length > 1 ? 's' : ''}` : '';
-  document.getElementById('liste-ex').innerHTML = res.length ? res.map(({ ex, remplace }) => `
+  const choix = parties()[2] === 'ajouter' ? serieCible(p) : null;
+  const ligne = ({ ex, remplace }) => {
+    const l = lignEx(ex, remplace);
+    if (!choix) return l;
+    const n = choix.x.exercices.filter((e) => e.id === ex.id).length;
+    return `<div class="ligne-choix">${l}<button class="bouton-plus${n ? ' ajoute' : ''}" data-action="ajouter-ex" data-id="${esc(ex.id)}" aria-label="Ajouter ${esc(ex.nom)}">${n ? ic(ICONES.coche, 20) : ic(ICONES.plus, 20)}</button></div>`;
+  };
+  document.getElementById('liste-ex').innerHTML = res.length ? res.map(ligne).join('') : `<div class="carte vide"><p>Aucun exercice ne correspond. Essayez d'enlever un filtre.</p></div>`;
+}
+
+function lignEx(ex, remplace) {
+  return `
     <a class="ligne-ex" href="#/exercices/${encodeURIComponent(ex.id)}">
       <span class="vignette">${ex.images[0] ? `<img src="${esc(ex.images[0])}" alt="" loading="lazy" decoding="async">` : ic(ICONES.exercices, 30)}</span>
       <span class="texte-ex"><span class="nom-ex">${esc(ex.nom)}</span>
         <span class="meta-ex">${esc(ex.zones.map((z) => nomDe(ZONES, z)).join(', '))} · ${esc(ex.materiel.map(court).join(' + '))}</span>
         ${remplace ? `<span class="doux-ex">Version douce de « ${esc(remplace.nom)} »</span>` : ''}</span>
       <span class="niv-ex">Niv. ${ex.niveau}</span>
-    </a>`).join('') : `<div class="carte vide"><p>Aucun exercice ne correspond. Essayez d'enlever un filtre.</p></div>`;
+    </a>`;
 }
 
 function lienEx(e) {
@@ -256,8 +385,10 @@ function ecranFiche(p, id) {
   const alt = alternativeDouce(bib, ex, p.zonesSensibles) || (ex.alternativeDouce && bib.parId.get(ex.alternativeDouce));
   const v = variantes(bib, ex, { materiel: p.materiel.filter((m) => m.actif).map((m) => m.id) });
   const manque = ex.materiel.filter((m) => !p.materiel.find((x) => x.id === m)?.actif);
+  const c = serieCible(p);
+  const retour = depuisChoix && c ? `#/seances/${encodeURIComponent(c.s.id)}/ajouter/${encodeURIComponent(c.x.id)}` : '#/exercices';
   return `<div class="ecran fiche">
-    <a class="retour" href="#/exercices">${ic(ICONES.retour, 20)} Exercices</a>
+    <a class="retour" href="${retour}">${ic(ICONES.retour, 20)} ${depuisChoix && c ? 'Ajouter des exercices' : 'Exercices'}</a>
     ${ex.images.length ? `<div class="photos${ex.images.length > 1 ? ' anime' : ''}" role="img" aria-label="Photos de l'exercice, position de départ et d'arrivée">
       ${ex.images.map((u) => `<img src="${esc(u)}" alt="" decoding="async">`).join('')}</div>`
     : `<div class="photos vide-photo">${ic(ICONES.exercices, 64)}<p>Pas encore de photo pour cet exercice.</p></div>`}
@@ -267,6 +398,7 @@ function ecranFiche(p, id) {
         <span class="etiquette">${esc(nomDe(CATEGORIES, ex.categorie))}</span>
         ${ex.zones.map((z) => `<span class="etiquette">${esc(nomDe(ZONES, z))}</span>`).join('')}
       </div></div>
+    ${c ? `<button class="bouton" data-action="ajouter-ex" data-id="${esc(ex.id)}">${ic(ICONES.plus, 18)} Ajouter à « ${esc(c.x.nom)} » (${esc(c.s.nom)})</button>` : ''}
     ${touchees.length ? `<div class="carte alerte">${ic(ICONES.alerte, 22)}<div><strong>Attention : sollicite ${esc(touchees.map((z) => nomDe(ZONES_SENSIBLES, z).toLowerCase()).join(' et '))}</strong>
       <p>Zone sensible de votre profil. Allez-y doucement, ou choisissez la version douce.</p></div></div>` : ''}
     ${alt ? `<div class="carte"><h2>${ic(ICONES.feuille, 14)} Version douce</h2>${lienEx(alt)}</div>` : ''}
@@ -286,16 +418,18 @@ function routeCourante() {
   const r = location.hash.replace('#/', '').split('/')[0];
   return ONGLETS.some((o) => o.id === r) ? r : 'aujourdhui';
 }
+const r0 = () => location.hash.replace('#/', '').split('/')[0];
 const idFiche = () => decodeURIComponent(location.hash.split('/')[2] || '');
 
-function rendre() {
+function rendre(garderScroll = false) {
   const p = profilActif(etat);
+  if (!(r0() === 'exercices' && idFiche())) depuisChoix = false;
   appliquerTheme(p);
   if (!p) { app.innerHTML = ecranChoixProfil(); document.querySelector('nav.onglets')?.remove(); return; }
   const r = routeCourante();
   const ecrans = {
     aujourdhui: () => ecranAujourdhui(p),
-    seances: () => ecranVide('Séances', 'ÉTAPES 5 ET 6', "Ici vous composerez vos séances en enchaînant des séries (circuit, séries × répétitions, Tabata…), puis vous les lancerez avec minuteur et bips."),
+    seances: () => { const [, sid, mode, serieId] = parties(); return !sid ? ecranSeances(p) : mode === 'ajouter' ? ecranChoix(p, sid, serieId) : ecranComposer(p, sid); },
     exercices: () => (idFiche() ? ecranFiche(p, idFiche()) : ecranExercices(p)),
     progres: () => ecranProgres(p),
     moi: () => ecranMoi(p)
@@ -305,7 +439,8 @@ function rendre() {
   if (!nav) { nav = document.createElement('nav'); nav.className = 'onglets'; nav.setAttribute('aria-label', 'Navigation'); document.body.appendChild(nav); }
   nav.innerHTML = ONGLETS.map((o) => `<a href="#/${o.id}"${o.id === r ? ' aria-current="page"' : ''}>${ic(ICONES[o.id])}${o.nom}</a>`).join('');
   if (r === 'exercices' && !idFiche()) { majCatalogue(p); window.scrollTo(0, cat.scroll || 0); }
-  else window.scrollTo(0, 0);
+  else if (r === 'seances' && parties()[2] === 'ajouter' && document.getElementById('liste-ex')) { majCatalogue(p); if (!garderScroll) window.scrollTo(0, 0); }
+  else if (!garderScroll) window.scrollTo(0, 0);
 }
 
 // ---------- actions ----------
@@ -350,14 +485,73 @@ document.addEventListener('click', (e) => {
     case 'cat-plus': cat.plus = !cat.plus; majCatalogue(p); break;
     case 'cat-categorie': cat.categorie = id; majCatalogue(p); break;
     case 'cat-niveau': cat.niveau = id; majCatalogue(p); break;
+    case 'seance-nouvelle': {
+      const s = nouvelleSeance(p.seances.length ? `Séance ${p.seances.length + 1}` : 'Ma séance');
+      p.seances.push(s); if (!p.seanceDuJour) p.seanceDuJour = s.id;
+      serieOuverte = s.series[1].id; sauver(); location.hash = `#/seances/${encodeURIComponent(s.id)}`; break;
+    }
+    case 'ajouter-ex': {
+      const c = serieCible(p); if (!c) break;
+      c.x.exercices.push({ id, detail: '' }); modifie(c.s, false);
+      message(`Ajouté à « ${c.x.nom} » (${c.x.exercices.length})`);
+      if (parties()[2] === 'ajouter') { majListe(p); const d = document.querySelector('.ecran .date'); if (d) d.textContent = `Dans « ${c.x.nom} » · ${c.x.exercices.length} exercice${c.x.exercices.length > 1 ? 's' : ''}`; }
+      break;
+    }
+    case 'voir-ex': break;
+    default: if (b.dataset.action.startsWith('serie-') || b.dataset.action.startsWith('seance-') || b.dataset.action.startsWith('ex-')) actionSeance(p, b);
+      break;
     case 'cat-raz':
       cat.profil = null; Object.assign(cat, { texte: '', zones: [], materielSeul: true, categorie: '', niveau: '' });
       preparerFiltres(p); document.getElementById('recherche-ex').value = ''; majCatalogue(p); break;
   }
 });
 
+// Enregistre une modification de séance et rafraîchit l'écran sans perdre la position.
+function modifie(s, redessiner = true) { s.majLe = new Date().toISOString(); sauver(); if (redessiner) rendre(true); }
+
+function actionSeance(p, b) {
+  const s = p.seances.find((x) => x.id === parties()[1]);
+  if (!s) return;
+  const sid = b.closest('[data-serie]')?.dataset.serie, k = s.series.findIndex((x) => x.id === sid), x = s.series[k];
+  const i = Number(b.dataset.i);
+  switch (b.dataset.action) {
+    case 'serie-ouvrir': serieOuverte = serieOuverte === sid ? null : sid; cible = { sid: s.id, serieId: sid }; rendre(true); return;
+    case 'serie-ajouter': {
+      const avant = s.series.findIndex((y) => y.role === 'retour');
+      const n = nouvelleSerie('principale');
+      s.series.splice(avant < 0 ? s.series.length : avant, 0, n); serieOuverte = n.id; break;
+    }
+    case 'serie-role': x.role = b.dataset.id; break;
+    case 'serie-format': s.series[k] = changerFormat(x, b.dataset.id); break;
+    case 'serie-haut': s.series = deplacer(s.series, k, -1); break;
+    case 'serie-bas': s.series = deplacer(s.series, k, 1); break;
+    case 'serie-supprimer':
+      if (!confirm(`Supprimer la série « ${x.nom} » et ses ${x.exercices.length} exercice(s) ?`)) return;
+      s.series.splice(k, 1); break;
+    case 'ex-haut': x.exercices = deplacer(x.exercices, i, -1); break;
+    case 'ex-bas': x.exercices = deplacer(x.exercices, i, 1); break;
+    case 'ex-retirer': x.exercices.splice(i, 1); break;
+    case 'seance-du-jour': p.seanceDuJour = s.id; message('Séance du jour choisie.'); break;
+    case 'seance-dupliquer': {
+      const d = dupliquer(s); p.seances.push(d); sauver(); message('Séance dupliquée.');
+      location.hash = `#/seances/${encodeURIComponent(d.id)}`; return;
+    }
+    case 'seance-supprimer':
+      if (!confirm(`Supprimer définitivement la séance « ${s.nom} » ?`)) return;
+      p.seances = p.seances.filter((y) => y !== s);
+      if (p.seanceDuJour === s.id) p.seanceDuJour = p.seances[0]?.id ?? null;
+      sauver(); message('Séance supprimée.'); location.hash = '#/seances'; return;
+    default: return;
+  }
+  if (x) cible = { sid: s.id, serieId: x.id };
+  modifie(s);
+}
+
 // Mémorise la position dans la liste pour y revenir après la fiche.
-document.addEventListener('click', (e) => { if (e.target.closest('.ligne-ex')) cat.scroll = window.scrollY; }, true);
+document.addEventListener('click', (e) => {
+  if (!e.target.closest('.ligne-ex')) return;
+  if (parties()[2] === 'ajouter') depuisChoix = true; else cat.scroll = window.scrollY;
+}, true);
 document.addEventListener('input', (e) => {
   if (e.target.id !== 'recherche-ex') return;
   cat.texte = e.target.value; majListe(profilActif(etat));
@@ -371,6 +565,18 @@ document.addEventListener('change', (e) => {
   if (t.dataset.action === 'charges') {
     const vals = t.value.split(/[;,\s]+/).map((x) => parseFloat(x.replace(',', '.'))).filter((x) => x > 0 && x < 500);
     p.materiel.find((m) => m.id === t.dataset.id).charges = vals; sauver(); message('Poids enregistrés.'); return;
+  }
+  if (t.dataset.seanceChamp || t.dataset.serieChamp || t.dataset.reglage || t.dataset.detail !== undefined) {
+    const s = p.seances.find((x) => x.id === parties()[1]);
+    const x = s?.series.find((y) => y.id === t.closest('[data-serie]')?.dataset.serie);
+    if (!s) return;
+    if (t.dataset.seanceChamp) { s.nom = t.value.trim().slice(0, 40) || s.nom; modifie(s, false); return; }
+    if (!x) return;
+    if (t.dataset.serieChamp) x.nom = t.value.trim().slice(0, 40) || x.nom;
+    else if (t.dataset.detail !== undefined) { x.exercices[Number(t.dataset.detail)].detail = t.value.trim().slice(0, 40); modifie(s, false); return; }
+    else if (t.dataset.reglage === 'charge') x.reglages.charge = t.value.trim().slice(0, 40);
+    else { const g = REGLAGES[t.dataset.reglage], v = Math.round(Number(t.value)); if (Number.isFinite(v)) x.reglages[t.dataset.reglage] = Math.min(g.max, Math.max(g.min, v)); }
+    modifie(s); return;
   }
   if (t.dataset.champ) {
     const c = t.dataset.champ;

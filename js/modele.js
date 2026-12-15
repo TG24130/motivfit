@@ -1,3 +1,5 @@
+import { normaliserSeance } from './seance.js';
+
 // Modèle de données de MotivFit : profils, matériel, état complet de l'app.
 // Aucune donnée personnelle n'est écrite ici : âges, zones sensibles, etc. sont saisis
 // dans l'app et restent sur le téléphone.
@@ -69,6 +71,8 @@ export function nouveauProfil(id, prenom, couleur) {
     zonesSensibles: [],
     seancesParSemaine: 3,
     materiel: MATERIEL.map((m) => ({ id: m.id, actif: true, charges: m.charges ? [...m.charges] : undefined })),
+    seances: [],
+    seanceDuJour: null,
     historique: [],
     records: {},
     creeLe: new Date().toISOString()
@@ -102,7 +106,9 @@ export function completer(etat) {
       const d = def.materiel.find((x) => x.id === m.id);
       return lu ? { ...d, ...lu } : d;
     });
-    out.profils[id] = { ...def, ...p, materiel };
+    const seances = (Array.isArray(p.seances) ? p.seances : []).map(normaliserSeance);
+    const seanceDuJour = seances.some((s) => s.id === p.seanceDuJour) ? p.seanceDuJour : null;
+    out.profils[id] = { ...def, ...p, materiel, seances, seanceDuJour };
   }
   if (out.profilActif && !out.profils[out.profilActif]) out.profilActif = null;
   out.version = VERSION_DONNEES;
