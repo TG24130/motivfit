@@ -182,8 +182,8 @@
   };
   // Voix de coach ElevenLabs : un MP3 par coach, découpé en phrases (début, fin en secondes).
   const COACHS = {
-    'coach-thierry': { gain: 2.0, go: [0, 0.5], repos: [0.68, 2.03], encore: [2.03, 2.92], bravo: [3.0, 5.55] },
-    'coach-severine': { gain: 1.28, go: [0.02, 0.5], repos: [0.64, 1.3], encore: [1.56, 3.4], bravo: [3.46, 6.2] }
+    'coach-thierry': { gain: 2.0, go: [0, 0.5], repos: [0.68, 2.03], bravo: [3.0, 5.55] },
+    'coach-severine': { gain: 1.28, go: [0.02, 0.5], repos: [0.64, 1.3], bravo: [3.46, 6.2] }
   };
   const coachBuf = {};
   const loadCoachs = async () => {
@@ -234,9 +234,8 @@
   const tick = () => {
     left--;
     const coach = !!COACHS[$('voiceMode').value];
-    // Effort : GO au départ, « encore » à 10 s, « on tient » à 8 s, bips 5-4-3-2-1, BRAVO.
-    if (work && left === 10) say('encore', 'Encore 5 !');
-    if (work && left === 8) say('ontient', 'On tient, on tient !');
+    // Effort : GO au départ, « on tient » à 10 s, bips 5-4-3-2-1, BRAVO.
+    if (work && left === 10) say('ontient', 'On tient, on tient !');
     if (left <= 5 && left >= 1) beep(660, 0.12);
     // Repos : l'exercice suivant s'affiche en grand avec un carillon (pas de voix).
     if (!work && left === 15) { carillon(); $('next').textContent = 'ENSUITE : ' + exos[(idx + 1) % exos.length].toUpperCase();
@@ -258,7 +257,7 @@
   $('ecoute').onclick = async () => {
     applyMode(); await ensureCtx(); await loadClips(); await loadCoachs();
     if (!COACHS[$('voiceMode').value]) { $('voiceMode').value = 'coach-thierry'; }
-    ['go', 'encore', 'ontient', 'bravo', 'repos'].forEach((k, i) => setTimeout(() => { $('phase').textContent = ['GO !', 'ENCORE 5 !', 'ON TIENT, ON TIENT !', 'BRAVO !', 'REPOS'][i]; say(k, k); }, i * 3200));
+    ['go', 'ontient', 'bravo', 'repos'].forEach((k, i) => setTimeout(() => { $('phase').textContent = ['GO !', 'ON TIENT, ON TIENT !', 'BRAVO !', 'REPOS'][i]; say(k, k); }, i * 3200));
   };
   $('stop').onclick = () => { clearInterval(timer); timer = null; if (lock) lock.release(); $('phase').textContent = 'ARRÊTÉ'; log('minuteur arrêté, bips joués : ' + beeps); };
 
@@ -312,7 +311,7 @@
     'Bips OK écran verrouillé (bonus)',
     'Décompte 5-4-3-2-1 entendu (effort et repos)',
     'Voix enregistrée : bien compréhensible, assez lente',
-    'Effort : GO, Encore 5 (à 10 s), On tient (à 8 s), 5-4-3-2-1, BRAVO',
+    'Effort : GO, On tient (à 10 s), 5-4-3-2-1, BRAVO',
     'Repos : Repos, exercice suivant affiché + carillon, 5-4-3-2-1, GO',
     'Coach : ton assez dynamique et motivant',
     'Nos MP3 importés et joués',
