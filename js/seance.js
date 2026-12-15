@@ -72,6 +72,19 @@ export function dupliquer(seance, nouvelId = genId) {
     series: seance.series.map((s) => ({ ...structuredClone(s), id: nouvelId() })) };
 }
 
+// Séances gardées (appui long sur une ligne) : une copie à part, reprise plus tard d'un toucher.
+// Une séance déjà gardée sous le même nom est remplacée par la nouvelle version. Renvoie { gardees, remplacee }.
+export function garderSeance(gardees, seance, maintenant = new Date(), nouvelId = genId) {
+  const copie = { ...dupliquer(seance, nouvelId), nom: seance.nom, gardeLe: maintenant.toISOString() };
+  const k = gardees.findIndex((g) => g.nom.trim().toLowerCase() === seance.nom.trim().toLowerCase());
+  return { gardees: k < 0 ? [copie, ...gardees] : [copie, ...gardees.filter((_, i) => i !== k)], remplacee: k >= 0 };
+}
+// Remet une séance gardée dans la liste (nouvelle copie : la séance gardée reste intacte).
+export function reprendreSeance(gardee, nouvelId = genId) {
+  const { gardeLe, ...s } = dupliquer(gardee, nouvelId);
+  return { ...s, nom: gardee.nom };
+}
+
 // Déplace l'élément d'indice i de `delta` places ; renvoie une nouvelle liste.
 export function deplacer(liste, i, delta) {
   const j = i + delta;

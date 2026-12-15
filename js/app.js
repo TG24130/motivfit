@@ -3,7 +3,7 @@ import { etatInitial, completer, profilActif, COULEURS, ZONES_SENSIBLES, NIVEAUX
 import { preparer, filtrer, alternativeDouce, variantes, zonesTouchees, GROUPES, groupesDe } from './catalogue.js';
 import { silhouette, schemaComplet } from './corps.js';
 import { exporter, lire, nomFichier } from './sauvegarde.js';
-import { nouvelleSeance, nouvelleSerie, changerFormat, dupliquer, dureeSerie, dureeSeance, formaterDuree,
+import { nouvelleSeance, nouvelleSerie, changerFormat, dupliquer, garderSeance, reprendreSeance, dureeSerie, dureeSeance, formaterDuree,
   etiquettes, resumeSerie, verifier, FORMATS, FORMATS_PAR_ROLE, REGLAGES } from './seance.js';
 import { charger, enregistrer, protegerStockage } from './db.js';
 import { construireFile } from './deroule.js';
@@ -12,7 +12,7 @@ import { prechargerMusique, changerOrdre } from './sons.js';
 import { morceauxDe, ajouter, supprimer, place } from './musique-db.js';
 import { trierImports, titreMorceau, taille, ordreValide, ORDRES, MAX_MORCEAUX } from './musique.js';
 
-export const VERSION_APP = '0.5.0';
+export const VERSION_APP = '0.5.1';
 
 let etat = null;
 const app = document.getElementById('app');
@@ -46,12 +46,19 @@ const ONGLETS = [
   { id: 'moi', nom: 'Moi' }
 ];
 
-function message(txt) {
+// Message bref en bas de l'écran ; avec « annuler », un bouton Annuler reste 6 secondes.
+function message(txt, annuler) {
   document.querySelector('.message')?.remove();
   const m = document.createElement('div');
   m.className = 'message'; m.setAttribute('role', 'status'); m.textContent = txt;
+  if (annuler) {
+    const b = document.createElement('button');
+    b.className = 'message-annuler'; b.textContent = 'Annuler';
+    b.onclick = () => { m.remove(); annuler(); };
+    m.appendChild(b);
+  }
   document.body.appendChild(m);
-  setTimeout(() => m.remove(), 3000);
+  setTimeout(() => m.remove(), annuler ? 6000 : 3000);
 }
 
 let attente = null;
@@ -263,13 +270,21 @@ function ecranSeances(p) {
   const jour = seanceDuJour(p);
   return `<div class="ecran">
     <div class="entete"><h1>Séances</h1><span class="date">${p.seances.length} séance${p.seances.length > 1 ? 's' : ''}</span></div>
-    ${p.seances.length ? p.seances.map((s) => `<div class="seance-ligne"><a class="carte lien-carte" href="#/seances/${encodeURIComponent(s.id)}">
+    ${p.seances.length ? p.seances.map((s) => `<div class="seance-ligne" data-balayer="${esc(s.id)}">
+      <button class="seance-suppr" data-action="seance-balayee" data-id="${esc(s.id)}" aria-label="Supprimer « ${esc(s.nom)} »" tabindex="-1">Supprimer</button>
+      <div class="seance-glisse"><a class="carte lien-carte" draggable="false" href="#/seances/${encodeURIComponent(s.id)}">
       <div class="entete"><span class="nom-ex">${esc(s.nom)}</span>${s === jour ? '<span class="etiquette acc">Du jour</span>' : ''}</div>
       <span class="meta-ex">${s.series.length} série${s.series.length > 1 ? 's' : ''} · ${formaterDuree(dureeSeance(s))}</span>
       <span class="meta-ex">${esc(s.series.map((x) => x.nom).join(' → '))}</span></a>
-      <button class="bouton-lancer" data-action="lancer" data-id="${esc(s.id)}" aria-label="Lancer « ${esc(s.nom)} »">${ic(ICONES.lecture, 20)}</button></div>`).join('')
+      <button class="bouton-lancer" data-action="lancer" data-id="${esc(s.id)}" aria-label="Lancer « ${esc(s.nom)} »">${ic(ICONES.lecture, 20)}</button></div></div>`).join('')
     : `<div class="carte vide"><p>Aucune séance pour l'instant. Une séance enchaîne des séries : échauffement, circuit, séries × répétitions, Tabata, retour au calme.</p></div>`}
     <button class="ajout-serie" data-action="seance-nouvelle">+ Nouvelle séance</button>
+    ${p.seances.length ? '<p class="note centre">Appui long sur une séance : la garder de côté. Tirer vers la gauche : la supprimer.</p>' : ''}
+    ${p.seancesGardees.length ? `<h2 class="titre-partie">Séances gardées</h2>
+    ${p.seancesGardees.map((g) => `<div class="carte gardee">
+      <div class="entete"><span class="nom-ex">${esc(g.nom)}</span><button class="rond-petit" data-action="gardee-retirer" data-id="${esc(g.id)}" aria-label="Retirer « ${esc(g.nom)} » des séances gardées">✕</button></div>
+      <span class="meta-ex">${g.series.length} série${g.series.length > 1 ? 's' : ''} · ${formaterDuree(dureeSeance(g))}${g.gardeLe ? ' · gardée le ' + new Date(g.gardeLe).toLocaleDateString('fr-FR') : ''}</span>
+      <button class="bouton secondaire" data-action="gardee-reprendre" data-id="${esc(g.id)}">Remettre dans mes séances</button></div>`).join('')}` : ''}
   </div>`;
 }
 
@@ -559,6 +574,33 @@ document.addEventListener('click', (e) => {
     case 'musique-proteger':
       protegerStockage().then((ok) => { message(ok ? 'Stockage protégé.' : 'Le navigateur a refusé (sur iPhone : ajoutez l\'app à l\'écran d\'accueil).'); majMusique(p); }); break;
     case 'lancer': lancerSeance(p, id); break;
+    case 'gardee-reprendre': {
+      const g = p.seancesGardees.find((x) => x.id === id);
+      if (!g) break;
+      const s = reprendreSeance(g); p.seances.push(s); if (!p.seanceDuJour) p.seanceDuJour = s.id;
+      sauver(); rendre(true); message(`« ${s.nom} » remise dans vos séances`); break;
+    }
+    case 'gardee-retirer': {
+      const k = p.seancesGardees.findIndex((x) => x.id === id);
+      if (k < 0) break;
+      const [g] = p.seancesGardees.splice(k, 1);
+      sauver(); rendre(true);
+      message(`« ${g.nom} » retirée`, () => { p.seancesGardees.splice(Math.min(k, p.seancesGardees.length), 0, g); sauver(); if (parties()[0] === 'seances' && !parties()[1]) rendre(true); });
+      break;
+    }
+    case 'seance-balayee': {
+      const k = p.seances.findIndex((s) => s.id === id);
+      if (k < 0) break;
+      const [s] = p.seances.splice(k, 1), etaitDuJour = p.seanceDuJour === id;
+      if (etaitDuJour) p.seanceDuJour = p.seances[0]?.id ?? null;
+      sauver(); rendre(true);
+      message(`« ${s.nom} » supprimée`, () => {
+        p.seances.splice(Math.min(k, p.seances.length), 0, s);
+        if (etaitDuJour) p.seanceDuJour = s.id;
+        sauver(); if (parties()[0] === 'seances' && !parties()[1]) rendre(true);
+      });
+      break;
+    }
     case 'cat-groupe': cat.groupes = cat.groupes.includes(id) ? cat.groupes.filter((g) => g !== id) : [...cat.groupes, id]; majCatalogue(p); break;
     case 'cat-zone': cat.zones = cat.zones.includes(id) ? cat.zones.filter((z) => z !== id) : [...cat.zones, id]; majCatalogue(p); break;
     case 'cat-materiel': cat.materiel = cat.materiel.includes(id) ? cat.materiel.filter((m) => m !== id) : [...cat.materiel, id]; majCatalogue(p); break;
@@ -682,8 +724,72 @@ function finGlisse(e) {
   if (actif && e.type === 'pointerup') appliquerOrdre(liste); else if (actif) rendre(true);
 }
 document.addEventListener('pointerup', finGlisse);
+
+// ---------- liste des séances : tirer une ligne vers la gauche montre « Supprimer » ----------
+const LARGEUR_SUPPR = 104;
+let balaye = null, ouverte = null, annulerClic = false;
+function garderDeCote(id) {
+  const p = profilActif(etat), s = p.seances.find((x) => x.id === id);
+  if (!s) return;
+  const r = garderSeance(p.seancesGardees, s);
+  p.seancesGardees = r.gardees; sauver(); navigator.vibrate?.(30);
+  rendre(true);
+  message(r.remplacee ? `« ${s.nom} » mise à jour dans les séances gardées` : `« ${s.nom} » gardée de côté (en bas de la liste)`);
+}
+function fermerBalayage(sauf) {
+  if (ouverte && ouverte !== sauf) { ouverte.querySelector('.seance-glisse').style.transform = ''; ouverte.classList.remove('ouverte'); }
+  if (ouverte !== sauf) ouverte = null;
+}
+document.addEventListener('pointerdown', (e) => {
+  const l = e.target.closest('[data-balayer]');
+  if (!l) { fermerBalayage(null); return; }
+  if (e.target.closest('.seance-suppr') || e.button > 0) return;
+  fermerBalayage(l);
+  // Appui long (sans bouger) : garder une copie de la séance de côté.
+  const appui = setTimeout(() => {
+    if (!balaye || balaye.actif) return;
+    balaye = null; annulerClic = true; setTimeout(() => { annulerClic = false; }, 700);
+    garderDeCote(l.dataset.balayer);
+  }, 600);
+  balaye = { appui, l, g: l.querySelector('.seance-glisse'), x: e.clientX, y: e.clientY, id: e.pointerId, depart: l === ouverte ? -LARGEUR_SUPPR : 0, actif: false, dx: 0 };
+});
+document.addEventListener('pointermove', (e) => {
+  if (!balaye || e.pointerId !== balaye.id) return;
+  const dx = e.clientX - balaye.x, dy = e.clientY - balaye.y;
+  if (!balaye.actif) {
+    if (Math.abs(dy) > 10 && Math.abs(dy) > Math.abs(dx)) { clearTimeout(balaye.appui); balaye = null; return; } // défilement vertical
+    if (Math.abs(dx) < 10) return;
+    clearTimeout(balaye.appui);
+    balaye.actif = true; balaye.g.classList.add('en-cours');
+  }
+  balaye.dx = Math.min(0, Math.max(-LARGEUR_SUPPR * 1.4, balaye.depart + dx));
+  balaye.g.style.transform = `translateX(${balaye.dx}px)`;
+});
+function finBalayage(e) {
+  if (!balaye || e.pointerId !== balaye.id) return;
+  const { l, g, actif, dx, appui } = balaye;
+  clearTimeout(appui); balaye = null;
+  if (!actif) return;
+  g.classList.remove('en-cours');
+  annulerClic = true; setTimeout(() => { annulerClic = false; }, 50);
+  const ouvrir = dx < -LARGEUR_SUPPR / 2;
+  g.style.transform = ouvrir ? `translateX(${-LARGEUR_SUPPR}px)` : '';
+  l.classList.toggle('ouverte', ouvrir);
+  ouverte = ouvrir ? l : null;
+  if (ouvrir) navigator.vibrate?.(10);
+}
+document.addEventListener('pointerup', finBalayage);
+document.addEventListener('pointercancel', finBalayage);
+// Après un balayage, le doigt levé ne doit pas ouvrir la séance ; une ligne ouverte se referme au toucher.
+document.addEventListener('click', (e) => {
+  const l = e.target.closest('[data-balayer]');
+  if (annulerClic || (l && l === ouverte && !e.target.closest('.seance-suppr'))) {
+    e.preventDefault(); e.stopPropagation();
+    if (!annulerClic) fermerBalayage(null);
+  }
+}, true);
 document.addEventListener('pointercancel', finGlisse);
-document.addEventListener('contextmenu', (e) => { if (e.target.closest('[data-poignee]')) e.preventDefault(); });
+document.addEventListener('contextmenu', (e) => { if (e.target.closest('[data-poignee], [data-balayer]')) e.preventDefault(); });
 document.addEventListener('keydown', (e) => {
   const h = e.target.closest?.('[data-poignee]');
   if (!h || (e.key !== 'ArrowUp' && e.key !== 'ArrowDown')) return;

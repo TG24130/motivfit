@@ -112,3 +112,28 @@ test('export / import garde les séances et la séance du jour', () => {
   assert.equal(r.etat.profils.severine.seanceDuJour, s.id);
   assert.equal(r.etat.profils.thierry.seanceDuJour, null);
 });
+
+test('séances gardées : copie à part, même nom remplacé, reprise sans toucher l\'original', async () => {
+  const { garderSeance, reprendreSeance } = await import('../js/seance.js');
+  const { completer } = await import('../js/modele.js');
+  const s = nouvelleSeance('Haut du corps');
+  let r = garderSeance([], s, new Date('2026-12-15T10:00:00Z'));
+  assert.equal(r.gardees.length, 1);
+  assert.equal(r.remplacee, false);
+  const g = r.gardees[0];
+  assert.equal(g.nom, 'Haut du corps');
+  assert.notEqual(g.id, s.id);
+  assert.notEqual(g.series[0].id, s.series[0].id);
+  s.series[1].exercices.push({ id: 'pompes', detail: '' });
+  assert.equal(g.series[1].exercices.length, 0); // la copie ne bouge pas avec l'original
+  r = garderSeance(r.gardees, { ...s, nom: ' haut du CORPS ' });
+  assert.equal(r.gardees.length, 1);
+  assert.equal(r.remplacee, true);
+  const repris = reprendreSeance(g);
+  assert.equal(repris.nom, 'Haut du corps');
+  assert.notEqual(repris.id, g.id);
+  assert.equal(repris.gardeLe, undefined);
+  const e = etatInitial(); e.profils.thierry.seancesGardees = [g];
+  assert.equal(completer(JSON.parse(JSON.stringify(e))).profils.thierry.seancesGardees[0].gardeLe, '2026-12-15T10:00:00.000Z');
+  assert.deepEqual(completer({ profils: { thierry: {} } }).profils.thierry.seancesGardees, []);
+});

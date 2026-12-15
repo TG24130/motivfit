@@ -76,6 +76,7 @@ export function nouveauProfil(id, prenom, couleur) {
     historique: [],
     records: {},
     musique: { ordre: 'aleatoire' },
+    seancesGardees: [],
     creeLe: new Date().toISOString()
   };
 }
@@ -109,7 +110,8 @@ export function completer(etat) {
     });
     const seances = (Array.isArray(p.seances) ? p.seances : []).map(normaliserSeance);
     const seanceDuJour = seances.some((s) => s.id === p.seanceDuJour) ? p.seanceDuJour : null;
-    out.profils[id] = { ...def, ...p, materiel, seances, seanceDuJour };
+    const seancesGardees = (Array.isArray(p.seancesGardees) ? p.seancesGardees : []).map((g) => ({ ...normaliserSeance(g), gardeLe: g.gardeLe || null }));
+    out.profils[id] = { ...def, ...p, materiel, seances, seanceDuJour, seancesGardees };
   }
   if (out.profilActif && !out.profils[out.profilActif]) out.profilActif = null;
   out.version = VERSION_DONNEES;

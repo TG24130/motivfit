@@ -172,8 +172,20 @@ nav.onglets svg { stroke: currentColor; }
 .bouton svg, .bouton-lancer svg { stroke: currentColor; }
 .bouton svg path[d^="M7 4l13"], .bouton-lancer svg path { fill: currentColor; }
 .lien-sombre { color: inherit; font-weight: 600; font-size: 14px; text-align: center; padding: 6px; }
-.seance-ligne { position: relative; }
-.seance-ligne .lien-carte { padding-right: 76px; }
+.seance-ligne { position: relative; border-radius: 20px; overflow: hidden; touch-action: pan-y; }
+.seance-ligne, .seance-ligne a { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
+.carte.gardee { gap: 6px; }
+.rond-petit { width: 34px; height: 34px; border-radius: 50%; border: none; background: var(--carte2); color: var(--doux); font-size: 15px; flex: none; }
+.note.centre { text-align: center; }
+.seance-glisse { position: relative; transition: transform .2s ease; background: var(--fond); }
+.seance-glisse.en-cours { transition: none; }
+.seance-glisse .lien-carte { padding-right: 76px; }
+.seance-suppr { position: absolute; inset: 0 0 0 auto; width: 140px; border: none; border-radius: 20px; background: #E5484D; color: #fff;
+  font-weight: 700; font-size: 15px; padding-left: 36px; }
+.seance-ligne:not(.ouverte) .seance-suppr { visibility: hidden; }
+.seance-ligne:has(.seance-glisse.en-cours) .seance-suppr { visibility: visible; }
+.message { display: flex; align-items: center; gap: 12px; }
+.message-annuler { border: none; background: none; color: inherit; font-weight: 700; text-decoration: underline; font-size: inherit; padding: 4px; }
 .bouton-lancer { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); width: 52px; height: 52px; border-radius: 26px;
   border: none; background: var(--acc); color: var(--sur-acc); display: flex; align-items: center; justify-content: center; }
 
