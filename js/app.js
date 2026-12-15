@@ -7,7 +7,7 @@ import { nouvelleSeance, nouvelleSerie, changerFormat, dupliquer, dureeSerie, du
   etiquettes, resumeSerie, verifier, FORMATS, FORMATS_PAR_ROLE, REGLAGES } from './seance.js';
 import { charger, enregistrer, protegerStockage } from './db.js';
 
-export const VERSION_APP = '0.3.2';
+export const VERSION_APP = '0.3.3';
 
 let etat = null;
 const app = document.getElementById('app');
@@ -346,10 +346,8 @@ function majCatalogue(p) {
   const zf = document.getElementById('filtres-ex');
   if (!zf || !bib) return;
   const sens = p.zonesSensibles;
-  const choix = parties()[2] === 'ajouter';
-  zf.innerHTML = `${choix ? `<div class="grille-groupes">${GROUPES.map((g) => `<button class="tuile-groupe" data-action="cat-groupe" data-id="${g.id}" aria-pressed="${cat.groupes.includes(g.id)}">
-      <span class="rond">${silhouette(g.vue, [g.id], 66)}</span>${esc(g.nom)}</button>`).join('')}</div>`
-    : `<div class="grille-zones">${ZONES.map((z) => puce('cat-zone', z.id, cat.zones.includes(z.id), z.nom)).join('')}</div>`}
+  zf.innerHTML = `${`<div class="grille-groupes">${GROUPES.map((g) => `<button class="tuile-groupe" data-action="cat-groupe" data-id="${g.id}" aria-pressed="${cat.groupes.includes(g.id)}">
+      <span class="rond">${silhouette(g.vue, [g.id], 66)}</span>${esc(g.nom)}</button>`).join('')}</div>`}
     <div class="puces">
       ${puce('cat-materiel-seul', '', cat.materielSeul, 'Notre matériel uniquement')}
       ${sens.length ? puce('cat-doux', '', cat.doux, 'Doux pour mes zones sensibles') : ''}
@@ -367,7 +365,7 @@ function majCatalogue(p) {
 
 function majListe(p) {
   const choix = parties()[2] === 'ajouter' ? serieCible(p) : null;
-  const res = filtrer(bib, { texte: cat.texte, zones: choix ? [] : cat.zones, groupes: choix ? cat.groupes : [], partie: choix?.x.role,
+  const res = filtrer(bib, { texte: cat.texte, groupes: cat.groupes, partie: choix?.x.role,
     materiel: cat.materielSeul ? cat.materiel : null,
     categorie: cat.categorie, niveau: cat.niveau, doux: cat.doux, zonesSensibles: p.zonesSensibles });
   document.getElementById('compte-ex').textContent = res.length ? `${res.length} exercice${res.length > 1 ? 's' : ''}` : '';
