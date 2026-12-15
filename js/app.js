@@ -1,12 +1,13 @@
 // MotivFit — socle de l'application : profils, onglets, réglages, sauvegarde.
 import { etatInitial, completer, profilActif, COULEURS, ZONES_SENSIBLES, NIVEAUX, MATERIEL, ZONES, CATEGORIES } from './modele.js';
-import { preparer, filtrer, alternativeDouce, variantes, zonesTouchees } from './catalogue.js';
+import { preparer, filtrer, alternativeDouce, variantes, zonesTouchees, GROUPES, groupesDe } from './catalogue.js';
+import { silhouette, schemaComplet } from './corps.js';
 import { exporter, lire, nomFichier } from './sauvegarde.js';
-import { nouvelleSeance, nouvelleSerie, changerFormat, dupliquer, deplacer, dureeSerie, dureeSeance, formaterDuree,
-  etiquettes, resumeSerie, verifier, ROLES, FORMATS, REGLAGES } from './seance.js';
+import { nouvelleSeance, nouvelleSerie, changerFormat, dupliquer, dureeSerie, dureeSeance, formaterDuree,
+  etiquettes, resumeSerie, verifier, FORMATS, FORMATS_PAR_ROLE, REGLAGES } from './seance.js';
 import { charger, enregistrer, protegerStockage } from './db.js';
 
-export const VERSION_APP = '0.3.0';
+export const VERSION_APP = '0.3.1';
 
 let etat = null;
 const app = document.getElementById('app');
@@ -28,6 +29,7 @@ const ICONES = {
   haut: 'M6 15l6-6 6 6',
   bas: 'M6 9l6 6 6-6',
   croix: 'M6 6l12 12M18 6L6 18',
+  poignee: 'M5 8h14M5 12h14M5 16h14',
   coche: 'M5 12l5 5 9-10'
 };
 const ONGLETS = [
@@ -216,34 +218,40 @@ function ecranSeances(p) {
 
 const nomEx = (id) => bib?.parId.get(id)?.nom ?? id;
 
-function blocSerie(s, x, lettre, ouverte) {
+function blocSerie(s, x, lettre, ouverte, deplacable) {
   const f = FORMATS.find((y) => y.id === x.format);
-  return `<div class="serie${ouverte ? ' ouverte' : ''}" data-serie="${esc(x.id)}">
+  const corps = s.series.filter((y) => y.role === 'principale').length;
+  return `<div class="serie${ouverte ? ' ouverte' : ''}" data-serie="${esc(x.id)}"${deplacable ? ` data-tri-item data-id="${esc(x.id)}"` : ''}>
+    <div class="ligne-tete">${deplacable ? `<button class="poignee" data-poignee aria-label="Déplacer la série ${esc(x.nom)} : appui long puis glisser, ou flèches haut et bas">${ic(ICONES.poignee, 20)}</button>` : ''}
     <button class="tete-serie" data-action="serie-ouvrir" aria-expanded="${ouverte}">
       <span class="badge${x.role === 'principale' ? ' lettre' : ''}">${lettre}</span>
       <span class="texte-ex"><span class="nom-ex">${esc(x.nom)}</span><span class="meta-ex">${esc(resumeSerie(x))} · ${formaterDuree(dureeSerie(x))}</span></span>
-      ${ic(ouverte ? ICONES.haut : ICONES.bas, 18)}</button>
+      ${ic(ouverte ? ICONES.haut : ICONES.bas, 18)}</button></div>
     ${ouverte ? `<div class="corps-serie">
       <label class="champ">Nom de la série<input data-serie-champ="nom" value="${esc(x.nom)}" maxlength="40" autocomplete="off"></label>
-      <div class="champ">Type<div class="puces">${ROLES.map((r) => puce('serie-role', r.id, x.role === r.id, r.nom)).join('')}</div></div>
-      <div class="champ">Format<div class="puces">${FORMATS.map((y) => puce('serie-format', y.id, x.format === y.id, y.nom)).join('')}</div></div>
-      <div class="reglages">${f.reglages.map((k) => k === 'charge'
+      <div class="champ">Format<div class="puces">${FORMATS.filter((y) => FORMATS_PAR_ROLE[x.role].includes(y.id)).map((y) => puce('serie-format', y.id, x.format === y.id, y.nom)).join('')}</div></div>
+      <div class="reglages">${[...f.reglages, 'dureeFixe'].map((k) => k === 'charge'
         ? `<label class="champ">Charge<input data-reglage="charge" value="${esc(x.reglages.charge)}" maxlength="40" placeholder="ex. 6 kg"></label>`
-        : `<label class="champ">${REGLAGES[k].nom}<input type="number" inputmode="numeric" data-reglage="${k}" min="${REGLAGES[k].min}" max="${REGLAGES[k].max}" value="${x.reglages[k]}"></label>`).join('')}</div>
-      ${x.exercices.length ? `<div class="liste-exos">${x.exercices.map((e, i) => `<div class="ligne-exo">
+        : `<label class="champ">${REGLAGES[k].nom}${k === 'dureeFixe' ? ' <small>0 = calculée</small>' : ''}<input type="number" inputmode="numeric" data-reglage="${k}" min="${REGLAGES[k].min}" max="${REGLAGES[k].max}" value="${x.reglages[k]}"></label>`).join('')}</div>
+      ${x.exercices.length ? `<div class="liste-exos" data-tri="exos">${x.exercices.map((e, i) => `<div class="ligne-exo" data-tri-item data-i="${i}">
+        <button class="poignee" data-poignee aria-label="Déplacer ${esc(nomEx(e.id))} : appui long puis glisser, ou flèches haut et bas">${ic(ICONES.poignee, 20)}</button>
         <span class="texte-ex"><a href="#/exercices/${encodeURIComponent(e.id)}" data-action="voir-ex">${esc(nomEx(e.id))}</a>
           <input data-detail="${i}" value="${esc(e.detail)}" maxlength="40" placeholder="Charge, élastique, réglage…" aria-label="Détail pour ${esc(nomEx(e.id))}"></span>
-        <button class="mini" data-action="ex-haut" data-i="${i}" aria-label="Monter"${i ? '' : ' disabled'}>${ic(ICONES.haut, 18)}</button>
-        <button class="mini" data-action="ex-bas" data-i="${i}" aria-label="Descendre"${i < x.exercices.length - 1 ? '' : ' disabled'}>${ic(ICONES.bas, 18)}</button>
         <button class="mini" data-action="ex-retirer" data-i="${i}" aria-label="Retirer">${ic(ICONES.croix, 18)}</button></div>`).join('')}</div>`
-      : `<p>${x.format === 'duree' ? 'Aucun exercice : la série sera guidée librement pendant la durée choisie.' : 'Aucun exercice pour l\'instant.'}</p>`}
+      : `<p>${x.reglages.dureeFixe > 0 ? 'Aucun exercice : la partie sera libre pendant la durée fixée.' : 'Aucun exercice pour l\'instant.'}</p>`}
       <a class="bouton secondaire" href="#/seances/${encodeURIComponent(s.id)}/ajouter/${encodeURIComponent(x.id)}">${ic(ICONES.plus, 18)} Ajouter un exercice</a>
-      <div class="puces">
-        <button class="puce" data-action="serie-haut">${ic(ICONES.haut, 16)} Monter</button>
-        <button class="puce" data-action="serie-bas">${ic(ICONES.bas, 16)} Descendre</button>
-        <button class="puce" data-action="serie-supprimer">${ic(ICONES.croix, 16)} Supprimer la série</button>
-      </div></div>` : ''}
+      ${x.role === 'principale' && corps > 1 ? `<div class="puces"><button class="puce" data-action="serie-supprimer">${ic(ICONES.croix, 16)} Supprimer cette série</button></div>` : ''}
+      </div>` : ''}
   </div>`;
+}
+
+// Groupes musculaires travaillés par le corps de séance.
+const groupesSeance = (s) => [...new Set(s.series.filter((x) => x.role === 'principale')
+  .flatMap((x) => x.exercices.flatMap((e) => (bib?.parId.get(e.id) ? groupesDe(bib.parId.get(e.id)) : []))))];
+
+function partie(s, role, lettres) {
+  const corps = s.series.filter((x) => x.role === 'principale').length;
+  return s.series.map((x, i) => (x.role === role ? blocSerie(s, x, lettres[i], serieOuverte === x.id, role === 'principale' && corps > 1) : '')).join('');
 }
 
 function ecranComposer(p, sid) {
@@ -258,8 +266,13 @@ function ecranComposer(p, sid) {
     <div><h1>Composer ma séance</h1><span class="date">Séance de ${esc(p.prenom)} · ${s.series.length} série${s.series.length > 1 ? 's' : ''} enchaînée${s.series.length > 1 ? 's' : ''} · ${duree}</span></div>
     <label class="champ">Nom de la séance<input data-seance-champ="nom" value="${esc(s.nom)}" maxlength="40" autocomplete="off"></label>
     ${av.length ? `<div class="carte alerte">${ic(ICONES.alerte, 22)}<div>${av.map((a) => `<p>${esc(a.texte)}</p>`).join('')}</div></div>` : ''}
-    ${s.series.map((x, i) => blocSerie(s, x, lettres[i], serieOuverte === x.id)).join('')}
-    <button class="ajout-serie" data-action="serie-ajouter">+ Ajouter une série</button>
+    <div class="carte resume-corps">${schemaComplet(groupesSeance(s), 150)}<div><h2>Ce qui sera travaillé</h2>
+      <p>${esc(GROUPES.filter((g) => groupesSeance(s).includes(g.id)).map((g) => g.nom).join(', ') || 'Ajoutez des exercices au corps de séance.')}</p></div></div>
+    ${partie(s, 'echauffement', lettres)}
+    <h2 class="titre-partie">Corps de séance</h2>
+    <div class="liste-series" data-tri="series">${partie(s, 'principale', lettres)}</div>
+    <button class="ajout-serie" data-action="serie-ajouter">+ Ajouter une série au corps de séance</button>
+    ${partie(s, 'retour', lettres)}
     <div class="puces">
       ${puce('seance-du-jour', s.id, duJour, duJour ? 'Séance du jour ✓' : 'Choisir pour aujourd\'hui')}
       <button class="puce" data-action="seance-dupliquer">Dupliquer</button>
@@ -280,6 +293,7 @@ function ecranChoix(p, sid, serieId) {
   return `<div class="ecran">
     <a class="retour" href="#/seances/${encodeURIComponent(sid)}">${ic(ICONES.retour, 20)} Terminé</a>
     <div><h1>Ajouter des exercices</h1><span class="date">Dans « ${esc(x.nom)} » · ${x.exercices.length} exercice${x.exercices.length > 1 ? 's' : ''}</span></div>
+    ${x.role !== 'principale' ? `<p>${x.role === 'echauffement' ? 'Seulement des exercices qui échauffent : mobilité et cardio léger, niveau débutant.' : 'Seulement du retour au calme : étirements, mobilité, rouleau.'}</p>` : ''}
     <label class="recherche">${ic(ICONES.loupe, 18)}<input type="search" id="recherche-ex" placeholder="Rechercher un exercice" aria-label="Rechercher un exercice" value="${esc(cat.texte)}" autocomplete="off" enterkeyhint="search"></label>
     <div id="filtres-ex" class="ecran" style="gap:12px"></div>
     <div id="compte-ex" class="date" role="status"></div>
@@ -296,7 +310,7 @@ function serieCible(p) {
 // ---------- catalogue d'exercices ----------
 let bib = null, chargement = null;
 // Filtres gardés en mémoire pendant l'utilisation (matériel = celui du profil au départ).
-const cat = { profil: null, texte: '', zones: [], materielSeul: true, materiel: [], categorie: '', niveau: '', doux: false, plus: false, scroll: 0 };
+const cat = { profil: null, texte: '', zones: [], groupes: [], materielSeul: true, materiel: [], categorie: '', niveau: '', doux: false, plus: false, scroll: 0 };
 const nomDe = (liste, id) => liste.find((x) => x.id === id)?.nom ?? id;
 const court = (id) => nomDe(MATERIEL, id).split(' (')[0];
 
@@ -332,7 +346,10 @@ function majCatalogue(p) {
   const zf = document.getElementById('filtres-ex');
   if (!zf || !bib) return;
   const sens = p.zonesSensibles;
-  zf.innerHTML = `<div class="grille-zones">${ZONES.map((z) => puce('cat-zone', z.id, cat.zones.includes(z.id), z.nom)).join('')}</div>
+  const choix = parties()[2] === 'ajouter';
+  zf.innerHTML = `${choix ? `<div class="grille-groupes">${GROUPES.map((g) => `<button class="tuile-groupe" data-action="cat-groupe" data-id="${g.id}" aria-pressed="${cat.groupes.includes(g.id)}">
+      <span class="rond">${silhouette(g.vue, [g.id], 66)}</span>${esc(g.nom)}</button>`).join('')}</div>`
+    : `<div class="grille-zones">${ZONES.map((z) => puce('cat-zone', z.id, cat.zones.includes(z.id), z.nom)).join('')}</div>`}
     <div class="puces">
       ${puce('cat-materiel-seul', '', cat.materielSeul, 'Notre matériel uniquement')}
       ${sens.length ? puce('cat-doux', '', cat.doux, 'Doux pour mes zones sensibles') : ''}
@@ -349,10 +366,11 @@ function majCatalogue(p) {
 }
 
 function majListe(p) {
-  const res = filtrer(bib, { texte: cat.texte, zones: cat.zones, materiel: cat.materielSeul ? cat.materiel : null,
+  const choix = parties()[2] === 'ajouter' ? serieCible(p) : null;
+  const res = filtrer(bib, { texte: cat.texte, zones: choix ? [] : cat.zones, groupes: choix ? cat.groupes : [], partie: choix?.x.role,
+    materiel: cat.materielSeul ? cat.materiel : null,
     categorie: cat.categorie, niveau: cat.niveau, doux: cat.doux, zonesSensibles: p.zonesSensibles });
   document.getElementById('compte-ex').textContent = res.length ? `${res.length} exercice${res.length > 1 ? 's' : ''}` : '';
-  const choix = parties()[2] === 'ajouter' ? serieCible(p) : null;
   const ligne = ({ ex, remplace }) => {
     const l = lignEx(ex, remplace);
     if (!choix) return l;
@@ -478,6 +496,7 @@ document.addEventListener('click', (e) => {
       p.zonesSensibles = p.zonesSensibles.includes(id) ? p.zonesSensibles.filter((z) => z !== id) : [...p.zonesSensibles, id];
       sauver(); b.setAttribute('aria-pressed', p.zonesSensibles.includes(id)); break;
     case 'exporter': exporterSauvegarde(); break;
+    case 'cat-groupe': cat.groupes = cat.groupes.includes(id) ? cat.groupes.filter((g) => g !== id) : [...cat.groupes, id]; majCatalogue(p); break;
     case 'cat-zone': cat.zones = cat.zones.includes(id) ? cat.zones.filter((z) => z !== id) : [...cat.zones, id]; majCatalogue(p); break;
     case 'cat-materiel': cat.materiel = cat.materiel.includes(id) ? cat.materiel.filter((m) => m !== id) : [...cat.materiel, id]; majCatalogue(p); break;
     case 'cat-materiel-seul': cat.materielSeul = !cat.materielSeul; majCatalogue(p); break;
@@ -501,7 +520,7 @@ document.addEventListener('click', (e) => {
     default: if (b.dataset.action.startsWith('serie-') || b.dataset.action.startsWith('seance-') || b.dataset.action.startsWith('ex-')) actionSeance(p, b);
       break;
     case 'cat-raz':
-      cat.profil = null; Object.assign(cat, { texte: '', zones: [], materielSeul: true, categorie: '', niveau: '' });
+      cat.profil = null; Object.assign(cat, { texte: '', zones: [], groupes: [], materielSeul: true, categorie: '', niveau: '' });
       preparerFiltres(p); document.getElementById('recherche-ex').value = ''; majCatalogue(p); break;
   }
 });
@@ -521,15 +540,10 @@ function actionSeance(p, b) {
       const n = nouvelleSerie('principale');
       s.series.splice(avant < 0 ? s.series.length : avant, 0, n); serieOuverte = n.id; break;
     }
-    case 'serie-role': x.role = b.dataset.id; break;
     case 'serie-format': s.series[k] = changerFormat(x, b.dataset.id); break;
-    case 'serie-haut': s.series = deplacer(s.series, k, -1); break;
-    case 'serie-bas': s.series = deplacer(s.series, k, 1); break;
     case 'serie-supprimer':
       if (!confirm(`Supprimer la série « ${x.nom} » et ses ${x.exercices.length} exercice(s) ?`)) return;
       s.series.splice(k, 1); break;
-    case 'ex-haut': x.exercices = deplacer(x.exercices, i, -1); break;
-    case 'ex-bas': x.exercices = deplacer(x.exercices, i, 1); break;
     case 'ex-retirer': x.exercices.splice(i, 1); break;
     case 'seance-du-jour': p.seanceDuJour = s.id; message('Séance du jour choisie.'); break;
     case 'seance-dupliquer': {
@@ -546,6 +560,70 @@ function actionSeance(p, b) {
   if (x) cible = { sid: s.id, serieId: x.id };
   modifie(s);
 }
+
+// ---------- déplacer exercices et séries : appui long puis glisser (doigt ou souris), ou flèches du clavier ----------
+// Pointer events (le glisser-déposer HTML5 ne marche pas au doigt sur iPhone). La poignée a touch-action: none.
+function appliquerOrdre(liste) {
+  const p = profilActif(etat), s = p.seances.find((x) => x.id === parties()[1]);
+  if (!s) return;
+  const items = [...liste.querySelectorAll(':scope > [data-tri-item]')];
+  if (liste.dataset.tri === 'exos') {
+    const x = s.series.find((y) => y.id === liste.closest('[data-serie]').dataset.serie);
+    x.exercices = items.map((el) => x.exercices[Number(el.dataset.i)]);
+    cible = { sid: s.id, serieId: x.id };
+  } else {
+    const ordre = items.map((el) => s.series.find((y) => y.id === el.dataset.id));
+    s.series = [...s.series.filter((y) => y.role === 'echauffement'), ...ordre, ...s.series.filter((y) => y.role === 'retour')];
+  }
+  modifie(s);
+}
+
+let glisse = null;
+document.addEventListener('pointerdown', (e) => {
+  const h = e.target.closest('[data-poignee]');
+  if (!h || e.button > 0) return;
+  const item = h.closest('[data-tri-item]'), liste = item.parentElement;
+  glisse = { h, item, liste, id: e.pointerId, actif: false,
+    minuteur: setTimeout(() => { if (!glisse) return; glisse.actif = true; item.classList.add('glisse'); navigator.vibrate?.(15); }, e.pointerType === 'mouse' ? 0 : 250) };
+  h.setPointerCapture(e.pointerId);
+});
+document.addEventListener('pointermove', (e) => {
+  if (!glisse || e.pointerId !== glisse.id || !glisse.actif) return;
+  e.preventDefault();
+  const { item, liste } = glisse;
+  for (const autre of liste.querySelectorAll(':scope > [data-tri-item]')) {
+    if (autre === item) continue;
+    const r = autre.getBoundingClientRect();
+    if (e.clientY > r.top && e.clientY < r.bottom) {
+      const apres = e.clientY > r.top + r.height / 2;
+      liste.insertBefore(item, apres ? autre.nextSibling : autre);
+      break;
+    }
+  }
+});
+function finGlisse(e) {
+  if (!glisse || e.pointerId !== glisse.id) return;
+  const { item, liste, actif, minuteur } = glisse;
+  clearTimeout(minuteur); glisse = null; item.classList.remove('glisse');
+  if (actif && e.type === 'pointerup') appliquerOrdre(liste); else if (actif) rendre(true);
+}
+document.addEventListener('pointerup', finGlisse);
+document.addEventListener('pointercancel', finGlisse);
+document.addEventListener('contextmenu', (e) => { if (e.target.closest('[data-poignee]')) e.preventDefault(); });
+document.addEventListener('keydown', (e) => {
+  const h = e.target.closest?.('[data-poignee]');
+  if (!h || (e.key !== 'ArrowUp' && e.key !== 'ArrowDown')) return;
+  e.preventDefault();
+  const item = h.closest('[data-tri-item]'), liste = item.parentElement;
+  const voisin = e.key === 'ArrowUp' ? item.previousElementSibling : item.nextElementSibling;
+  if (!voisin) return;
+  liste.insertBefore(item, e.key === 'ArrowUp' ? voisin : voisin.nextSibling);
+  const label = h.getAttribute('aria-label'), nouvelIndex = [...liste.children].indexOf(item);
+  appliquerOrdre(liste);
+  // Remet le focus sur la poignée déplacée après le nouveau rendu.
+  const cible2 = [...document.querySelectorAll('[data-poignee]')].find((x) => x.getAttribute('aria-label') === label);
+  cible2?.focus(); message(`Position ${nouvelIndex + 1}`);
+});
 
 // Mémorise la position dans la liste pour y revenir après la fiche.
 document.addEventListener('click', (e) => {

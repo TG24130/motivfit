@@ -42,9 +42,9 @@ test('avertissements : échauffement manquant, mal placé, trop court ; série v
   assert.deepEqual(verifier(s), []);
   const sans = { ...s, series: s.series.slice(1) };
   assert.equal(verifier(sans)[0].type, 'echauffement');
-  s.series[0].reglages.duree = 3;
+  s.series[0].reglages.dureeFixe = 3;
   assert.match(verifier(s)[0].texte, /trop court/);
-  s.series[0].reglages.duree = 5;
+  s.series[0].reglages.dureeFixe = 5;
   assert.match(verifier({ ...s, series: deplacer(s.series, 0, 1) })[0].texte, /première/);
   const exos = new Map([['squat', { id: 'squat', nom: 'Squat', sollicite: ['genoux'] }]]);
   assert.equal(verifier(s, { exos, zonesSensibles: ['genoux'] })[0].type, 'sensible');
@@ -73,10 +73,30 @@ test('réordonner, changer de format, résumé', () => {
 
 test('normaliser : valeurs hors limites corrigées, champs inconnus ignorés', () => {
   const s = normaliserSeance({ id: 's', nom: 'S', series: [{ id: 'a', role: 'bidon', format: 'circuit', reglages: { effort: 9999, tours: 'x' }, exercices: [{ id: 'squat' }, null, { id: 3 }] }] });
-  assert.equal(s.series[0].role, 'principale');
-  assert.equal(s.series[0].reglages.effort, 600);
-  assert.equal(s.series[0].reglages.tours, 3);
-  assert.deepEqual(s.series[0].exercices, [{ id: 'squat', detail: '' }]);
+  assert.deepEqual(s.series.map((x) => x.role), ['echauffement', 'principale', 'retour']);
+  const a = s.series[1];
+  assert.equal(a.reglages.effort, 600);
+  assert.equal(a.reglages.tours, 3);
+  assert.deepEqual(a.exercices, [{ id: 'squat', detail: '' }]);
+});
+
+test('3 parties fixes : formats permis, ancien format « durée fixe » converti', () => {
+  const e = nouvelleSerie('echauffement', 'circuit', id);
+  assert.equal(changerFormat(e, 'tabata'), e);
+  assert.equal(changerFormat(e, 'series').format, 'series');
+  assert.equal(changerFormat(e, 'series').reglages.dureeFixe, 5);
+  const s = normaliserSeance({ series: [
+    { id: 'r', role: 'retour', format: 'duree', reglages: { duree: 7 }, exercices: [] },
+    { id: 'w', role: 'echauffement', format: 'tabata', reglages: {}, exercices: [] },
+    { id: 'c', role: 'principale', nom: 'Circuit', format: 'tabata', reglages: {}, exercices: [] }] });
+  assert.deepEqual(s.series.map((x) => x.id), ['w', 'c', 'r']);
+  assert.equal(s.series[0].format, 'circuit');
+  assert.equal(s.series[1].nom, 'Corps de séance');
+  assert.equal(s.series[2].format, 'circuit');
+  assert.equal(dureeSerie(s.series[2]), 7 * 60);
+  const c = { ...nouvelleSerie('principale', 'circuit', id), exercices: ex('a') };
+  c.reglages.dureeFixe = 12;
+  assert.equal(dureeSerie(c), 720);
 });
 
 test('export / import garde les séances et la séance du jour', () => {

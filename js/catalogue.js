@@ -4,17 +4,64 @@
 // Minuscules sans accents, pour chercher « epaule » comme « Épaule ».
 export const normaliser = (s) => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
 
-// Prépare la bibliothèque : index par id + nom normalisé pour la recherche.
+// Noms anglais courants des exercices écrits à la main (les autres gardent leur nom d'origine dans source.id).
+export const ALIAS = {
+  'coquillage': 'clamshell', 'coquillage-a-l-elastique': 'clamshell band', 'chien-d-arret-bras-et-jambe-opposes': 'bird dog',
+  'chaise-contre-le-mur': 'wall sit', 'pompes-sur-les-genoux': 'knee push up pushup', 'pompes-contre-le-mur': 'wall push up pushup',
+  'marche-sur-place-genoux-hauts': 'high knees march', 'swing-a-deux-mains-au-kettlebell': 'kettlebell swing',
+  'montee-sur-pointes-au-poids-du-corps': 'calf raise', 'montee-sur-pointes-sur-le-premier-barreau': 'calf raise wall bars',
+  'gainage-sur-les-genoux': 'plank knees', 'ouverture-de-hanche-a-quatre-pattes': 'fire hydrant',
+  'abduction-de-hanche-allonge-sur-le-cote': 'side lying hip abduction leg raise', 'respiration-lente-de-retour-au-calme': 'breathing cool down',
+  'suspension-a-la-barre': 'dead hang', 'releve-de-genoux-suspendu': 'hanging knee raise', 'releve-de-genoux-dos-a-l-espalier': 'knee raise wall bars',
+  'traction-negative': 'negative pull up pullup', 'pompes-inclinees-sur-un-barreau': 'incline push up pushup',
+  'squat-tenu-a-l-espalier': 'assisted squat', 'fente-tenue-a-l-espalier': 'assisted lunge', 'pont-fessier-pieds-sur-un-barreau': 'glute bridge',
+  'equilibre-sur-une-jambe-a-l-espalier': 'single leg balance', 'etirement-des-ischios-pied-sur-un-barreau': 'hamstring stretch',
+  'etirement-des-pectoraux-au-montant-de-l-espalier': 'chest stretch', 'etirement-du-flanc-tenu-a-l-espalier': 'side stretch',
+  'rotation-du-buste-tenu-a-l-espalier': 'torso rotation twist', 'grimpeur-en-appui-sur-l-espalier': 'mountain climber'
+};
+
+// Groupes musculaires pour un tri fin (plus précis que les 8 zones). `vue` : face ou dos du schéma du corps.
+export const GROUPES = [
+  { id: 'pectoraux', nom: 'Pectoraux', vue: 'face', muscles: ['pectoraux'] },
+  { id: 'epaules', nom: 'Épaules', vue: 'face', muscles: ['épaules (deltoïdes)'] },
+  { id: 'biceps', nom: 'Biceps', vue: 'face', muscles: ['biceps'] },
+  { id: 'avant-bras', nom: 'Avant-bras', vue: 'face', muscles: ['avant-bras'] },
+  { id: 'abdos', nom: 'Abdos', vue: 'face', muscles: ['abdominaux'] },
+  { id: 'quadriceps', nom: 'Quadriceps', vue: 'face', muscles: ['quadriceps'] },
+  { id: 'adducteurs', nom: 'Adducteurs', vue: 'face', muscles: ['adducteurs'] },
+  { id: 'abducteurs', nom: 'Abducteurs', vue: 'face', muscles: ['abducteurs (moyen fessier)'] },
+  { id: 'trapezes', nom: 'Trapèzes', vue: 'dos', muscles: ['trapèzes', 'cou'] },
+  { id: 'dos', nom: 'Dos / grand dorsal', vue: 'dos', muscles: ['grand dorsal', 'milieu du dos'] },
+  { id: 'lombaires', nom: 'Lombaires', vue: 'dos', muscles: ['bas du dos'] },
+  { id: 'triceps', nom: 'Triceps', vue: 'dos', muscles: ['triceps'] },
+  { id: 'fessiers', nom: 'Fessiers', vue: 'dos', muscles: ['fessiers'] },
+  { id: 'ischios', nom: 'Ischio-jambiers', vue: 'dos', muscles: ['ischio-jambiers'] },
+  { id: 'mollets', nom: 'Mollets', vue: 'dos', muscles: ['mollets'] }
+];
+const GROUPE_DU_MUSCLE = new Map(GROUPES.flatMap((g) => g.muscles.map((m) => [m, g.id])));
+export const groupesDe = (ex) => [...new Set(ex.muscles.map((m) => GROUPE_DU_MUSCLE.get(m)).filter(Boolean))];
+
+// Exercices proposés selon la partie de la séance.
+export function pourPartie(ex, partie) {
+  if (partie === 'echauffement') return (ex.categorie === 'mobilite' || ex.categorie === 'cardio') && ex.niveau === 1;
+  if (partie === 'retour') return ex.categorie === 'etirement' || ex.categorie === 'mobilite' || ex.materiel.includes('rouleau');
+  return true;
+}
+
+// Texte cherché : nom français, nom anglais d'origine, alias, muscles.
+const texteRecherche = (e) => [e.nom, e.source?.id?.replace(/_/g, ' '), ALIAS[e.id], ...(e.muscles || [])].filter(Boolean).join(' ');
+
+// Prépare la bibliothèque : index par id + textes normalisés pour le tri et la recherche.
 export function preparer(exercices) {
-  const liste = exercices.map((e) => ({ ...e, _cle: normaliser(e.nom) }))
-    .sort((a, b) => a._cle.localeCompare(b._cle));
+  const liste = exercices.map((e) => ({ ...e, _tri: normaliser(e.nom), _cle: normaliser(texteRecherche(e)) }))
+    .sort((a, b) => a._tri.localeCompare(b._tri));
   return { liste, parId: new Map(liste.map((e) => [e.id, e])) };
 }
 
-// Tous les mots tapés doivent apparaître dans le nom (ordre libre, accents ignorés).
+// Tous les mots tapés doivent apparaître (ordre libre, accents ignorés) dans le nom, le nom anglais ou les muscles.
 export function correspondRecherche(ex, texte) {
   const mots = normaliser(texte).split(/\s+/).filter(Boolean);
-  const cle = ex._cle ?? normaliser(ex.nom);
+  const cle = ex._cle ?? normaliser(texteRecherche(ex));
   return mots.every((m) => cle.includes(m));
 }
 
@@ -23,7 +70,7 @@ export const faisableAvec = (ex, materiel) => ex.materiel.every((m) => materiel.
 
 export const estSensible = (ex, zonesSensibles) => ex.sollicite.some((z) => zonesSensibles.includes(z));
 
-// Filtres : { texte, zones: [], materiel: [] | null, categorie, niveau, doux, zonesSensibles: [] }
+// Filtres : { texte, zones: [], groupes: [], partie, materiel: [] | null, categorie, niveau, doux, zonesSensibles: [] }
 // Avec « doux », un exercice qui sollicite une zone sensible est remplacé par son alternative douce
 // (si elle passe les autres filtres et n'est pas elle-même sensible), sinon il est caché.
 // Renvoie [{ ex, remplace }] où `remplace` est l'exercice d'origine quand on montre sa version douce.
@@ -31,6 +78,8 @@ export function filtrer(bib, f = {}) {
   const sens = f.zonesSensibles || [];
   const passe = (e) =>
     (!f.zones?.length || e.zones.some((z) => f.zones.includes(z))) &&
+    (!f.groupes?.length || groupesDe(e).some((g) => f.groupes.includes(g))) &&
+    (!f.partie || pourPartie(e, f.partie)) &&
     (!f.materiel || faisableAvec(e, f.materiel)) &&
     (!f.categorie || e.categorie === f.categorie) &&
     (!f.niveau || e.niveau === Number(f.niveau));

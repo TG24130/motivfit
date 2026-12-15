@@ -146,3 +146,24 @@ nav.onglets svg { stroke: currentColor; }
 .bouton-plus.ajoute { background: var(--carte2); border: 1.5px solid var(--acc); }
 .bouton-plus.ajoute svg { stroke: var(--acc); }
 .bouton:disabled { opacity: .45; }
+
+/* ---------- étape 5 bis : parties, glisser, schéma du corps ---------- */
+.titre-partie { margin-top: 4px; }
+.liste-series { display: flex; flex-direction: column; gap: 8px; }
+.ligne-tete { display: flex; align-items: center; gap: 6px; }
+.poignee { width: 40px; height: 44px; border: none; background: transparent; display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; cursor: grab; border-radius: 10px; }
+.poignee svg { stroke: var(--tres-doux); }
+.glisse { outline: 2px solid var(--acc); box-shadow: 0 8px 24px rgba(0, 0, 0, .5); position: relative; z-index: 5; opacity: .95; }
+.glisse .poignee { cursor: grabbing; }
+.glisse .poignee svg { stroke: var(--acc); }
+.champ small { color: var(--tres-doux); }
+.resume-corps { flex-direction: row; align-items: center; gap: 14px; }
+.resume-corps svg { flex-shrink: 0; }
+.grille-groupes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px 6px; }
+.tuile-groupe { background: transparent; border: none; padding: 0; display: flex; flex-direction: column; align-items: center; gap: 6px;
+  font-size: 12px; font-weight: 600; color: var(--texte); text-align: center; line-height: 1.2; }
+.tuile-groupe .rond { width: 70px; height: 70px; border-radius: 35px; background: var(--carte); display: flex; align-items: center; justify-content: center;
+  border: 2px solid transparent; overflow: hidden; }
+.tuile-groupe[aria-pressed="true"] .rond { border-color: var(--acc); background: var(--carte2); }
+.tuile-groupe[aria-pressed="true"] { color: var(--acc); }

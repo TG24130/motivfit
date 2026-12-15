@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { normaliser, preparer, filtrer, alternativeDouce, variantes, zonesTouchees } from '../js/catalogue.js';
+import { normaliser, preparer, filtrer, alternativeDouce, variantes, zonesTouchees, groupesDe, pourPartie, GROUPES, ALIAS } from '../js/catalogue.js';
 
 const ex = (id, nom, o = {}) => ({ id, nom, zones: ['jambes'], muscles: ['quadriceps'], materiel: ['poids-corps'], niveau: 1,
   categorie: 'renforcement', sollicite: [], alternativeDouce: null, images: [], ...o });
@@ -74,4 +74,34 @@ test('service worker : chaque fichier de la bibliothèque est mis en cache', () 
   const idx = JSON.parse(readFileSync(new URL('../donnees/index.json', import.meta.url), 'utf8'));
   const zones = [...sw.matchAll(/'([a-z-]+)'/g)].map((m) => `exercices-${m[1]}.json`);
   for (const f of idx.fichiers) assert.ok(zones.includes(f), f);
+});
+
+const vraie = () => {
+  const D = new URL('../donnees/', import.meta.url);
+  const idx = JSON.parse(readFileSync(new URL('index.json', D), 'utf8'));
+  return preparer(idx.fichiers.flatMap((f) => JSON.parse(readFileSync(new URL(f, D), 'utf8'))));
+};
+
+test('recherche aussi dans les noms anglais, les alias et les muscles', () => {
+  const b = vraie();
+  const noms = (t) => filtrer(b, { texte: t }).map((r) => r.ex.id);
+  assert.ok(noms('clamshell').includes('coquillage'));
+  assert.ok(noms('bird dog').includes('chien-d-arret-bras-et-jambe-opposes'));
+  assert.ok(noms('crunches').length > 0);
+  assert.ok(noms('butterfly').length > 0);
+  assert.ok(noms('ischio').length > 10);
+  for (const id of Object.keys(ALIAS)) assert.ok(b.parId.has(id), `alias sans exercice : ${id}`);
+});
+
+test('groupes musculaires et parties de séance', () => {
+  const b = vraie();
+  const tous = new Set(b.liste.flatMap((e) => e.muscles));
+  for (const m of tous) assert.ok(GROUPES.some((g) => g.muscles.includes(m)), `muscle sans groupe : ${m}`);
+  const fess = filtrer(b, { groupes: ['fessiers'] }).map((r) => r.ex);
+  assert.ok(fess.length > 20 && fess.every((e) => groupesDe(e).includes('fessiers')));
+  const ech = filtrer(b, { partie: 'echauffement' }).map((r) => r.ex);
+  assert.ok(ech.length >= 20 && ech.every((e) => e.niveau === 1 && ['mobilite', 'cardio'].includes(e.categorie)));
+  const ret = filtrer(b, { partie: 'retour' }).map((r) => r.ex);
+  assert.ok(ret.length >= 40 && ret.every((e) => pourPartie(e, 'retour')));
+  assert.ok(!ret.some((e) => e.categorie === 'cardio' && !e.materiel.includes('rouleau')));
 });
