@@ -1,0 +1,1897 @@
+[
+ {
+  "id": "crunch",
+  "nom": "Crunch",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le dos, genoux pliés, pieds à plat.",
+   "Mains croisées sur la poitrine ou aux tempes.",
+   "Enroule le haut du dos pour décoller les épaules.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Tirer sur la nuque",
+   "Décoller le bas du dos"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Crunches/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Crunches/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Crunches",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "releve-de-buste-aux-trois-quarts",
+  "nom": "Relevé de buste aux trois quarts",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé, genoux pliés, pieds calés.",
+   "Mains aux tempes.",
+   "Monte le buste vers les genoux.",
+   "Redescends aux trois quarts seulement, sans reposer le dos."
+  ],
+  "erreurs": [
+   "Tirer sur la nuque",
+   "Prendre de l'élan"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": "crunch",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/3_4_Sit-Up/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/3_4_Sit-Up/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "3_4_Sit-Up",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "releve-de-buste",
+  "nom": "Relevé de buste",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps",
+   "tapis-sol"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé, genoux pliés, pieds calés sous l'espalier.",
+   "Bras croisés sur la poitrine.",
+   "Monte le buste jusqu'aux genoux.",
+   "Redescends en déroulant le dos."
+  ],
+  "erreurs": [
+   "Se jeter en arrière",
+   "Tirer sur la nuque"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": "crunch",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Sit-Up/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Sit-Up/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Sit-Up",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "crunch-velo",
+  "nom": "Crunch vélo",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé, mains aux tempes, jambes levées genoux pliés.",
+   "Amène un coude vers le genou opposé en tendant l'autre jambe.",
+   "Alterne comme en pédalant.",
+   "Garde le bas du dos au sol."
+  ],
+  "erreurs": [
+   "Tirer sur la nuque",
+   "Aller trop vite"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Air_Bike/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Air_Bike/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Air_Bike",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "touche-talons-alternes",
+  "nom": "Touche-talons alternés",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé, genoux pliés, épaules légèrement décollées.",
+   "Bras le long du corps.",
+   "Penche-toi sur le côté pour toucher un talon.",
+   "Alterne les côtés."
+  ],
+  "erreurs": [
+   "Reposer la tête",
+   "Tirer sur la nuque"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Alternate_Heel_Touchers/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Alternate_Heel_Touchers/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Alternate_Heel_Touchers",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "releve-de-bassin-genoux-plies",
+  "nom": "Relevé de bassin genoux pliés",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé, jambes levées genoux pliés à 90°.",
+   "Bras au sol.",
+   "Décolle les fesses en ramenant les genoux vers la poitrine.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Balancer les jambes",
+   "Pousser avec les bras"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent-Knee_Hip_Raise/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent-Knee_Hip_Raise/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Bent-Knee_Hip_Raise",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "releve-de-jambes-vers-le-plafond",
+  "nom": "Relevé de jambes vers le plafond",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé, jambes tendues vers le plafond.",
+   "Mains au sol.",
+   "Pousse les pieds vers le plafond en décollant les fesses.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Prendre de l'élan",
+   "Plier les jambes"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": "crunch-inverse",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bottoms_Up/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bottoms_Up/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Bottoms_Up",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "planche-fesses-en-l-air",
+  "nom": "Planche fesses en l'air",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "En planche sur les avant-bras.",
+   "Monte les fesses vers le plafond.",
+   "Redescends en planche, corps droit.",
+   "Enchaîne lentement."
+  ],
+  "erreurs": [
+   "Creuser le dos en revenant",
+   "Aller trop vite"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Butt-Ups/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Butt-Ups/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Butt-Ups",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "cocon",
+  "nom": "Cocon",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé, bras tendus derrière la tête, jambes tendues.",
+   "Ramène en même temps genoux et buste l'un vers l'autre.",
+   "Bras vers les pieds.",
+   "Reviens allongé lentement."
+  ],
+  "erreurs": [
+   "Cambrer le dos en revenant",
+   "Prendre de l'élan"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cocoons/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cocoons/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Cocoons",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "crunch-croise",
+  "nom": "Crunch croisé",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé, genoux pliés, mains aux tempes.",
+   "Monte un coude vers le genou opposé.",
+   "Redescends lentement.",
+   "Alterne les côtés."
+  ],
+  "erreurs": [
+   "Tirer sur la nuque",
+   "Bouger seulement le coude"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cross-Body_Crunch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cross-Body_Crunch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Cross-Body_Crunch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "crunch-bras-tendus",
+  "nom": "Crunch bras tendus",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé, genoux pliés, bras tendus au-dessus de la tête.",
+   "Garde les bras dans le prolongement du buste.",
+   "Enroule le haut du dos.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Lancer les bras",
+   "Décoller le bas du dos"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Crunch_-_Hands_Overhead/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Crunch_-_Hands_Overhead/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Crunch_-_Hands_Overhead",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "insecte-mort",
+  "nom": "Insecte mort",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé, bras tendus vers le plafond, genoux pliés à 90° au-dessus des hanches.",
+   "Plaque le bas du dos au sol.",
+   "Tends un bras en arrière et la jambe opposée vers l'avant.",
+   "Reviens et alterne."
+  ],
+  "erreurs": [
+   "Bas du dos qui décolle",
+   "Aller trop vite"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dead_Bug/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dead_Bug/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Dead_Bug",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "crunch-sur-banc-decline",
+  "nom": "Crunch sur banc décliné",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le banc décliné, pieds calés.",
+   "Mains aux tempes.",
+   "Enroule le haut du dos.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Tirer sur la nuque",
+   "Se laisser tomber"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Decline_Crunch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Decline_Crunch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Decline_Crunch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "crunch-inverse-sur-banc-decline",
+  "nom": "Crunch inversé sur banc décliné",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le banc décliné, tête en haut, mains tenant le banc.",
+   "Genoux pliés.",
+   "Ramène les genoux vers la poitrine en décollant les fesses.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Balancer les jambes",
+   "Redescendre d'un coup"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Decline_Reverse_Crunch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Decline_Reverse_Crunch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Decline_Reverse_Crunch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "coude-au-genou",
+  "nom": "Coude au genou",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé, une cheville posée sur le genou opposé.",
+   "Mains aux tempes.",
+   "Monte le coude opposé vers le genou levé.",
+   "Fais la série puis change de côté."
+  ],
+  "erreurs": [
+   "Tirer sur la nuque",
+   "Aller trop vite"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Elbow_to_Knee/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Elbow_to_Knee/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Elbow_to_Knee",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "ramene-de-genoux-allonge-sur-le-banc",
+  "nom": "Ramené de genoux allongé sur le banc",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le banc, mains tenant le banc derrière la tête.",
+   "Jambes tendues au-dessus du sol.",
+   "Ramène les genoux vers la poitrine.",
+   "Tends à nouveau les jambes sans les poser."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Poser les pieds"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Flat_Bench_Leg_Pull-In/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Flat_Bench_Leg_Pull-In/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Flat_Bench_Leg_Pull-In",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "releve-de-jambes-sur-le-banc",
+  "nom": "Relevé de jambes sur le banc",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le banc, mains tenant le banc.",
+   "Jambes tendues.",
+   "Monte les jambes à la verticale.",
+   "Redescends lentement sans toucher le sol."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Redescendre d'un coup"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": "ramene-de-genoux-allonge-sur-le-banc",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Flat_Bench_Lying_Leg_Raise/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Flat_Bench_Lying_Leg_Raise/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Flat_Bench_Lying_Leg_Raise",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "ramene-de-genoux-assis-sur-le-banc",
+  "nom": "Ramené de genoux assis sur le banc",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis au bout du banc, mains sur les bords, buste penché en arrière.",
+   "Jambes tendues devant.",
+   "Ramène les genoux vers la poitrine.",
+   "Tends à nouveau les jambes."
+  ],
+  "erreurs": [
+   "Arrondir le dos",
+   "Poser les pieds"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Flat_Bench_Leg_Pull-In/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Flat_Bench_Leg_Pull-In/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Seated_Flat_Bench_Leg_Pull-In",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "releve-de-jambes-suspendu",
+  "nom": "Relevé de jambes suspendu",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "espalier"
+  ],
+  "niveau": 3,
+  "categorie": "renforcement",
+  "consignes": [
+   "Suspendu à la barre, bras tendus.",
+   "Jambes tendues ou genoux pliés.",
+   "Monte les jambes jusqu'à l'horizontale.",
+   "Redescends lentement sans te balancer."
+  ],
+  "erreurs": [
+   "Se balancer",
+   "Lâcher la descente"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "releve-de-genoux-dos-a-l-espalier",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hanging_Leg_Raise/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hanging_Leg_Raise/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Hanging_Leg_Raise",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "releve-de-genoux-en-appui-aux-dips",
+  "nom": "Relevé de genoux en appui aux dips",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "En appui sur les poignées de dips, bras tendus, dos droit.",
+   "Ramène les genoux vers la poitrine.",
+   "Garde les épaules basses.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Hausser les épaules",
+   "Balancer les jambes"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "releve-de-genoux-dos-a-l-espalier",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Knee_Hip_Raise_On_Parallel_Bars/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Knee_Hip_Raise_On_Parallel_Bars/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Knee_Hip_Raise_On_Parallel_Bars",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "releve-en-v",
+  "nom": "Relevé en V",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé, bras tendus derrière la tête, jambes tendues.",
+   "Monte en même temps jambes et buste.",
+   "Touche tes pieds en haut.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Plier les jambes"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": "crunch-inverse",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Jackknife_Sit-Up/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Jackknife_Sit-Up/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Jackknife_Sit-Up",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "ramene-de-genoux-au-sol",
+  "nom": "Ramené de genoux au sol",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé, mains sous les fesses, jambes tendues au-dessus du sol.",
+   "Ramène les genoux vers la poitrine.",
+   "Tends les jambes sans les poser.",
+   "Répète lentement."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Poser les pieds"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg_Pull-In/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg_Pull-In/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Leg_Pull-In",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "crunch-oblique-au-sol",
+  "nom": "Crunch oblique au sol",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé, genoux pliés basculés d'un côté.",
+   "Mains aux tempes.",
+   "Monte les épaules vers le plafond.",
+   "Redescends lentement, puis change de côté."
+  ],
+  "erreurs": [
+   "Tirer sur la nuque",
+   "Aller trop vite"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Oblique_Crunches_-_On_The_Floor/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Oblique_Crunches_-_On_The_Floor/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Oblique_Crunches_-_On_The_Floor",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "gainage-planche",
+  "nom": "Gainage (planche)",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Sur les avant-bras et la pointe des pieds.",
+   "Coudes sous les épaules.",
+   "Corps droit des talons à la tête, abdos et fessiers serrés.",
+   "Tiens en respirant calmement."
+  ],
+  "erreurs": [
+   "Fesses trop hautes",
+   "Bas du dos creusé",
+   "Bloquer la respiration"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Plank/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Plank/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Plank",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "crunch-inverse",
+  "nom": "Crunch inversé",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé, bras au sol, genoux pliés à 90° en l'air.",
+   "Ramène les genoux vers la poitrine en décollant les fesses.",
+   "Redescends lentement.",
+   "Garde la tête au sol."
+  ],
+  "erreurs": [
+   "Balancer les jambes",
+   "Pousser avec les bras"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Reverse_Crunch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Reverse_Crunch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Reverse_Crunch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rotation-russe",
+  "nom": "Rotation russe",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "bas du dos"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis, genoux pliés, buste penché en arrière, dos droit.",
+   "Mains jointes devant la poitrine.",
+   "Tourne le buste d'un côté puis de l'autre.",
+   "Pieds au sol pour débuter, levés pour corser."
+  ],
+  "erreurs": [
+   "Dos arrondi",
+   "Tourner seulement les bras"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": "presse-anti-rotation-poulie",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Russian_Twist/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Russian_Twist/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Russian_Twist",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "ciseaux",
+  "nom": "Ciseaux",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé, mains sous les fesses.",
+   "Jambes tendues levées à 30 cm du sol.",
+   "Croise et décroise les jambes.",
+   "Garde le bas du dos au sol."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Plier les genoux"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Scissor_Kick/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Scissor_Kick/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Scissor_Kick",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "gainage-lateral",
+  "nom": "Gainage latéral",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le côté, appui sur l'avant-bras, coude sous l'épaule.",
+   "Jambes tendues, pieds l'un sur l'autre.",
+   "Monte les hanches pour aligner le corps.",
+   "Tiens puis change de côté."
+  ],
+  "erreurs": [
+   "Hanches qui tombent",
+   "Buste qui bascule en avant"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Bridge/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Bridge/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Side_Bridge",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "crunch-lateral-allonge",
+  "nom": "Crunch latéral allongé",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le côté, main du dessus à la tempe.",
+   "Monte en même temps la jambe et le buste.",
+   "Rapproche coude et genou.",
+   "Redescends puis change de côté."
+  ],
+  "erreurs": [
+   "Rouler sur le dos",
+   "Aller trop vite"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": "crunch-oblique-au-sol",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Jackknife/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Jackknife/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Side_Jackknife",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "planche-araignee",
+  "nom": "Planche araignée",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "pectoraux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "En position de pompe, bras tendus.",
+   "Ramène un genou vers le coude du même côté.",
+   "Reviens et alterne.",
+   "Garde les hanches basses."
+  ],
+  "erreurs": [
+   "Fesses en l'air",
+   "Aller trop vite"
+  ],
+  "sollicite": [
+   "poignets"
+  ],
+  "alternativeDouce": "presse-anti-rotation-avec-rotation-poulie",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Spider_Crawl/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Spider_Crawl/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Spider_Crawl",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rentrer-le-ventre-vacuum",
+  "nom": "Rentrer le ventre (vacuum)",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout ou à quatre pattes.",
+   "Expire à fond.",
+   "Rentre le nombril vers la colonne le plus possible.",
+   "Tiens 10 à 20 secondes puis relâche."
+  ],
+  "erreurs": [
+   "Bloquer la respiration trop longtemps",
+   "Hausser les épaules"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Stomach_Vacuum/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Stomach_Vacuum/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Stomach_Vacuum",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "touche-pieds",
+  "nom": "Touche-pieds",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé, jambes tendues vers le plafond.",
+   "Bras tendus vers les pieds.",
+   "Décolle les épaules pour toucher les pieds.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Plier les jambes",
+   "Tirer avec le cou"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Toe_Touchers/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Toe_Touchers/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Toe_Touchers",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "crunch-genoux-ramenes",
+  "nom": "Crunch genoux ramenés",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé, genoux ramenés vers la poitrine.",
+   "Mains aux tempes.",
+   "Monte les épaules vers les genoux.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Tirer sur la nuque",
+   "Bouger les jambes"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Tuck_Crunch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Tuck_Crunch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Tuck_Crunch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "roule-de-barre-a-genoux",
+  "nom": "Roulé de barre à genoux",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "bas du dos",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "barre",
+   "disques",
+   "tapis-sol"
+  ],
+  "niveau": 3,
+  "categorie": "renforcement",
+  "consignes": [
+   "À genoux, mains sur la barre chargée de disques ronds.",
+   "Fais rouler la barre devant toi, corps gainé.",
+   "Va aussi loin que possible sans creuser le dos.",
+   "Reviens en contractant les abdos."
+  ],
+  "erreurs": [
+   "Creuser le dos",
+   "Aller trop loin trop tôt"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": "gainage-planche",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Ab_Rollout_-_On_Knees/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Ab_Rollout_-_On_Knees/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Barbell_Ab_Rollout_-_On_Knees",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "inclinaison-laterale-haltere",
+  "nom": "Inclinaison latérale (haltère)",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "halteres",
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, haltère dans une main, l'autre main sur la tête.",
+   "Penche-toi du côté de l'haltère.",
+   "Remonte en contractant l'autre côté.",
+   "Fais la série puis change de côté."
+  ],
+  "erreurs": [
+   "Pencher en avant",
+   "Charge trop lourde"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": "lanceur-de-sorts-halteres",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Side_Bend/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Side_Bend/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Dumbbell_Side_Bend",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "lanceur-de-sorts-halteres",
+  "nom": "Lanceur de sorts (haltères)",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "fessiers",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "halteres"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, haltères à deux mains sur le côté d'une hanche.",
+   "Fais passer les haltères devant toi jusqu'à l'autre épaule en tournant le buste.",
+   "Reviens.",
+   "Alterne les côtés."
+  ],
+  "erreurs": [
+   "Tourner les genoux",
+   "Charge trop lourde"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Spell_Caster/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Spell_Caster/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Spell_Caster",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "moulin-a-vent-au-kettlebell",
+  "nom": "Moulin à vent au kettlebell",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "fessiers",
+   "ischio-jambiers",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "kettlebell"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Kettlebell bras tendu au-dessus de la tête, pieds écartés.",
+   "Regarde le kettlebell.",
+   "Penche-toi sur le côté opposé, main libre vers le pied.",
+   "Remonte, puis change de côté."
+  ],
+  "erreurs": [
+   "Plier le bras qui tient",
+   "Dos arrondi"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": "passage-du-kettlebell-autour-des-jambes",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kettlebell_Windmill/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kettlebell_Windmill/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Kettlebell_Windmill",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "huit-au-kettlebell",
+  "nom": "Huit au kettlebell",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "ischio-jambiers",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "kettlebell"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Pieds écartés, genoux fléchis, buste penché, dos plat.",
+   "Passe le kettlebell d'une main à l'autre entre les jambes.",
+   "Dessine un huit autour des jambes.",
+   "Garde le dos plat."
+  ],
+  "erreurs": [
+   "Dos arrondi",
+   "Aller trop vite"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kettlebell_Figure_8/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kettlebell_Figure_8/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Kettlebell_Figure_8",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "passage-du-kettlebell-autour-des-jambes",
+  "nom": "Passage du kettlebell autour des jambes",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "fessiers",
+   "ischio-jambiers",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "kettlebell"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, kettlebell dans une main.",
+   "Fais-le passer derrière les jambes à l'autre main.",
+   "Puis autour de la taille.",
+   "Change de sens."
+  ],
+  "erreurs": [
+   "Dos arrondi",
+   "Lâcher prise"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kettlebell_Pass_Between_The_Legs/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kettlebell_Pass_Between_The_Legs/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Kettlebell_Pass_Between_The_Legs",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "crunch-a-genoux-a-la-poulie-haute",
+  "nom": "Crunch à genoux à la poulie haute",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "À genoux face à la poulie haute, corde ou barre tenue près du visage.",
+   "Enroule le dos pour amener les coudes vers les cuisses.",
+   "Les hanches ne bougent pas.",
+   "Remonte lentement."
+  ],
+  "erreurs": [
+   "Tirer avec les bras",
+   "Bouger les hanches"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Crunch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Crunch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Cable_Crunch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "presse-anti-rotation-poulie",
+  "nom": "Presse anti-rotation (poulie)",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "pectoraux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "De profil, poignée de la poulie à hauteur de poitrine, tenue à deux mains.",
+   "Pousse les mains devant toi.",
+   "Résiste à la rotation, tiens 2 secondes.",
+   "Ramène et change de côté après la série."
+  ],
+  "erreurs": [
+   "Laisser le buste tourner",
+   "Hausser les épaules"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pallof_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pallof_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Pallof_Press",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "presse-anti-rotation-avec-rotation-poulie",
+  "nom": "Presse anti-rotation avec rotation (poulie)",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "pectoraux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "De profil, poignée tenue à deux mains devant la poitrine.",
+   "Tourne le buste à l'opposé de la poulie.",
+   "Reviens lentement au centre.",
+   "Change de côté après la série."
+  ],
+  "erreurs": [
+   "Tourner les genoux",
+   "Aller trop vite"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pallof_Press_With_Rotation/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pallof_Press_With_Rotation/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Pallof_Press_With_Rotation",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "bucheron-a-la-poulie-haute",
+  "nom": "Bûcheron à la poulie haute",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "De profil, poignée de la poulie haute tenue à deux mains.",
+   "Tire en diagonale vers la hanche opposée.",
+   "Pivote sur le pied arrière.",
+   "Reviens lentement."
+  ],
+  "erreurs": [
+   "Tirer avec les bras seulement",
+   "Dos arrondi"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Cable_Wood_Chop/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Cable_Wood_Chop/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Standing_Cable_Wood_Chop",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "bucheron-inverse-a-la-poulie-basse",
+  "nom": "Bûcheron inversé à la poulie basse",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "De profil, poignée de la poulie basse à deux mains.",
+   "Tire en diagonale vers le haut, au-dessus de l'épaule opposée.",
+   "Bras tendus.",
+   "Reviens lentement."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Plier les bras"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Cable_Lift/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Cable_Lift/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Standing_Cable_Lift",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rotation-du-buste-a-la-poulie",
+  "nom": "Rotation du buste à la poulie",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis ou debout de profil, poignée à deux mains, bras tendus.",
+   "Tourne le buste à l'opposé de la poulie.",
+   "Reviens lentement.",
+   "Change de côté."
+  ],
+  "erreurs": [
+   "Tourner avec les bras seulement",
+   "Aller trop vite"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": "presse-anti-rotation-poulie",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Russian_Twists/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Russian_Twists/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Cable_Russian_Twists",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "crunch-inverse-a-la-poulie-basse",
+  "nom": "Crunch inversé à la poulie basse",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé, pieds vers la poulie basse, sangle aux chevilles.",
+   "Genoux pliés à 90°.",
+   "Ramène les genoux vers la poitrine.",
+   "Reviens lentement."
+  ],
+  "erreurs": [
+   "Balancer",
+   "Décoller la tête"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Reverse_Crunch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Reverse_Crunch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Cable_Reverse_Crunch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "inclinaison-laterale-a-la-poulie-haute",
+  "nom": "Inclinaison latérale à la poulie haute",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "De profil, poignée de la poulie haute tenue au-dessus de la tête.",
+   "Penche-toi à l'opposé de la poulie.",
+   "Reviens lentement.",
+   "Change de côté."
+  ],
+  "erreurs": [
+   "Pencher en avant",
+   "Plier le bras"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_High-Pulley_Cable_Side_Bends/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_High-Pulley_Cable_Side_Bends/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "One-Arm_High-Pulley_Cable_Side_Bends",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rotation-avec-disque",
+  "nom": "Rotation avec disque",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis, genoux pliés, buste penché en arrière.",
+   "Tiens un disque devant la poitrine.",
+   "Tourne le buste d'un côté puis de l'autre.",
+   "Garde le dos droit."
+  ],
+  "erreurs": [
+   "Dos arrondi",
+   "Disque trop lourd"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Plate_Twist/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Plate_Twist/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Plate_Twist",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "crunch-oblique-sur-banc-decline",
+  "nom": "Crunch oblique sur banc décliné",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le banc décliné, pieds calés.",
+   "Une main à la tempe.",
+   "Monte en tournant le coude vers le genou opposé.",
+   "Redescends lentement et alterne."
+  ],
+  "erreurs": [
+   "Tirer sur la nuque",
+   "Se laisser tomber"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Decline_Oblique_Crunch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Decline_Oblique_Crunch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Decline_Oblique_Crunch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "ramene-de-genoux-assis-au-sol",
+  "nom": "Ramené de genoux assis au sol",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis au sol, mains derrière les fesses, buste penché en arrière.",
+   "Jambes tendues au-dessus du sol.",
+   "Ramène les genoux vers la poitrine.",
+   "Tends les jambes sans poser les pieds."
+  ],
+  "erreurs": [
+   "Arrondir le dos",
+   "Poser les pieds"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Leg_Tucks/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Leg_Tucks/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Seated_Leg_Tucks",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "crunch-a-genoux-avec-rotation-poulie-haute",
+  "nom": "Crunch à genoux avec rotation (poulie haute)",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "À genoux face à la poulie haute, barre ou corde près du visage.",
+   "Enroule le dos en amenant un coude vers le genou opposé.",
+   "Remonte lentement.",
+   "Alterne les côtés."
+  ],
+  "erreurs": [
+   "Tirer avec les bras",
+   "Bouger les hanches"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kneeling_Cable_Crunch_With_Alternating_Oblique_Twists/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kneeling_Cable_Crunch_With_Alternating_Oblique_Twists/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Kneeling_Cable_Crunch_With_Alternating_Oblique_Twists",
+   "licence": "Unlicense (domaine public)"
+  }
+ }
+]

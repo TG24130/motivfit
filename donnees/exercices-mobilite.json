@@ -1,0 +1,2900 @@
+[
+ {
+  "id": "cercles-de-bras",
+  "nom": "Cercles de bras",
+  "zones": [
+   "mobilite",
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "trapèzes"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Debout, bras tendus sur les côtés à l'horizontale.",
+   "Fais de petits cercles vers l'avant.",
+   "Agrandis peu à peu les cercles.",
+   "Recommence vers l'arrière."
+  ],
+  "erreurs": [
+   "Hausser les épaules",
+   "Plier les coudes"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Arm_Circles/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Arm_Circles/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Arm_Circles",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "cercles-d-epaules",
+  "nom": "Cercles d'épaules",
+  "zones": [
+   "mobilite",
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "trapèzes"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Debout, bras relâchés le long du corps.",
+   "Monte les épaules vers les oreilles.",
+   "Fais-les rouler vers l'arrière puis vers le bas.",
+   "Fais 10 tours, puis vers l'avant."
+  ],
+  "erreurs": [
+   "Aller trop vite",
+   "Bouger la tête"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Shoulder_Circles/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Shoulder_Circles/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Shoulder_Circles",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "cercles-de-chevilles",
+  "nom": "Cercles de chevilles",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "mollets"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Assis ou debout en appui, un pied levé.",
+   "Fais de grands cercles avec la pointe du pied.",
+   "10 tours dans chaque sens.",
+   "Change de pied."
+  ],
+  "erreurs": [
+   "Bouger toute la jambe",
+   "Aller trop vite"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Ankle_Circles/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Ankle_Circles/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Ankle_Circles",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "cercles-de-genoux",
+  "nom": "Cercles de genoux",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "mollets",
+   "ischio-jambiers",
+   "quadriceps"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Debout, pieds joints, genoux fléchis, mains sur les genoux.",
+   "Fais de petits cercles avec les genoux.",
+   "10 tours dans un sens puis dans l'autre.",
+   "Reste dans une petite amplitude."
+  ],
+  "erreurs": [
+   "Forcer l'amplitude",
+   "Descendre trop bas"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Knee_Circles/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Knee_Circles/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Knee_Circles",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "cercles-de-poignets",
+  "nom": "Cercles de poignets",
+  "zones": [
+   "mobilite",
+   "bras"
+  ],
+  "muscles": [
+   "avant-bras"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Bras tendus devant toi, poings fermés.",
+   "Fais tourner les poignets.",
+   "10 tours dans chaque sens.",
+   "Ouvre et ferme les mains pour finir."
+  ],
+  "erreurs": [
+   "Bouger les bras",
+   "Aller trop vite"
+  ],
+  "sollicite": [
+   "poignets"
+  ],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Wrist_Circles/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Wrist_Circles/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Wrist_Circles",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "cercles-de-hanches-debout",
+  "nom": "Cercles de hanches debout",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "abducteurs (moyen fessier)",
+   "adducteurs"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Debout, mains sur les hanches, pieds écartés.",
+   "Dessine de grands cercles avec le bassin.",
+   "10 tours dans un sens.",
+   "Puis dans l'autre."
+  ],
+  "erreurs": [
+   "Bouger les épaules",
+   "Plier les genoux"
+  ],
+  "sollicite": [
+   "tfl"
+  ],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Hip_Circles/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Hip_Circles/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Standing_Hip_Circles",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "cercles-de-hanche-a-quatre-pattes",
+  "nom": "Cercles de hanche à quatre pattes",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "abducteurs (moyen fessier)",
+   "adducteurs"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "À quatre pattes, dos plat.",
+   "Lève un genou plié sur le côté.",
+   "Dessine de grands cercles avec le genou.",
+   "Change de sens, puis de jambe."
+  ],
+  "erreurs": [
+   "Creuser le dos",
+   "Basculer le buste"
+  ],
+  "sollicite": [
+   "tfl"
+  ],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hip_Circles_prone/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hip_Circles_prone/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Hip_Circles_prone",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "balancement-de-jambe-avant-arriere",
+  "nom": "Balancement de jambe avant-arrière",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Debout de profil, une main sur l'espalier ou un mur.",
+   "Balance la jambe extérieure d'avant en arrière.",
+   "Augmente peu à peu l'amplitude.",
+   "10 fois, puis change de jambe."
+  ],
+  "erreurs": [
+   "Lancer trop fort d'emblée",
+   "Pencher le buste"
+  ],
+  "sollicite": [
+   "ischios"
+  ],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Front_Leg_Raises/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Front_Leg_Raises/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Front_Leg_Raises",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "balancement-de-jambe-lateral",
+  "nom": "Balancement de jambe latéral",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "adducteurs"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Debout face à l'espalier ou un mur, mains en appui.",
+   "Balance une jambe sur le côté puis devant l'autre jambe.",
+   "Augmente peu à peu l'amplitude.",
+   "10 fois, puis change de jambe."
+  ],
+  "erreurs": [
+   "Tourner le bassin",
+   "Lancer trop fort"
+  ],
+  "sollicite": [
+   "tfl"
+  ],
+  "alternativeDouce": "etirement-de-l-aine-allonge-sur-le-cote",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Leg_Raises/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Leg_Raises/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Side_Leg_Raises",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "balancement-des-bras-vers-le-haut",
+  "nom": "Balancement des bras vers le haut",
+  "zones": [
+   "mobilite",
+   "dos"
+  ],
+  "muscles": [
+   "grand dorsal"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Debout, pieds largeur d'épaules.",
+   "Balance les bras tendus devant toi jusqu'au-dessus de la tête.",
+   "Augmente peu à peu l'amplitude.",
+   "Fais 5 à 10 balancements."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Lancer trop fort"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dynamic_Back_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dynamic_Back_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Dynamic_Back_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "ouverture-dynamique-de-la-poitrine",
+  "nom": "Ouverture dynamique de la poitrine",
+  "zones": [
+   "mobilite",
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "milieu du dos"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Debout, bras tendus devant toi.",
+   "Ouvre les bras en arrière, à hauteur d'épaules.",
+   "Ramène-les devant.",
+   "Fais 10 ouvertures de plus en plus amples."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Hausser les épaules"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dynamic_Chest_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dynamic_Chest_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Dynamic_Chest_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "le-chat-et-la-vache",
+  "nom": "Le chat et la vache",
+  "zones": [
+   "mobilite",
+   "dos"
+  ],
+  "muscles": [
+   "bas du dos",
+   "milieu du dos",
+   "trapèzes"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "À quatre pattes, mains sous les épaules.",
+   "Arrondis le dos en rentrant le menton.",
+   "Creuse doucement le dos en regardant devant.",
+   "Enchaîne lentement avec la respiration."
+  ],
+  "erreurs": [
+   "Aller trop vite",
+   "Bloquer la respiration"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cat_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cat_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Cat_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "la-chenille",
+  "nom": "La chenille",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Debout, penche-toi et pose les mains au sol, genoux un peu fléchis si besoin.",
+   "Avance les mains jusqu'à la position de pompe.",
+   "Ramène les pieds à petits pas vers les mains.",
+   "Redresse-toi et recommence."
+  ],
+  "erreurs": [
+   "Creuser le dos en planche",
+   "Forcer sur les ischios"
+  ],
+  "sollicite": [
+   "ischios",
+   "poignets"
+  ],
+  "alternativeDouce": "balancement-de-jambe-avant-arriere",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Inchworm/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Inchworm/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Inchworm",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "fente-avec-rotation-du-buste",
+  "nom": "Fente avec rotation du buste",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "mollets",
+   "fessiers",
+   "quadriceps"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 2,
+  "categorie": "mobilite",
+  "consignes": [
+   "Fente avant, mains au sol à l'intérieur du pied avant.",
+   "Descends le coude vers la cheville.",
+   "Tourne le buste et lève le bras vers le plafond.",
+   "Reviens et change de côté."
+  ],
+  "erreurs": [
+   "Genou arrière qui s'écrase au sol",
+   "Aller trop vite"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Worlds_Greatest_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Worlds_Greatest_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Worlds_Greatest_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "essuie-glace-jambe-tendue",
+  "nom": "Essuie-glace jambe tendue",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "abducteurs (moyen fessier)",
+   "fessiers",
+   "ischio-jambiers",
+   "bas du dos"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 2,
+  "categorie": "mobilite",
+  "consignes": [
+   "Allongé sur le dos, bras en croix, jambes tendues.",
+   "Lève une jambe et croise-la au-dessus du corps vers la main opposée.",
+   "Garde les épaules au sol.",
+   "Reviens et change de côté."
+  ],
+  "erreurs": [
+   "Décoller les épaules",
+   "Lancer la jambe"
+  ],
+  "sollicite": [
+   "tfl",
+   "dos"
+  ],
+  "alternativeDouce": "cercles-de-hanche-a-quatre-pattes",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Windmills/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Windmills/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Windmills",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "bascule-du-bassin-debout",
+  "nom": "Bascule du bassin debout",
+  "zones": [
+   "mobilite",
+   "dos"
+  ],
+  "muscles": [
+   "bas du dos",
+   "fessiers"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Debout, genoux légèrement fléchis, mains sur les hanches.",
+   "Bascule le bassin vers l'avant en creusant un peu.",
+   "Puis vers l'arrière en rentrant les fesses.",
+   "Enchaîne lentement 10 fois."
+  ],
+  "erreurs": [
+   "Bouger les épaules",
+   "Forcer l'amplitude"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Pelvic_Tilt/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Pelvic_Tilt/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Standing_Pelvic_Tilt",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "passage-du-baton-derriere-la-tete",
+  "nom": "Passage du bâton derrière la tête",
+  "zones": [
+   "mobilite",
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "biceps",
+   "pectoraux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Debout, bâton ou manche à balai tenu mains très écartées devant les cuisses.",
+   "Bras tendus, monte le bâton au-dessus de la tête.",
+   "Continue jusque derrière toi si ça passe sans douleur.",
+   "Reviens devant ; écarte plus les mains si besoin."
+  ],
+  "erreurs": [
+   "Plier les coudes",
+   "Forcer dans la douleur"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "etirement-bras-en-haut-et-en-arriere",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Round_The_World_Shoulder_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Round_The_World_Shoulder_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Round_The_World_Shoulder_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-des-ischios-a-90-90",
+  "nom": "Étirement des ischios à 90-90",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "mollets"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Allongé, une jambe tendue au sol.",
+   "Plie l'autre hanche et le genou à 90°, mains derrière la cuisse.",
+   "Tends doucement le genou jusqu'à sentir l'étirement.",
+   "Tiens 20 secondes, puis change de jambe."
+  ],
+  "erreurs": [
+   "Forcer à tendre",
+   "Décoller le bassin"
+  ],
+  "sollicite": [
+   "ischios"
+  ],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/90_90_Hamstring/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/90_90_Hamstring/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "90_90_Hamstring",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-des-quadriceps-a-quatre-pattes",
+  "nom": "Étirement des quadriceps à quatre pattes",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "À quatre pattes.",
+   "Attrape un pied avec la main du même côté.",
+   "Rapproche doucement le talon des fesses.",
+   "Tiens 20 secondes, puis change."
+  ],
+  "erreurs": [
+   "Creuser le dos",
+   "Tirer brusquement"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/All_Fours_Quad_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/All_Fours_Quad_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "All_Fours_Quad_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-du-fessier-allonge-figure-4",
+  "nom": "Étirement du fessier allongé (figure 4)",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "fessiers"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Allongé, genoux pliés, pieds au sol.",
+   "Pose une cheville sur le genou opposé.",
+   "Attrape la cuisse du dessous et ramène les jambes vers toi.",
+   "Tiens 20 à 30 secondes, puis change."
+  ],
+  "erreurs": [
+   "Décoller la tête",
+   "Tirer trop fort"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Ankle_On_The_Knee/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Ankle_On_The_Knee/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Ankle_On_The_Knee",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-du-mollet-contre-le-mur",
+  "nom": "Étirement du mollet contre le mur",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "mollets"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Face au mur, mains en appui.",
+   "Recule une jambe, talon au sol, jambe tendue.",
+   "Avance le bassin jusqu'à sentir l'étirement.",
+   "Tiens 20 à 30 secondes, puis change."
+  ],
+  "erreurs": [
+   "Décoller le talon",
+   "Pied arrière tourné vers l'extérieur"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Calf_Stretch_Hands_Against_Wall/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Calf_Stretch_Hands_Against_Wall/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Calf_Stretch_Hands_Against_Wall",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "posture-de-l-enfant",
+  "nom": "Posture de l'enfant",
+  "zones": [
+   "mobilite",
+   "dos"
+  ],
+  "muscles": [
+   "bas du dos",
+   "fessiers",
+   "milieu du dos"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "À genoux, assieds-toi sur les talons.",
+   "Penche le buste en avant, bras tendus au sol.",
+   "Pose le front au sol et relâche.",
+   "Respire calmement 30 secondes."
+  ],
+  "erreurs": [
+   "Forcer si les genoux font mal",
+   "Hausser les épaules"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Childs_Pose/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Childs_Pose/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Childs_Pose",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-de-la-nuque-menton-poitrine",
+  "nom": "Étirement de la nuque menton poitrine",
+  "zones": [
+   "mobilite",
+   "epaules"
+  ],
+  "muscles": [
+   "cou",
+   "trapèzes"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Debout ou assis, dos droit.",
+   "Rentre le menton vers la poitrine.",
+   "Pose les mains sur l'arrière de la tête sans tirer.",
+   "Tiens 20 secondes."
+  ],
+  "erreurs": [
+   "Tirer sur la tête",
+   "Arrondir le dos"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Chin_To_Chest_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Chin_To_Chest_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Chin_To_Chest_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "torsion-assise",
+  "nom": "Torsion assise",
+  "zones": [
+   "mobilite",
+   "dos"
+  ],
+  "muscles": [
+   "bas du dos",
+   "abducteurs (moyen fessier)",
+   "fessiers"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Assis, jambe gauche tendue, pied droit croisé par-dessus, genou plié.",
+   "Bras gauche contre le genou droit.",
+   "Tourne le buste vers la droite.",
+   "Tiens 20 secondes, puis change."
+  ],
+  "erreurs": [
+   "Arrondir le dos",
+   "Forcer la rotation"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dancers_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dancers_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Dancers_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "coudes-en-arriere",
+  "nom": "Coudes en arrière",
+  "zones": [
+   "mobilite",
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Debout, mains dans le bas du dos, doigts vers le bas.",
+   "Ramène doucement les coudes l'un vers l'autre.",
+   "Ouvre la poitrine.",
+   "Tiens 15 à 20 secondes."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Pousser la tête en avant"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Elbows_Back/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Elbows_Back/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Elbows_Back",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-de-l-aine-et-du-dos-papillon-enroule",
+  "nom": "Étirement de l'aine et du dos (papillon enroulé)",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "adducteurs"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Assis, plantes des pieds jointes, genoux ouverts.",
+   "Mains derrière la tête.",
+   "Enroule le dos vers l'avant, coudes vers l'intérieur des cuisses.",
+   "Tiens 20 secondes."
+  ],
+  "erreurs": [
+   "Forcer avec les coudes",
+   "Bloquer la respiration"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Groin_and_Back_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Groin_and_Back_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Groin_and_Back_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "genoux-contre-la-poitrine",
+  "nom": "Genoux contre la poitrine",
+  "zones": [
+   "mobilite",
+   "dos"
+  ],
+  "muscles": [
+   "bas du dos",
+   "fessiers"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Allongé sur le dos.",
+   "Ramène les deux genoux contre la poitrine.",
+   "Entoure-les de tes bras.",
+   "Tiens 30 secondes en respirant."
+  ],
+  "erreurs": [
+   "Décoller la tête",
+   "Tirer trop fort"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hug_Knees_To_Chest/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hug_Knees_To_Chest/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Hug_Knees_To_Chest",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "torsion-allongee-genou-croise",
+  "nom": "Torsion allongée genou croisé",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "fessiers",
+   "abducteurs (moyen fessier)",
+   "bas du dos"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Allongé, jambe droite tendue.",
+   "Plie la jambe gauche et bascule le genou vers la droite.",
+   "Garde les épaules au sol.",
+   "Tiens 20 à 30 secondes, puis change."
+  ],
+  "erreurs": [
+   "Décoller l'épaule opposée",
+   "Forcer le genou au sol"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Knee_Across_The_Body/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Knee_Across_The_Body/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Knee_Across_The_Body",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-des-avant-bras-a-genoux",
+  "nom": "Étirement des avant-bras à genoux",
+  "zones": [
+   "mobilite",
+   "bras"
+  ],
+  "muscles": [
+   "avant-bras"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "À genoux, mains au sol, doigts tournés vers les genoux.",
+   "Recule doucement les fesses vers les talons.",
+   "Garde les paumes à plat.",
+   "Tiens 20 secondes."
+  ],
+  "erreurs": [
+   "Forcer d'un coup",
+   "Décoller les paumes"
+  ],
+  "sollicite": [
+   "poignets"
+  ],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kneeling_Forearm_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kneeling_Forearm_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Kneeling_Forearm_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-du-psoas-a-genoux",
+  "nom": "Étirement du psoas à genoux",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Un genou au sol sur le tapis, l'autre pied devant.",
+   "Rentre les fesses et avance doucement le bassin.",
+   "Buste droit.",
+   "Tiens 30 secondes, puis change."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Genou avant qui dépasse beaucoup"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kneeling_Hip_Flexor/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kneeling_Hip_Flexor/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Kneeling_Hip_Flexor",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-des-ischios-jambe-levee",
+  "nom": "Étirement des ischios jambe levée",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Allongé, un genou plié pied au sol.",
+   "Lève l'autre jambe vers le plafond.",
+   "Tiens l'arrière de la cuisse et tire doucement.",
+   "Tiens 30 secondes, puis change."
+  ],
+  "erreurs": [
+   "Forcer à tendre le genou",
+   "Décoller les fesses"
+  ],
+  "sollicite": [
+   "ischios"
+  ],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg-Up_Hamstring_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg-Up_Hamstring_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Leg-Up_Hamstring_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rotation-du-buste-debout",
+  "nom": "Rotation du buste debout",
+  "zones": [
+   "mobilite",
+   "dos"
+  ],
+  "muscles": [
+   "milieu du dos",
+   "abdominaux",
+   "grand dorsal",
+   "bas du dos"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Debout, pieds largeur d'épaules, mains sur les hanches.",
+   "Tourne le buste d'un côté jusqu'à sentir l'étirement.",
+   "Tiens 10 à 15 secondes.",
+   "Change de côté."
+  ],
+  "erreurs": [
+   "Tourner les hanches",
+   "Forcer"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Middle_Back_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Middle_Back_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Middle_Back_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-des-quadriceps-allonge-sur-le-cote",
+  "nom": "Étirement des quadriceps allongé sur le côté",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Allongé sur le côté, tête sur le bras.",
+   "Attrape le pied du dessus.",
+   "Ramène le talon vers la fesse, genoux alignés.",
+   "Tiens 20 secondes, puis change."
+  ],
+  "erreurs": [
+   "Creuser le dos",
+   "Écarter le genou"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/On_Your_Side_Quad_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/On_Your_Side_Quad_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "On_Your_Side_Quad_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-du-grand-dorsal-contre-le-mur",
+  "nom": "Étirement du grand dorsal contre le mur",
+  "zones": [
+   "mobilite",
+   "dos"
+  ],
+  "muscles": [
+   "grand dorsal"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Debout, avant-bras posé contre un mur ou un montant de l'espalier, au-dessus de la tête.",
+   "Penche-toi doucement vers le bras.",
+   "Sens l'étirement sur le côté du dos.",
+   "Tiens 20 secondes, puis change."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Forcer l'épaule"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One_Arm_Against_Wall/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One_Arm_Against_Wall/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "One_Arm_Against_Wall",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-des-quadriceps-sur-le-ventre",
+  "nom": "Étirement des quadriceps sur le ventre",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "abdominaux",
+   "biceps",
+   "pectoraux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Allongé sur le ventre.",
+   "Plie un genou et attrape le pied.",
+   "Rapproche doucement le talon de la fesse.",
+   "Tiens 20 secondes, puis change."
+  ],
+  "erreurs": [
+   "Soulever le bassin",
+   "Tirer brusquement"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One_Half_Locust/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One_Half_Locust/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "One_Half_Locust",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "un-genou-contre-la-poitrine",
+  "nom": "Un genou contre la poitrine",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "fessiers",
+   "ischio-jambiers",
+   "bas du dos"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Allongé sur le dos, jambes tendues.",
+   "Ramène un genou contre la poitrine avec les mains.",
+   "L'autre jambe reste au sol.",
+   "Tiens 20 secondes, puis change."
+  ],
+  "erreurs": [
+   "Décoller la tête",
+   "Plier l'autre jambe"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One_Knee_To_Chest/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One_Knee_To_Chest/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "One_Knee_To_Chest",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "grandissement-bras-au-ciel",
+  "nom": "Grandissement bras au ciel",
+  "zones": [
+   "mobilite",
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "pectoraux",
+   "avant-bras",
+   "grand dorsal",
+   "triceps"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Debout, doigts croisés, paumes vers le plafond.",
+   "Tends les bras au-dessus de la tête, épaules basses.",
+   "Grandis-toi au maximum.",
+   "Tiens 15 secondes."
+  ],
+  "erreurs": [
+   "Hausser les épaules",
+   "Cambrer le dos"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Overhead_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Overhead_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Overhead_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-du-coureur",
+  "nom": "Étirement du coureur",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "mollets"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Fente basse, mains au sol de chaque côté du pied avant.",
+   "Recule les fesses en tendant la jambe avant.",
+   "Garde le talon avant au sol.",
+   "Tiens 20 secondes, puis change."
+  ],
+  "erreurs": [
+   "Dos arrondi",
+   "Forcer l'étirement"
+  ],
+  "sollicite": [
+   "ischios"
+  ],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Runners_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Runners_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Runners_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-du-mollet-assis",
+  "nom": "Étirement du mollet assis",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "mollets",
+   "ischio-jambiers",
+   "bas du dos"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Assis, jambes tendues.",
+   "Attrape la pointe d'un pied (ou passe une serviette autour).",
+   "Tire-la doucement vers toi.",
+   "Tiens 20 secondes, puis change."
+  ],
+  "erreurs": [
+   "Arrondir le dos",
+   "Plier le genou"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Calf_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Calf_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Seated_Calf_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-des-ischios-assis",
+  "nom": "Étirement des ischios assis",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "mollets"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Assis, jambes tendues devant.",
+   "Penche le buste en avant, dos droit.",
+   "Va chercher les tibias ou les pieds.",
+   "Tiens 20 à 30 secondes."
+  ],
+  "erreurs": [
+   "Arrondir fortement le dos",
+   "Faire des à-coups"
+  ],
+  "sollicite": [
+   "ischios"
+  ],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Floor_Hamstring_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Floor_Hamstring_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Seated_Floor_Hamstring_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-de-l-epaule-bras-croise",
+  "nom": "Étirement de l'épaule bras croisé",
+  "zones": [
+   "mobilite",
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Debout, passe un bras tendu devant la poitrine.",
+   "Avec l'autre main, rapproche-le de toi au niveau du coude.",
+   "Garde l'épaule basse.",
+   "Tiens 20 secondes, puis change."
+  ],
+  "erreurs": [
+   "Hausser l'épaule",
+   "Tourner le buste"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Shoulder_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Shoulder_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Shoulder_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-de-l-aine-allonge-sur-le-cote",
+  "nom": "Étirement de l'aine allongé sur le côté",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "adducteurs",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Allongé sur le côté, genou du dessous plié devant.",
+   "Lève la jambe du dessus.",
+   "Tiens-la par la cheville ou le mollet.",
+   "Tiens 20 secondes, puis change."
+  ],
+  "erreurs": [
+   "Rouler en arrière",
+   "Forcer"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Lying_Groin_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Lying_Groin_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Side_Lying_Groin_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-lateral-de-la-nuque",
+  "nom": "Étirement latéral de la nuque",
+  "zones": [
+   "mobilite",
+   "epaules"
+  ],
+  "muscles": [
+   "cou"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Assis ou debout, dos droit.",
+   "Penche l'oreille vers l'épaule.",
+   "Pose doucement la main sur la tête sans tirer.",
+   "Tiens 20 secondes, puis change."
+  ],
+  "erreurs": [
+   "Hausser l'autre épaule",
+   "Tirer sur la tête"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Neck_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Neck_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Side_Neck_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-du-flanc-allonge",
+  "nom": "Étirement du flanc allongé",
+  "zones": [
+   "mobilite",
+   "dos"
+  ],
+  "muscles": [
+   "grand dorsal"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Allongé sur le côté gauche, genou gauche plié devant.",
+   "Jambe droite tendue derrière, pied au sol.",
+   "Tends le bras droit au-dessus de la tête.",
+   "Tiens 20 secondes, puis change."
+  ],
+  "erreurs": [
+   "Basculer en avant",
+   "Bloquer la respiration"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side-Lying_Floor_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side-Lying_Floor_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Side-Lying_Floor_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-du-psoas-debout",
+  "nom": "Étirement du psoas debout",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Debout, grand pas en avant, pied arrière sur la pointe.",
+   "Rentre les fesses.",
+   "Plie légèrement la jambe avant et avance le bassin.",
+   "Tiens 20 secondes, puis change."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Pencher le buste"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Hip_Flexors/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Hip_Flexors/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Standing_Hip_Flexors",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-lateral-debout",
+  "nom": "Étirement latéral debout",
+  "zones": [
+   "mobilite",
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Debout, pieds un peu écartés, genoux souples.",
+   "Main droite sur la hanche, bras gauche tendu au-dessus de la tête.",
+   "Penche-toi vers la droite.",
+   "Tiens 15 secondes, puis change."
+  ],
+  "erreurs": [
+   "Pencher en avant",
+   "Bloquer les genoux"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Lateral_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Lateral_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Standing_Lateral_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-du-tendon-d-achille",
+  "nom": "Étirement du tendon d'Achille",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "mollets"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Face au mur, mains en appui, un pied en arrière.",
+   "Plie les deux genoux, talon arrière au sol.",
+   "Descends doucement jusqu'à sentir le bas du mollet.",
+   "Tiens 20 secondes, puis change."
+  ],
+  "erreurs": [
+   "Décoller le talon",
+   "Forcer"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Soleus_And_Achilles_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Soleus_And_Achilles_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Standing_Soleus_And_Achilles_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "toucher-les-pieds-debout",
+  "nom": "Toucher les pieds debout",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "mollets"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Debout, pieds joints, genoux souples.",
+   "Enroule le buste vers le sol.",
+   "Va aussi bas que possible sans forcer.",
+   "Remonte lentement en déroulant le dos."
+  ],
+  "erreurs": [
+   "Faire des à-coups",
+   "Remonter d'un bloc"
+  ],
+  "sollicite": [
+   "ischios",
+   "dos"
+  ],
+  "alternativeDouce": "ecart-assis",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Toe_Touches/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Toe_Touches/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Standing_Toe_Touches",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "ecart-assis",
+  "nom": "Écart assis",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "adducteurs",
+   "mollets"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Assis, jambes tendues écartées en V.",
+   "Mains au sol devant toi.",
+   "Penche le buste en avant, dos droit.",
+   "Tiens 15 à 20 secondes."
+  ],
+  "erreurs": [
+   "Arrondir le dos",
+   "Plier les genoux"
+  ],
+  "sollicite": [
+   "ischios"
+  ],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/The_Straddle/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/The_Straddle/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "The_Straddle",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-du-triceps-sur-le-cote",
+  "nom": "Étirement du triceps sur le côté",
+  "zones": [
+   "mobilite",
+   "bras"
+  ],
+  "muscles": [
+   "triceps",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Debout, lève un bras plié derrière la tête.",
+   "Attrape le coude avec l'autre main.",
+   "Penche-toi du côté de la main qui tire.",
+   "Tiens 20 secondes, puis change."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Tirer fort"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Tricep_Side_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Tricep_Side_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Tricep_Side_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-du-triceps",
+  "nom": "Étirement du triceps",
+  "zones": [
+   "mobilite",
+   "bras"
+  ],
+  "muscles": [
+   "triceps",
+   "grand dorsal"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Debout, lève un bras et plie-le, main dans le dos.",
+   "L'autre main pousse doucement le coude.",
+   "Garde la tête droite.",
+   "Tiens 20 secondes, puis change."
+  ],
+  "erreurs": [
+   "Pencher la tête",
+   "Forcer"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Triceps_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Triceps_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Triceps_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-du-haut-du-dos",
+  "nom": "Étirement du haut du dos",
+  "zones": [
+   "mobilite",
+   "dos"
+  ],
+  "muscles": [
+   "milieu du dos"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Debout, doigts croisés devant toi, pouces vers le bas.",
+   "Arrondis le haut du dos.",
+   "Pousse les mains loin devant.",
+   "Tiens 20 secondes."
+  ],
+  "erreurs": [
+   "Hausser les épaules",
+   "Bloquer la respiration"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Upper_Back_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Upper_Back_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Upper_Back_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-bras-en-haut-et-en-arriere",
+  "nom": "Étirement bras en haut et en arrière",
+  "zones": [
+   "mobilite",
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "pectoraux",
+   "grand dorsal"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Debout, bras tendus au-dessus de la tête, paumes jointes.",
+   "Pousse doucement les mains vers le haut et l'arrière.",
+   "Garde le dos droit.",
+   "Tiens 15 secondes."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Hausser les épaules"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Upward_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Upward_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Upward_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "inclinaison-laterale-assis",
+  "nom": "Inclinaison latérale assis",
+  "zones": [
+   "mobilite",
+   "dos"
+  ],
+  "muscles": [
+   "grand dorsal",
+   "bas du dos"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Assis droit sur le banc.",
+   "Lève un bras au-dessus de la tête.",
+   "Penche-toi de l'autre côté, l'autre main tient le banc.",
+   "Tiens 10 secondes, puis change."
+  ],
+  "erreurs": [
+   "Pencher en avant",
+   "Forcer"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Chair_Lower_Back_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Chair_Lower_Back_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Chair_Lower_Back_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-de-la-poitrine-au-baton",
+  "nom": "Étirement de la poitrine au bâton",
+  "zones": [
+   "mobilite",
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Debout, bâton ou manche à balai tenu derrière le dos, mains écartées.",
+   "Bras tendus, éloigne doucement le bâton du dos.",
+   "Ouvre la poitrine.",
+   "Tiens 15 à 20 secondes."
+  ],
+  "erreurs": [
+   "Pencher le buste en avant",
+   "Forcer sur les épaules"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Chest_And_Front_Of_Shoulder_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Chest_And_Front_Of_Shoulder_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Chest_And_Front_Of_Shoulder_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-des-ischios-a-l-elastique",
+  "nom": "Étirement des ischios à l'élastique",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "elastiques"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Allongé, une jambe levée vers le plafond, l'autre au sol.",
+   "Passe l'élastique sous le pied levé.",
+   "Tire doucement pour rapprocher la jambe.",
+   "Tiens 20 à 30 secondes, puis change."
+  ],
+  "erreurs": [
+   "Décoller le bassin",
+   "Tirer fort"
+  ],
+  "sollicite": [
+   "ischios"
+  ],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hamstring_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hamstring_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Hamstring_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-de-la-bandelette-a-l-elastique",
+  "nom": "Étirement de la bandelette à l'élastique",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "abducteurs (moyen fessier)"
+  ],
+  "materiel": [
+   "elastiques"
+  ],
+  "niveau": 2,
+  "categorie": "etirement",
+  "consignes": [
+   "Allongé sur le dos, élastique autour d'un pied.",
+   "Jambe tendue, amène-la en travers du corps.",
+   "Garde les épaules au sol.",
+   "Tiens 20 à 30 secondes, puis change."
+  ],
+  "erreurs": [
+   "Décoller l'épaule opposée",
+   "Plier le genou"
+  ],
+  "sollicite": [
+   "tfl"
+  ],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/IT_Band_and_Glute_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/IT_Band_and_Glute_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "IT_Band_and_Glute_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-des-quadriceps-a-l-elastique",
+  "nom": "Étirement des quadriceps à l'élastique",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps"
+  ],
+  "materiel": [
+   "elastiques"
+  ],
+  "niveau": 2,
+  "categorie": "etirement",
+  "consignes": [
+   "Allongé sur le côté, élastique autour du pied du dessus.",
+   "Plie le genou et tire le talon vers la fesse.",
+   "Pousse la hanche vers l'avant.",
+   "Tiens 20 secondes, puis change."
+  ],
+  "erreurs": [
+   "Creuser le dos",
+   "Tirer brusquement"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Quad_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Quad_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Quad_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rotation-du-buste-assis",
+  "nom": "Rotation du buste assis",
+  "zones": [
+   "mobilite",
+   "dos"
+  ],
+  "muscles": [
+   "milieu du dos",
+   "grand dorsal",
+   "bas du dos",
+   "cou",
+   "trapèzes"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Assis droit sur le banc, pieds au sol.",
+   "Mains derrière la tête, coudes ouverts.",
+   "Tourne le buste d'un côté, sans forcer.",
+   "Reviens et change de côté."
+  ],
+  "erreurs": [
+   "Tourner les hanches",
+   "Rentrer le menton fort"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Spinal_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Spinal_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Spinal_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-des-biceps-debout",
+  "nom": "Étirement des biceps debout",
+  "zones": [
+   "mobilite",
+   "bras"
+  ],
+  "muscles": [
+   "biceps",
+   "pectoraux",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Debout, mains jointes dans le dos.",
+   "Tends les bras et tourne les paumes vers le bas.",
+   "Monte doucement les bras.",
+   "Tiens 20 secondes."
+  ],
+  "erreurs": [
+   "Pencher le buste",
+   "Forcer sur les épaules"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Biceps_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Biceps_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Standing_Biceps_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-du-mollet-sur-une-marche",
+  "nom": "Étirement du mollet sur une marche",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "mollets",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "espalier"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Avant du pied sur le premier barreau de l'espalier.",
+   "Talon au sol, jambe tendue.",
+   "Avance doucement le buste.",
+   "Tiens 20 secondes, puis change."
+  ],
+  "erreurs": [
+   "Plier le genou",
+   "Forcer"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Gastrocnemius_Calf_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Gastrocnemius_Calf_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Standing_Gastrocnemius_Calf_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-des-quadriceps-pied-sur-le-banc",
+  "nom": "Étirement des quadriceps pied sur le banc",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Dos au banc, pose le dessus d'un pied dessus.",
+   "Genou d'appui légèrement fléchi.",
+   "Rentre les fesses et avance le bassin.",
+   "Tiens 20 secondes, puis change."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Perdre l'équilibre"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Elevated_Quad_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Elevated_Quad_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Standing_Elevated_Quad_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rouleau-sur-les-adducteurs",
+  "nom": "Rouleau sur les adducteurs",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "adducteurs"
+  ],
+  "materiel": [
+   "rouleau"
+  ],
+  "niveau": 2,
+  "categorie": "mobilite",
+  "consignes": [
+   "Allongé sur le ventre, une jambe pliée sur le côté.",
+   "Rouleau sous l'intérieur de la cuisse.",
+   "Fais rouler lentement de l'aine au genou.",
+   "Insiste sur les zones tendues, 30 à 60 secondes."
+  ],
+  "erreurs": [
+   "Rouler sur l'os du genou",
+   "Aller trop vite"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Adductor/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Adductor/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Adductor",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rouleau-sur-les-mollets",
+  "nom": "Rouleau sur les mollets",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "mollets"
+  ],
+  "materiel": [
+   "rouleau"
+  ],
+  "niveau": 2,
+  "categorie": "mobilite",
+  "consignes": [
+   "Assis, rouleau sous les mollets, mains au sol.",
+   "Soulève les fesses.",
+   "Fais rouler de la cheville au genou.",
+   "30 à 60 secondes par jambe."
+  ],
+  "erreurs": [
+   "Rouler sur le tendon d'Achille",
+   "Aller trop vite"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Calves-SMR/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Calves-SMR/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Calves-SMR",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rouleau-sur-les-ischios",
+  "nom": "Rouleau sur les ischios",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "rouleau"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Assis, rouleau sous l'arrière des cuisses, mains au sol.",
+   "Soulève les fesses.",
+   "Fais rouler du pli de la fesse au-dessus du genou.",
+   "30 à 60 secondes."
+  ],
+  "erreurs": [
+   "Rouler derrière le genou",
+   "Aller trop vite"
+  ],
+  "sollicite": [
+   "ischios"
+  ],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hamstring-SMR/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hamstring-SMR/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Hamstring-SMR",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rouleau-sur-la-bandelette-cote-de-la-cuisse",
+  "nom": "Rouleau sur la bandelette (côté de la cuisse)",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "abducteurs (moyen fessier)"
+  ],
+  "materiel": [
+   "rouleau"
+  ],
+  "niveau": 2,
+  "categorie": "mobilite",
+  "consignes": [
+   "Allongé sur le côté, rouleau sous l'extérieur de la cuisse.",
+   "Pose le pied de l'autre jambe devant pour doser la pression.",
+   "Fais rouler de la hanche au-dessus du genou.",
+   "30 à 60 secondes, doucement."
+  ],
+  "erreurs": [
+   "Appuyer trop fort",
+   "Rouler sur le genou"
+  ],
+  "sollicite": [
+   "tfl"
+  ],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Iliotibial_Tract-SMR/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Iliotibial_Tract-SMR/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Iliotibial_Tract-SMR",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rouleau-sur-le-grand-dorsal",
+  "nom": "Rouleau sur le grand dorsal",
+  "zones": [
+   "mobilite",
+   "dos"
+  ],
+  "muscles": [
+   "grand dorsal"
+  ],
+  "materiel": [
+   "rouleau"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Allongé sur le côté, rouleau sous l'aisselle, bras tendu.",
+   "Fais rouler jusqu'au bas des côtes.",
+   "Tourne un peu le buste pour varier la zone.",
+   "30 à 60 secondes par côté."
+  ],
+  "erreurs": [
+   "Aller trop vite",
+   "Rouler sur les côtes"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Latissimus_Dorsi-SMR/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Latissimus_Dorsi-SMR/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Latissimus_Dorsi-SMR",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rouleau-sur-le-bas-du-dos",
+  "nom": "Rouleau sur le bas du dos",
+  "zones": [
+   "mobilite",
+   "dos"
+  ],
+  "muscles": [
+   "bas du dos"
+  ],
+  "materiel": [
+   "rouleau"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Assis, rouleau sous le bas du dos, genoux pliés.",
+   "Penche-toi un peu sur un côté pour éviter la colonne.",
+   "Fais rouler doucement.",
+   "30 secondes par côté."
+  ],
+  "erreurs": [
+   "Rouler directement sur la colonne",
+   "Appuyer fort"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lower_Back-SMR/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lower_Back-SMR/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Lower_Back-SMR",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rouleau-sur-le-fessier",
+  "nom": "Rouleau sur le fessier",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "fessiers"
+  ],
+  "materiel": [
+   "rouleau"
+  ],
+  "niveau": 2,
+  "categorie": "mobilite",
+  "consignes": [
+   "Assis sur le rouleau, une cheville sur le genou opposé.",
+   "Penche-toi du côté de la jambe croisée.",
+   "Fais rouler lentement sur le fessier.",
+   "30 à 60 secondes, puis change."
+  ],
+  "erreurs": [
+   "Aller trop vite",
+   "Appuyer sur le nerf si ça picote"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Piriformis-SMR/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Piriformis-SMR/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Piriformis-SMR",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rouleau-sur-les-quadriceps",
+  "nom": "Rouleau sur les quadriceps",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps"
+  ],
+  "materiel": [
+   "rouleau"
+  ],
+  "niveau": 2,
+  "categorie": "mobilite",
+  "consignes": [
+   "En planche sur les avant-bras, rouleau sous l'avant des cuisses.",
+   "Fais rouler de la hanche au-dessus du genou.",
+   "Garde le ventre serré.",
+   "30 à 60 secondes."
+  ],
+  "erreurs": [
+   "Creuser le dos",
+   "Rouler sur la rotule"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Quadriceps-SMR/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Quadriceps-SMR/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Quadriceps-SMR",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rouleau-sur-le-haut-du-dos",
+  "nom": "Rouleau sur le haut du dos",
+  "zones": [
+   "mobilite",
+   "dos"
+  ],
+  "muscles": [
+   "milieu du dos",
+   "trapèzes"
+  ],
+  "materiel": [
+   "rouleau"
+  ],
+  "niveau": 2,
+  "categorie": "mobilite",
+  "consignes": [
+   "Allongé sur le dos, rouleau sous les omoplates, genoux pliés.",
+   "Croise les bras sur la poitrine.",
+   "Soulève les fesses et fais rouler le haut du dos.",
+   "30 à 60 secondes."
+  ],
+  "erreurs": [
+   "Descendre sur le bas du dos",
+   "Tirer sur la nuque"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Rhomboids-SMR/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Rhomboids-SMR/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Rhomboids-SMR",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "cercles-de-coudes",
+  "nom": "Cercles de coudes",
+  "zones": [
+   "mobilite",
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "trapèzes"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Debout, bouts des doigts posés sur les épaules.",
+   "Dessine de grands cercles avec les coudes.",
+   "10 tours vers l'avant.",
+   "Puis 10 vers l'arrière."
+  ],
+  "erreurs": [
+   "Hausser les épaules",
+   "Aller trop vite"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Elbow_Circles/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Elbow_Circles/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Elbow_Circles",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-ischios-et-mollet-debout",
+  "nom": "Étirement ischios et mollet debout",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Debout, un pied en avant, talon au sol, pointe levée.",
+   "Jambe avant tendue, plie un peu la jambe arrière.",
+   "Penche le buste en avant, dos droit.",
+   "Tiens 20 secondes, puis change."
+  ],
+  "erreurs": [
+   "Arrondir le dos",
+   "Forcer"
+  ],
+  "sollicite": [
+   "ischios"
+  ],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Hamstring_and_Calf_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Hamstring_and_Calf_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Standing_Hamstring_and_Calf_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-psoas-et-quadriceps-a-genoux",
+  "nom": "Étirement psoas et quadriceps à genoux",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps"
+  ],
+  "materiel": [
+   "poids-corps",
+   "tapis-sol"
+  ],
+  "niveau": 2,
+  "categorie": "etirement",
+  "consignes": [
+   "Un genou au sol sur le tapis, l'autre pied devant.",
+   "Attrape le pied arrière avec la main du même côté.",
+   "Rapproche doucement le talon de la fesse en avançant le bassin.",
+   "Tiens 20 secondes, puis change."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Tirer brusquement"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "etirement-des-quadriceps-a-quatre-pattes",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Intermediate_Hip_Flexor_and_Quad_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Intermediate_Hip_Flexor_and_Quad_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Intermediate_Hip_Flexor_and_Quad_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rouleau-sur-l-exterieur-de-la-jambe",
+  "nom": "Rouleau sur l'extérieur de la jambe",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "mollets"
+  ],
+  "materiel": [
+   "rouleau"
+  ],
+  "niveau": 2,
+  "categorie": "mobilite",
+  "consignes": [
+   "Allongé sur le côté, rouleau sous l'extérieur du mollet.",
+   "Appuie-toi sur les mains.",
+   "Fais rouler de la cheville au genou.",
+   "30 à 60 secondes, puis change."
+  ],
+  "erreurs": [
+   "Rouler sur l'os du genou",
+   "Appuyer trop fort"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Peroneals-SMR/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Peroneals-SMR/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Peroneals-SMR",
+   "licence": "Unlicense (domaine public)"
+  }
+ }
+]

@@ -1,0 +1,1858 @@
+[
+ {
+  "id": "oiseau-a-l-elastique",
+  "nom": "Oiseau à l'élastique",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "milieu du dos",
+   "triceps"
+  ],
+  "materiel": [
+   "elastiques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Élastique fixé devant toi à hauteur de poitrine, une poignée dans chaque main.",
+   "Bras tendus devant.",
+   "Ouvre les bras sur les côtés en serrant les omoplates.",
+   "Reviens lentement."
+  ],
+  "erreurs": [
+   "Plier les coudes",
+   "Hausser les épaules"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Back_Flyes_-_With_Bands/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Back_Flyes_-_With_Bands/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Back_Flyes_-_With_Bands",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "ecartement-de-l-elastique",
+  "nom": "Écartement de l'élastique",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "milieu du dos",
+   "trapèzes"
+  ],
+  "materiel": [
+   "elastiques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, élastique tenu à deux mains devant toi, bras tendus à hauteur d'épaules.",
+   "Écarte les mains jusqu'à toucher la poitrine avec l'élastique.",
+   "Serre les omoplates.",
+   "Reviens lentement."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Plier les coudes"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Band_Pull_Apart/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Band_Pull_Apart/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Band_Pull_Apart",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rotation-externe-de-l-epaule-a-l-elastique",
+  "nom": "Rotation externe de l'épaule à l'élastique",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "elastiques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Élastique fixé à hauteur de coude, de profil.",
+   "Coude collé au corps, plié à 90°.",
+   "Tourne l'avant-bras vers l'extérieur.",
+   "Reviens lentement, puis change de côté."
+  ],
+  "erreurs": [
+   "Décoller le coude",
+   "Tourner le buste"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/External_Rotation_with_Band/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/External_Rotation_with_Band/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "External_Rotation_with_Band",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rotation-interne-de-l-epaule-a-l-elastique",
+  "nom": "Rotation interne de l'épaule à l'élastique",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "elastiques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Élastique fixé à hauteur de coude, de profil.",
+   "Coude collé au corps, plié à 90°.",
+   "Tourne l'avant-bras vers le ventre.",
+   "Reviens lentement, puis change de côté."
+  ],
+  "erreurs": [
+   "Décoller le coude",
+   "Aller trop vite"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Internal_Rotation_with_Band/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Internal_Rotation_with_Band/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Internal_Rotation_with_Band",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "elevation-laterale-a-l-elastique",
+  "nom": "Élévation latérale à l'élastique",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "elastiques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout sur l'élastique, une poignée dans chaque main.",
+   "Coudes légèrement fléchis.",
+   "Lève les bras sur les côtés jusqu'à l'horizontale.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Monter plus haut que les épaules",
+   "Hausser les épaules"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lateral_Raise_-_With_Bands/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lateral_Raise_-_With_Bands/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Lateral_Raise_-_With_Bands",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "developpe-epaules-a-l-elastique",
+  "nom": "Développé épaules à l'élastique",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "elastiques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout sur l'élastique, poignées à hauteur d'épaules.",
+   "Pousse les mains vers le plafond.",
+   "Garde les abdos serrés.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Pousser la tête en avant"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "oiseau-a-l-elastique",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Shoulder_Press_-_With_Bands/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Shoulder_Press_-_With_Bands/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Shoulder_Press_-_With_Bands",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "tirage-menton-a-l-elastique",
+  "nom": "Tirage menton à l'élastique",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "trapèzes",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "elastiques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout sur l'élastique, mains rapprochées devant les cuisses.",
+   "Tire les mains vers le haut de la poitrine, coudes en premier.",
+   "Ne monte pas les coudes au-dessus des épaules.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Monter trop haut",
+   "Hausser les épaules"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "ecartement-de-l-elastique",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Upright_Row_-_With_Bands/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Upright_Row_-_With_Bands/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Upright_Row_-_With_Bands",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "developpe-militaire-debout-barre",
+  "nom": "Développé militaire debout (barre)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "barre",
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, barre devant les épaules, mains un peu plus larges.",
+   "Serre les abdos et les fessiers.",
+   "Pousse la barre au-dessus de la tête.",
+   "Redescends devant le visage jusqu'aux épaules."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Pousser la barre devant au lieu de vers le haut"
+  ],
+  "sollicite": [
+   "dos",
+   "epaules"
+  ],
+  "alternativeDouce": "oiseau-a-l-elastique",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Military_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Military_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Standing_Military_Press",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "developpe-militaire-assis-barre",
+  "nom": "Développé militaire assis (barre)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "barre",
+   "disques",
+   "banc"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis, dossier droit, barre devant les épaules.",
+   "Pousse la barre au-dessus de la tête.",
+   "Garde le dos collé au dossier.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Décoller le dos",
+   "Descendre derrière la nuque"
+  ],
+  "sollicite": [
+   "dos",
+   "epaules"
+  ],
+  "alternativeDouce": "developpe-debout-prise-neutre-halteres",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Barbell_Military_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Barbell_Military_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Seated_Barbell_Military_Press",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "haussement-d-epaules-barre",
+  "nom": "Haussement d'épaules (barre)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "trapèzes"
+  ],
+  "materiel": [
+   "barre",
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, barre devant les cuisses, bras tendus.",
+   "Monte les épaules vers les oreilles.",
+   "Tiens une seconde.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Rouler les épaules",
+   "Plier les coudes"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Shrug/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Shrug/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Barbell_Shrug",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "tirage-menton-barre",
+  "nom": "Tirage menton (barre)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "trapèzes"
+  ],
+  "materiel": [
+   "barre",
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, barre devant les cuisses, mains écartées largeur d'épaules.",
+   "Tire la barre le long du corps, coudes en premier.",
+   "Arrête quand les coudes sont à hauteur d'épaules.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Mains trop serrées",
+   "Monter les coudes trop haut"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "ecartement-de-l-elastique",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Upright_Barbell_Row/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Upright_Barbell_Row/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Upright_Barbell_Row",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rowing-arriere-d-epaules-barre",
+  "nom": "Rowing arrière d'épaules (barre)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "biceps",
+   "grand dorsal",
+   "milieu du dos"
+  ],
+  "materiel": [
+   "barre",
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Buste penché, dos plat, barre en main, prise large.",
+   "Tire la barre vers le haut de la poitrine, coudes écartés.",
+   "Serre les omoplates.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Dos arrondi",
+   "Se redresser en tirant"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Rear_Delt_Row/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Rear_Delt_Row/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Barbell_Rear_Delt_Row",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "poussee-d-omoplates-sur-banc-incline-barre",
+  "nom": "Poussée d'omoplates sur banc incliné (barre)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "pectoraux"
+  ],
+  "materiel": [
+   "barre",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le banc incliné, barre bras tendus au-dessus de la poitrine.",
+   "Sans plier les coudes, pousse la barre plus haut en décollant les omoplates.",
+   "Redescends les omoplates sur le banc.",
+   "Mouvement court et lent."
+  ],
+  "erreurs": [
+   "Plier les coudes",
+   "Charge trop lourde"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Incline_Shoulder_Raise/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Incline_Shoulder_Raise/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Barbell_Incline_Shoulder_Raise",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "developpe-epaules-halteres",
+  "nom": "Développé épaules (haltères)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "halteres",
+   "disques",
+   "banc"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis, dossier droit, haltères à hauteur d'épaules.",
+   "Pousse les haltères au-dessus de la tête.",
+   "Rapproche-les en haut sans les cogner.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Descendre trop bas"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "developpe-debout-prise-neutre-halteres",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Shoulder_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Shoulder_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Dumbbell_Shoulder_Press",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "developpe-assis-paumes-en-avant-halteres",
+  "nom": "Développé assis paumes en avant (haltères)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "halteres",
+   "disques",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis au bout du banc, haltères à hauteur d'épaules, paumes vers l'avant.",
+   "Pousse vers le plafond.",
+   "Garde le buste droit.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Se pencher en arrière",
+   "Donner de l'élan"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "poussee-d-omoplates-sur-banc-incline-halteres",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Dumbbell_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Dumbbell_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Seated_Dumbbell_Press",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "developpe-arnold-halteres",
+  "nom": "Développé Arnold (haltères)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "halteres",
+   "disques",
+   "banc"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis, haltères devant le visage, paumes vers toi.",
+   "Pousse vers le haut en tournant les paumes vers l'avant.",
+   "Bras tendus au-dessus de la tête.",
+   "Redescends en refaisant la rotation."
+  ],
+  "erreurs": [
+   "Aller trop vite",
+   "Cambrer le dos"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "developpe-debout-prise-neutre-halteres",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Arnold_Dumbbell_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Arnold_Dumbbell_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Arnold_Dumbbell_Press",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "developpe-epaule-un-bras-debout-haltere",
+  "nom": "Développé épaule un bras debout (haltère)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "halteres",
+   "disques"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, un haltère à hauteur d'épaule.",
+   "Serre les abdos.",
+   "Pousse l'haltère au-dessus de la tête.",
+   "Redescends lentement, puis change de bras."
+  ],
+  "erreurs": [
+   "Pencher le buste sur le côté",
+   "Cambrer"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "developpe-debout-prise-neutre-halteres",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_One-Arm_Shoulder_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_One-Arm_Shoulder_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Dumbbell_One-Arm_Shoulder_Press",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "developpe-debout-prise-neutre-halteres",
+  "nom": "Développé debout prise neutre (haltères)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "halteres",
+   "disques"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, haltères à hauteur d'épaules, paumes face à face.",
+   "Pousse au-dessus de la tête.",
+   "Garde les abdos serrés.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Verrouiller brutalement les coudes"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Palms-In_Dumbbell_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Palms-In_Dumbbell_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Standing_Palms-In_Dumbbell_Press",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "elevation-laterale-halteres",
+  "nom": "Élévation latérale (haltères)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "halteres",
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, haltères le long du corps.",
+   "Coudes légèrement fléchis.",
+   "Lève les bras sur les côtés jusqu'à l'horizontale.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Monter au-dessus des épaules",
+   "Balancer le buste"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Lateral_Raise/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Lateral_Raise/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Side_Lateral_Raise",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "elevation-laterale-assis-halteres",
+  "nom": "Élévation latérale assis (haltères)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "halteres",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis au bout du banc, haltères le long du corps.",
+   "Lève les bras sur les côtés jusqu'à l'horizontale.",
+   "Pause d'une seconde.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Hausser les épaules",
+   "Donner de l'élan"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Side_Lateral_Raise/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Side_Lateral_Raise/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Seated_Side_Lateral_Raise",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "elevation-laterale-un-bras-haltere",
+  "nom": "Élévation latérale un bras (haltère)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "halteres",
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, tiens un support d'une main.",
+   "Haltère dans l'autre main.",
+   "Lève le bras sur le côté jusqu'à l'horizontale.",
+   "Redescends lentement, puis change de bras."
+  ],
+  "erreurs": [
+   "Pencher le buste",
+   "Monter trop haut"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Side_Laterals/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Side_Laterals/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "One-Arm_Side_Laterals",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "elevation-laterale-puis-frontale-halteres",
+  "nom": "Élévation latérale puis frontale (haltères)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "trapèzes"
+  ],
+  "materiel": [
+   "halteres"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, haltères légers.",
+   "Lève les bras sur les côtés à l'horizontale.",
+   "Ramène-les devant toi, toujours à l'horizontale.",
+   "Redescends puis fais le chemin inverse."
+  ],
+  "erreurs": [
+   "Charge trop lourde",
+   "Cambrer le dos"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Laterals_to_Front_Raise/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Laterals_to_Front_Raise/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Side_Laterals_to_Front_Raise",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "elevation-frontale-halteres",
+  "nom": "Élévation frontale (haltères)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "halteres",
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, haltères devant les cuisses.",
+   "Lève un bras devant toi jusqu'à hauteur d'épaule.",
+   "Redescends lentement.",
+   "Alterne les bras."
+  ],
+  "erreurs": [
+   "Balancer le buste",
+   "Monter au-dessus des yeux"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Front_Dumbbell_Raise/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Front_Dumbbell_Raise/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Front_Dumbbell_Raise",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "oiseau-buste-penche-halteres",
+  "nom": "Oiseau buste penché (haltères)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "halteres"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Buste penché, dos plat, haltères sous la poitrine.",
+   "Coudes légèrement fléchis.",
+   "Ouvre les bras sur les côtés en serrant les omoplates.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Dos arrondi",
+   "Charge trop lourde"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Reverse_Flyes/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Reverse_Flyes/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Reverse_Flyes",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "oiseau-front-appuye-sur-le-banc-halteres",
+  "nom": "Oiseau front appuyé sur le banc (haltères)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "halteres",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, buste penché, front posé sur le haut du banc incliné.",
+   "Haltères pendants sous les épaules.",
+   "Ouvre les bras sur les côtés.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Plier les coudes en tirant",
+   "Hausser les épaules"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "oiseau-assis-halteres",
+  "nom": "Oiseau assis (haltères)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "halteres",
+   "banc"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis au bout du banc, buste penché sur les cuisses.",
+   "Haltères derrière les mollets.",
+   "Ouvre les bras sur les côtés jusqu'à l'horizontale.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Se redresser",
+   "Donner de l'élan"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Bent-Over_Rear_Delt_Raise/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Bent-Over_Rear_Delt_Raise/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Seated_Bent-Over_Rear_Delt_Raise",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "oiseau-allonge-sur-le-banc-halteres",
+  "nom": "Oiseau allongé sur le banc (haltères)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "halteres",
+   "banc"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le ventre sur le banc, haltères pendants.",
+   "Coudes légèrement fléchis.",
+   "Ouvre les bras sur les côtés.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Lever la tête",
+   "Charge trop lourde"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lying_Rear_Delt_Raise/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lying_Rear_Delt_Raise/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Lying_Rear_Delt_Raise",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "elevation-en-y-halteres",
+  "nom": "Élévation en Y (haltères)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "trapèzes"
+  ],
+  "materiel": [
+   "halteres"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, haltères légers le long du corps, pouces vers le haut.",
+   "Lève les bras en diagonale, en forme de V.",
+   "Arrête à hauteur d'épaules.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Hausser les épaules",
+   "Cambrer le dos"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Scaption/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Scaption/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Dumbbell_Scaption",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "poussee-d-omoplates-sur-banc-incline-halteres",
+  "nom": "Poussée d'omoplates sur banc incliné (haltères)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "halteres",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le banc incliné, haltères bras tendus vers le plafond.",
+   "Sans plier les coudes, pousse les haltères plus haut en décollant les omoplates.",
+   "Redescends les omoplates.",
+   "Mouvement court et lent."
+  ],
+  "erreurs": [
+   "Plier les coudes",
+   "Aller trop vite"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Incline_Shoulder_Raise/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Incline_Shoulder_Raise/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Dumbbell_Incline_Shoulder_Raise",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rotation-externe-allonge-sur-le-cote-haltere",
+  "nom": "Rotation externe allongé sur le côté (haltère)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "halteres",
+   "tapis-sol"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le côté, coude du bras du dessus collé au corps, plié à 90°.",
+   "Haltère léger en main, avant-bras sur le ventre.",
+   "Tourne l'avant-bras vers le plafond.",
+   "Redescends lentement, puis change de côté."
+  ],
+  "erreurs": [
+   "Décoller le coude",
+   "Charge trop lourde"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/External_Rotation/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/External_Rotation/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "External_Rotation",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "developpe-cubain-halteres",
+  "nom": "Développé cubain (haltères)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "trapèzes"
+  ],
+  "materiel": [
+   "halteres"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, haltères légers, tire les coudes à hauteur d'épaules.",
+   "Tourne les avant-bras vers le haut, coudes fixes.",
+   "Pousse les haltères au-dessus de la tête.",
+   "Reviens en sens inverse."
+  ],
+  "erreurs": [
+   "Charge trop lourde",
+   "Cambrer le dos"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cuban_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cuban_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Cuban_Press",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "haussement-d-epaules-halteres",
+  "nom": "Haussement d'épaules (haltères)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "trapèzes"
+  ],
+  "materiel": [
+   "halteres",
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, haltères le long du corps.",
+   "Monte les épaules vers les oreilles.",
+   "Tiens une seconde.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Rouler les épaules",
+   "Plier les coudes"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Shrug/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Shrug/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Dumbbell_Shrug",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "tirage-menton-halteres",
+  "nom": "Tirage menton (haltères)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "trapèzes",
+   "biceps",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "halteres",
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, haltères devant les cuisses.",
+   "Tire les haltères le long du corps, coudes en premier.",
+   "Arrête coudes à hauteur d'épaules.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Monter les coudes trop haut",
+   "Donner de l'élan"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "elevation-en-y-halteres",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Dumbbell_Upright_Row/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Dumbbell_Upright_Row/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Standing_Dumbbell_Upright_Row",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "halo-au-kettlebell",
+  "nom": "Halo au kettlebell",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "trapèzes",
+   "milieu du dos",
+   "abdominaux",
+   "triceps"
+  ],
+  "materiel": [
+   "kettlebell"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, kettlebell tenu à l'envers par les cornes devant la poitrine.",
+   "Fais-le tourner autour de la tête, près du crâne.",
+   "Garde les abdos serrés.",
+   "Change de sens à chaque tour."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Tourner trop loin de la tête"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "ecartement-de-l-elastique",
+  "images": [],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Kettlebell_Halo",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "developpe-arnold-au-kettlebell",
+  "nom": "Développé Arnold au kettlebell",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "kettlebell"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, kettlebell devant l'épaule, paume vers toi.",
+   "Pousse vers le haut en tournant la paume vers l'avant.",
+   "Bras tendu au-dessus de la tête.",
+   "Redescends en refaisant la rotation, puis change de bras."
+  ],
+  "erreurs": [
+   "Pencher le buste",
+   "Poignet cassé"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "developpe-pousse-au-kettlebell",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kettlebell_Arnold_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kettlebell_Arnold_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Kettlebell_Arnold_Press",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "balancier-de-pirate-au-kettlebell",
+  "nom": "Balancier de pirate au kettlebell",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "abdominaux"
+  ],
+  "materiel": [
+   "kettlebell"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, pieds écartés, kettlebell tenu à deux mains bras tendus devant.",
+   "Balance-le en arc de cercle d'un côté jusqu'à hauteur de tête.",
+   "Repasse devant toi et monte de l'autre côté.",
+   "Garde les bras tendus et le buste stable."
+  ],
+  "erreurs": [
+   "Tourner les hanches",
+   "Plier les bras"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kettlebell_Pirate_Ships/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kettlebell_Pirate_Ships/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Kettlebell_Pirate_Ships",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "tirage-haut-en-sumo-kettlebell",
+  "nom": "Tirage haut en sumo (kettlebell)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "trapèzes",
+   "adducteurs",
+   "fessiers",
+   "ischio-jambiers",
+   "quadriceps",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "kettlebell"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Pieds très écartés, kettlebell au sol entre les pieds.",
+   "Fléchis les jambes, dos plat, attrape la poignée.",
+   "Redresse-toi et tire le kettlebell jusqu'au menton, coudes hauts.",
+   "Redescends en contrôlant."
+  ],
+  "erreurs": [
+   "Dos arrondi",
+   "Tirer seulement avec les bras"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kettlebell_Sumo_High_Pull/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kettlebell_Sumo_High_Pull/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Kettlebell_Sumo_High_Pull",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "tirage-vers-le-visage-poulie-haute",
+  "nom": "Tirage vers le visage (poulie haute)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "milieu du dos"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Face à la poulie haute, corde ou barre en main.",
+   "Tire vers le visage en écartant les coudes.",
+   "Serre les omoplates.",
+   "Reviens lentement."
+  ],
+  "erreurs": [
+   "Se pencher en arrière",
+   "Coudes trop bas"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Face_Pull/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Face_Pull/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Face_Pull",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "elevation-frontale-a-la-poulie-basse",
+  "nom": "Élévation frontale à la poulie basse",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Dos à la poulie basse, poignée entre les jambes.",
+   "Bras tendu, lève la poignée devant toi jusqu'à hauteur d'épaule.",
+   "Redescends lentement.",
+   "Change de bras."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Monter trop haut"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Front_Cable_Raise/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Front_Cable_Raise/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Front_Cable_Raise",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "elevation-laterale-a-la-poulie-basse",
+  "nom": "Élévation latérale à la poulie basse",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "avant-bras"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "De profil, poignée de la poulie basse dans la main la plus éloignée.",
+   "Lève le bras sur le côté jusqu'à l'horizontale.",
+   "Pause d'une seconde.",
+   "Redescends lentement, puis change de côté."
+  ],
+  "erreurs": [
+   "Pencher le buste",
+   "Hausser l'épaule"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Low-Pulley_Deltoid_Raise/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Low-Pulley_Deltoid_Raise/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Standing_Low-Pulley_Deltoid_Raise",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "oiseau-un-bras-a-la-poulie-basse",
+  "nom": "Oiseau un bras à la poulie basse",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "bas du dos",
+   "milieu du dos",
+   "trapèzes"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Buste penché, poignée de la poulie basse dans la main opposée.",
+   "Bras sous l'épaule, coude légèrement fléchi.",
+   "Ouvre le bras sur le côté.",
+   "Reviens lentement, puis change de côté."
+  ],
+  "erreurs": [
+   "Se redresser",
+   "Tourner le buste"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent_Over_Low-Pulley_Side_Lateral/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent_Over_Low-Pulley_Side_Lateral/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Bent_Over_Low-Pulley_Side_Lateral",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rotation-externe-de-l-epaule-a-la-poulie",
+  "nom": "Rotation externe de l'épaule à la poulie",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Poulie à hauteur de coude, de profil.",
+   "Coude collé au corps, plié à 90°.",
+   "Tourne l'avant-bras vers l'extérieur.",
+   "Reviens lentement, puis change de côté."
+  ],
+  "erreurs": [
+   "Décoller le coude",
+   "Charge trop lourde"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/External_Rotation_with_Cable/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/External_Rotation_with_Cable/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "External_Rotation_with_Cable",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rotation-interne-de-l-epaule-a-la-poulie",
+  "nom": "Rotation interne de l'épaule à la poulie",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Poulie à hauteur de coude, de profil.",
+   "Coude collé au corps, plié à 90°.",
+   "Tourne l'avant-bras vers le ventre.",
+   "Reviens lentement, puis change de côté."
+  ],
+  "erreurs": [
+   "Décoller le coude",
+   "Tourner le buste"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Internal_Rotation/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Internal_Rotation/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Cable_Internal_Rotation",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "haussement-d-epaules-a-la-poulie-basse",
+  "nom": "Haussement d'épaules à la poulie basse",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "trapèzes"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Face à la poulie basse, barre en main, bras tendus.",
+   "Monte les épaules vers les oreilles.",
+   "Tiens une seconde.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Rouler les épaules",
+   "Plier les coudes"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Shrugs/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Shrugs/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Cable_Shrugs",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "tirage-menton-a-la-poulie-basse",
+  "nom": "Tirage menton à la poulie basse",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "trapèzes",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Face à la poulie basse, barre en main.",
+   "Tire la barre le long du corps, coudes en premier.",
+   "Arrête coudes à hauteur d'épaules.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Monter trop haut",
+   "Se pencher en arrière"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "oiseau-un-bras-a-la-poulie-basse",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Upright_Cable_Row/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Upright_Cable_Row/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Upright_Cable_Row",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "butterfly-inverse-banc",
+  "nom": "Butterfly inversé (banc)",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis face au dossier du butterfly, poitrine contre le dossier.",
+   "Mains sur les bras du butterfly devant toi.",
+   "Ouvre les bras vers l'arrière en serrant les omoplates.",
+   "Reviens lentement."
+  ],
+  "erreurs": [
+   "Hausser les épaules",
+   "Donner de l'élan"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Reverse_Machine_Flyes/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Reverse_Machine_Flyes/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Reverse_Machine_Flyes",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "renforcement-du-cou-avant-et-arriere",
+  "nom": "Renforcement du cou avant et arrière",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "cou"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis droit, une main sur le front.",
+   "Pousse la tête contre la main sans bouger, 10 secondes.",
+   "Fais pareil la main derrière la tête.",
+   "Pousse doucement, sans à-coup."
+  ],
+  "erreurs": [
+   "Pousser trop fort",
+   "Bloquer la respiration"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Isometric_Neck_Exercise_-_Front_And_Back/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Isometric_Neck_Exercise_-_Front_And_Back/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Isometric_Neck_Exercise_-_Front_And_Back",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "renforcement-du-cou-sur-les-cotes",
+  "nom": "Renforcement du cou sur les côtés",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "cou"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis droit, une main contre la tempe.",
+   "Pousse la tête contre la main sans bouger, 10 secondes.",
+   "Change de côté.",
+   "Pousse doucement, sans à-coup."
+  ],
+  "erreurs": [
+   "Pousser trop fort",
+   "Pencher le buste"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Isometric_Neck_Exercise_-_Sides/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Isometric_Neck_Exercise_-_Sides/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Isometric_Neck_Exercise_-_Sides",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "elevation-frontale-avec-un-disque",
+  "nom": "Élévation frontale avec un disque",
+  "zones": [
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, un disque tenu à deux mains devant les cuisses.",
+   "Bras presque tendus, monte le disque à hauteur des yeux.",
+   "Redescends lentement.",
+   "Garde le dos droit."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Disque trop lourd"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Front_Plate_Raise/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Front_Plate_Raise/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Front_Plate_Raise",
+   "licence": "Unlicense (domaine public)"
+  }
+ }
+]

@@ -1,0 +1,76 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync, readdirSync } from 'node:fs';
+import { MATERIEL, ZONES_SENSIBLES, ZONES, CATEGORIES } from '../js/modele.js';
+
+const DOSSIER = new URL('../donnees/', import.meta.url);
+const index = JSON.parse(readFileSync(new URL('index.json', DOSSIER), 'utf8'));
+const fichiers = readdirSync(DOSSIER).filter((f) => /^exercices-.+\.json$/.test(f)).sort();
+const exercices = fichiers.flatMap((f) => JSON.parse(readFileSync(new URL(f, DOSSIER), 'utf8')));
+const parId = new Map(exercices.map((e) => [e.id, e]));
+
+const ids = (liste) => new Set(liste.map((x) => x.id));
+const MAT = ids(MATERIEL), SENS = ids(ZONES_SENSIBLES), ZON = ids(ZONES), CAT = ids(CATEGORIES);
+const CHAMPS = ['id', 'nom', 'zones', 'muscles', 'materiel', 'niveau', 'categorie', 'consignes', 'erreurs',
+  'sollicite', 'alternativeDouce', 'images', 'source'];
+
+test('index : tous les fichiers listés, total exact', () => {
+  assert.deepEqual([...index.fichiers].sort(), fichiers);
+  assert.equal(index.total, exercices.length);
+});
+
+test('environ 400 exercices', () => {
+  assert.ok(exercices.length >= 380 && exercices.length <= 450, `${exercices.length} exercices`);
+});
+
+test('identifiants uniques', () => {
+  assert.equal(parId.size, exercices.length);
+});
+
+test('schéma valide pour chaque exercice', () => {
+  for (const e of exercices) {
+    const ou = `(${e.id})`;
+    assert.deepEqual(Object.keys(e), CHAMPS, ou);
+    assert.match(e.id, /^[a-z0-9]+(-[a-z0-9]+)*$/, ou);
+    assert.ok(typeof e.nom === 'string' && e.nom.length > 2, ou);
+    assert.ok(e.zones.length >= 1 && e.zones.every((z) => ZON.has(z)), ou + ' zones');
+    assert.ok(e.muscles.length >= 1 && e.muscles.every((m) => typeof m === 'string' && m), ou + ' muscles');
+    assert.ok(e.materiel.length >= 1 && e.materiel.every((m) => MAT.has(m)), ou + ' matériel');
+    assert.ok([1, 2, 3].includes(e.niveau), ou + ' niveau');
+    assert.ok(CAT.has(e.categorie), ou + ' catégorie');
+    assert.ok(e.consignes.length >= 3 && e.consignes.length <= 5, ou + ' consignes');
+    assert.ok(e.erreurs.length >= 2 && e.erreurs.length <= 3, ou + ' erreurs');
+    for (const t of [...e.consignes, ...e.erreurs]) assert.ok(typeof t === 'string' && t.length > 5, ou);
+    assert.ok(e.sollicite.every((s) => SENS.has(s)), ou + ' zones sensibles');
+    assert.equal(new Set(e.sollicite).size, e.sollicite.length, ou + ' doublon sollicite');
+    assert.ok(e.images.length === 0 || e.images.length === 2, ou + ' images');
+    e.images.forEach((u) => assert.match(u, /^https:\/\/raw\.githubusercontent\.com\/yuhonas\/free-exercise-db\/main\/exercises\/.+\.jpg$/, ou));
+    assert.ok(e.source && typeof e.source.nom === 'string' && e.source.licence, ou + ' source');
+  }
+});
+
+test('alternatives douces : existent et ne sollicitent pas plus de zones sensibles', () => {
+  for (const e of exercices) {
+    if (e.alternativeDouce === null) continue;
+    const a = parId.get(e.alternativeDouce);
+    assert.ok(a, `${e.id} : alternative ${e.alternativeDouce} introuvable`);
+    assert.notEqual(a.id, e.id);
+    assert.ok(a.sollicite.every((s) => e.sollicite.includes(s)), `${e.id} -> ${a.id} sollicite plus`);
+  }
+});
+
+test('pliométrie (sauts) marquée genoux', () => {
+  for (const e of exercices.filter((x) => x.categorie === 'pliometrie')) assert.ok(e.sollicite.includes('genoux'), e.id);
+});
+
+test('chaque grande zone et chaque catégorie sont bien fournies', () => {
+  for (const z of ZON) assert.ok(exercices.filter((e) => e.zones.includes(z)).length >= 20, z);
+  for (const c of CAT) assert.ok(exercices.some((e) => e.categorie === c), c);
+});
+
+test('textes en français (pas de reste de la source anglaise)', () => {
+  const anglais = /\b(the|with|your|and|this|starting position|repeat|then)\b/i;
+  for (const e of exercices) {
+    for (const t of [e.nom, ...e.consignes, ...e.erreurs]) assert.doesNotMatch(t, anglais, `${e.id} : « ${t} »`);
+  }
+});

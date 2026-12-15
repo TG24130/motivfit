@@ -18,6 +18,26 @@ export const ZONES_SENSIBLES = [
   { id: 'poignets', nom: 'Poignets' }
 ];
 
+// Grandes zones du corps utilisées par la bibliothèque d'exercices (donnees/exercices-*.json).
+export const ZONES = [
+  { id: 'corps-entier', nom: 'Corps entier' },
+  { id: 'bras', nom: 'Bras' },
+  { id: 'epaules', nom: 'Épaules' },
+  { id: 'dos', nom: 'Dos' },
+  { id: 'poitrine', nom: 'Poitrine' },
+  { id: 'abdos', nom: 'Abdos / gainage' },
+  { id: 'jambes', nom: 'Fessiers-jambes' },
+  { id: 'mobilite', nom: 'Mobilité' }
+];
+
+export const CATEGORIES = [
+  { id: 'renforcement', nom: 'Renforcement' },
+  { id: 'etirement', nom: 'Étirement' },
+  { id: 'mobilite', nom: 'Mobilité' },
+  { id: 'cardio', nom: 'Cardio' },
+  { id: 'pliometrie', nom: 'Pliométrie (sauts)' }
+];
+
 export const NIVEAUX = [
   { id: 1, nom: 'Débutant' },
   { id: 2, nom: 'Intermédiaire' },

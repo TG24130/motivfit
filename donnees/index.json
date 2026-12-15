@@ -1,0 +1,17 @@
+{
+ "source": "free-exercise-db (Unlicense) + exercices MotivFit",
+ "images": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/",
+ "fichiers": [
+  "exercices-abdos.json",
+  "exercices-bras.json",
+  "exercices-complements.json",
+  "exercices-corps-entier.json",
+  "exercices-dos.json",
+  "exercices-epaules.json",
+  "exercices-espalier.json",
+  "exercices-jambes.json",
+  "exercices-mobilite.json",
+  "exercices-poitrine.json"
+ ],
+ "total": 401
+}

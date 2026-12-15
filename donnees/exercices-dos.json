@@ -1,0 +1,1236 @@
+[
+ {
+  "id": "traction-pronation",
+  "nom": "Traction pronation",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "grand dorsal",
+   "biceps",
+   "milieu du dos"
+  ],
+  "materiel": [
+   "espalier"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Suspends-toi à la barre, mains un peu plus larges que les épaules, paumes vers l'avant.",
+   "Abaisse les épaules loin des oreilles.",
+   "Tire jusqu'à passer le menton au-dessus de la barre.",
+   "Redescends lentement bras tendus."
+  ],
+  "erreurs": [
+   "Balancer les jambes",
+   "Remonter les épaules vers les oreilles",
+   "Demi-amplitude"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "tirage-vertical-prise-large-poulie-haute",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pullups/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pullups/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Pullups",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "traction-supination",
+  "nom": "Traction supination",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "grand dorsal",
+   "biceps",
+   "avant-bras",
+   "milieu du dos"
+  ],
+  "materiel": [
+   "espalier"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Suspends-toi à la barre, mains largeur d'épaules, paumes vers toi.",
+   "Serre les abdos, jambes immobiles.",
+   "Tire jusqu'à passer le menton au-dessus de la barre.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Donner de l'élan",
+   "Ne pas redescendre bras tendus"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "tirage-vertical-en-supination-poulie-haute",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Chin-Up/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Chin-Up/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Chin-Up",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "traction-d-omoplates",
+  "nom": "Traction d'omoplates",
+  "zones": [
+   "dos",
+   "epaules"
+  ],
+  "muscles": [
+   "trapèzes",
+   "grand dorsal",
+   "milieu du dos"
+  ],
+  "materiel": [
+   "espalier"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Suspends-toi à la barre, bras tendus.",
+   "Sans plier les coudes, abaisse et rapproche les omoplates.",
+   "Le corps monte de quelques centimètres.",
+   "Relâche lentement et répète."
+  ],
+  "erreurs": [
+   "Plier les coudes",
+   "Relâcher d'un coup en bas"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Scapular_Pull-Up/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Scapular_Pull-Up/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Scapular_Pull-Up",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "traction-aidee-a-l-elastique",
+  "nom": "Traction aidée à l'élastique",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "grand dorsal",
+   "abdominaux",
+   "avant-bras",
+   "milieu du dos"
+  ],
+  "materiel": [
+   "espalier",
+   "elastiques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Accroche l'élastique à la barre et place un pied ou un genou dans la boucle.",
+   "Mains un peu plus larges que les épaules.",
+   "Tire jusqu'au menton au-dessus de la barre.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Rebondir sur l'élastique",
+   "Remonter les épaules vers les oreilles"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "tirage-vertical-prise-serree-poulie-haute",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Band_Assisted_Pull-Up/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Band_Assisted_Pull-Up/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Band_Assisted_Pull-Up",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "tirage-horizontal-sous-l-espalier",
+  "nom": "Tirage horizontal sous l'espalier",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "milieu du dos",
+   "grand dorsal"
+  ],
+  "materiel": [
+   "espalier"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Attrape un barreau à hauteur de hanches, couche-toi en arrière, talons au sol.",
+   "Corps gainé et droit.",
+   "Tire la poitrine vers le barreau en serrant les omoplates.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Fesses qui tombent",
+   "Tirer avec le cou"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Inverted_Row/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Inverted_Row/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Inverted_Row",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "superman",
+  "nom": "Superman",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "bas du dos",
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le ventre, bras tendus devant.",
+   "Décolle en même temps bras, poitrine et jambes de quelques centimètres.",
+   "Tiens 2 secondes, regard vers le sol.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Lever la tête vers le plafond",
+   "Monter trop haut et forcer sur le bas du dos"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": "chien-d-arret-bras-et-jambe-opposes",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Superman/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Superman/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Superman",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "extension-du-dos-sur-le-banc",
+  "nom": "Extension du dos sur le banc",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "bas du dos",
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le ventre sur le banc, hanches au bord, quelqu'un ou l'espalier tient tes chevilles.",
+   "Buste penché vers le sol, mains croisées sur la poitrine.",
+   "Remonte jusqu'à aligner le buste avec les jambes.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Monter au-delà de l'horizontale",
+   "Donner de l'élan"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": "chien-d-arret-bras-et-jambe-opposes",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hyperextensions_With_No_Hyperextension_Bench/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hyperextensions_With_No_Hyperextension_Bench/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Hyperextensions_With_No_Hyperextension_Bench",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "bascule-du-bassin-puis-pont",
+  "nom": "Bascule du bassin puis pont",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "bas du dos"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le dos, genoux pliés, pieds à plat.",
+   "Plaque le bas du dos au sol en basculant le bassin.",
+   "Déroule ensuite la colonne pour monter en pont, vertèbre après vertèbre.",
+   "Redescends en sens inverse."
+  ],
+  "erreurs": [
+   "Monter d'un bloc",
+   "Cambrer en haut"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pelvic_Tilt_Into_Bridge/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pelvic_Tilt_Into_Bridge/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Pelvic_Tilt_Into_Bridge",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "souleve-de-terre-barre",
+  "nom": "Soulevé de terre (barre)",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "bas du dos",
+   "mollets",
+   "avant-bras",
+   "fessiers",
+   "ischio-jambiers",
+   "grand dorsal",
+   "milieu du dos",
+   "quadriceps",
+   "trapèzes"
+  ],
+  "materiel": [
+   "barre",
+   "disques"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Pieds largeur de hanches, barre au-dessus du milieu des pieds.",
+   "Attrape la barre, dos plat, poitrine sortie.",
+   "Pousse dans le sol pour te redresser, barre contre les jambes.",
+   "Redescends en reculant d'abord les fesses."
+  ],
+  "erreurs": [
+   "Dos arrondi",
+   "Barre éloignée des jambes",
+   "Tirer avec les bras"
+  ],
+  "sollicite": [
+   "ischios",
+   "dos"
+  ],
+  "alternativeDouce": "rowing-poitrine-sur-banc-incline-halteres",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Deadlift/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Deadlift/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Barbell_Deadlift",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rowing-buste-penche-barre",
+  "nom": "Rowing buste penché (barre)",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "milieu du dos",
+   "biceps",
+   "grand dorsal",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "barre",
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, barre en main, genoux fléchis.",
+   "Penche le buste à 45°, dos plat.",
+   "Tire la barre vers le bas du ventre en serrant les omoplates.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Dos arrondi",
+   "Se redresser pour tirer"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": "rowing-poitrine-sur-banc-incline-halteres",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent_Over_Barbell_Row/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent_Over_Barbell_Row/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Bent_Over_Barbell_Row",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rowing-buste-penche-en-supination-barre",
+  "nom": "Rowing buste penché en supination (barre)",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "milieu du dos",
+   "biceps",
+   "grand dorsal",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "barre",
+   "disques"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Barre tenue paumes vers le haut, genoux fléchis.",
+   "Buste penché, dos plat.",
+   "Tire la barre vers le nombril, coudes près du corps.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Donner de l'élan",
+   "Dos arrondi"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": "rowing-poitrine-sur-banc-incline-halteres",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Reverse_Grip_Bent-Over_Rows/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Reverse_Grip_Bent-Over_Rows/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Reverse_Grip_Bent-Over_Rows",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rowing-allonge-sur-banc-incline-barre",
+  "nom": "Rowing allongé sur banc incliné (barre)",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "milieu du dos",
+   "grand dorsal",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "barre",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le ventre sur le banc incliné, barre sous toi.",
+   "Attrape la barre bras tendus.",
+   "Tire la barre vers le banc en serrant les omoplates.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Décoller la poitrine du banc",
+   "Tirer avec les poignets"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Incline_Bench_Pull/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Incline_Bench_Pull/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Incline_Bench_Pull",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "pull-over-bras-flechis-barre",
+  "nom": "Pull-over bras fléchis (barre)",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "grand dorsal",
+   "pectoraux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "barre",
+   "banc"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le banc, barre au-dessus de la poitrine, coudes légèrement fléchis.",
+   "Descends la barre derrière la tête en arc de cercle.",
+   "Arrête-toi quand les bras sont dans le prolongement du corps.",
+   "Ramène la barre au-dessus de la poitrine."
+  ],
+  "erreurs": [
+   "Descendre trop loin",
+   "Cambrer le dos"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "tirage-vertical-en-supination-poulie-haute",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent-Arm_Barbell_Pullover/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent-Arm_Barbell_Pullover/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Bent-Arm_Barbell_Pullover",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rowing-buste-penche-halteres",
+  "nom": "Rowing buste penché (haltères)",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "milieu du dos",
+   "biceps",
+   "grand dorsal",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "halteres",
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Un haltère dans chaque main, genoux fléchis.",
+   "Buste penché, dos plat.",
+   "Tire les haltères vers les hanches.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Dos arrondi",
+   "Coudes trop écartés"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": "rowing-poitrine-sur-banc-incline-halteres",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent_Over_Two-Dumbbell_Row/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent_Over_Two-Dumbbell_Row/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Bent_Over_Two-Dumbbell_Row",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rowing-buste-penche-prise-neutre-halteres",
+  "nom": "Rowing buste penché prise neutre (haltères)",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "milieu du dos",
+   "biceps",
+   "grand dorsal"
+  ],
+  "materiel": [
+   "halteres",
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Haltères en main, paumes face à face.",
+   "Buste penché, dos plat.",
+   "Tire les haltères le long du corps.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Hausser les épaules",
+   "Donner de l'élan"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": "rowing-poitrine-sur-banc-incline-halteres",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent_Over_Two-Dumbbell_Row_With_Palms_In/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent_Over_Two-Dumbbell_Row_With_Palms_In/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Bent_Over_Two-Dumbbell_Row_With_Palms_In",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rowing-poitrine-sur-banc-incline-halteres",
+  "nom": "Rowing poitrine sur banc incliné (haltères)",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "milieu du dos",
+   "biceps",
+   "avant-bras",
+   "grand dorsal",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "halteres",
+   "disques",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le ventre sur le banc incliné, haltères en main.",
+   "Bras tendus vers le sol.",
+   "Tire les haltères en serrant les omoplates.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Décoller la poitrine du banc",
+   "Hausser les épaules"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Incline_Row/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Incline_Row/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Dumbbell_Incline_Row",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rowing-un-bras-appuye-sur-le-banc",
+  "nom": "Rowing un bras appuyé sur le banc",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "milieu du dos",
+   "biceps",
+   "grand dorsal",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "halteres",
+   "disques",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Un genou et une main sur le banc, dos plat.",
+   "Haltère dans l'autre main, bras tendu.",
+   "Tire l'haltère vers la hanche.",
+   "Redescends lentement, puis change de côté."
+  ],
+  "erreurs": [
+   "Tourner le buste",
+   "Tirer avec le biceps"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Dumbbell_Row/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Dumbbell_Row/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "One-Arm_Dumbbell_Row",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "serrage-d-omoplates-sur-banc-incline",
+  "nom": "Serrage d'omoplates sur banc incliné",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "milieu du dos"
+  ],
+  "materiel": [
+   "halteres",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le ventre sur le banc incliné, haltères en main.",
+   "Bras tendus, ne plie pas les coudes.",
+   "Rapproche les omoplates.",
+   "Tiens une seconde puis relâche."
+  ],
+  "erreurs": [
+   "Plier les coudes",
+   "Hausser les épaules vers les oreilles"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Middle_Back_Shrug/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Middle_Back_Shrug/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Middle_Back_Shrug",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rowing-un-bras-au-kettlebell",
+  "nom": "Rowing un bras au kettlebell",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "milieu du dos",
+   "biceps",
+   "grand dorsal"
+  ],
+  "materiel": [
+   "kettlebell"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Une main sur le banc ou le genou, dos plat.",
+   "Kettlebell dans l'autre main.",
+   "Tire le kettlebell vers la hanche.",
+   "Redescends lentement, puis change de côté."
+  ],
+  "erreurs": [
+   "Tourner le buste",
+   "Dos arrondi"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Kettlebell_Row/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Kettlebell_Row/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "One-Arm_Kettlebell_Row",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "tirage-vertical-prise-serree-poulie-haute",
+  "nom": "Tirage vertical prise serrée (poulie haute)",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "grand dorsal",
+   "biceps",
+   "milieu du dos",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis face à la poulie haute, barre en main, mains rapprochées.",
+   "Buste légèrement penché en arrière.",
+   "Tire la barre vers le haut de la poitrine.",
+   "Remonte lentement bras tendus."
+  ],
+  "erreurs": [
+   "Se balancer en arrière",
+   "Remonter les épaules"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Close-Grip_Front_Lat_Pulldown/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Close-Grip_Front_Lat_Pulldown/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Close-Grip_Front_Lat_Pulldown",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "tirage-vertical-prise-large-poulie-haute",
+  "nom": "Tirage vertical prise large (poulie haute)",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "grand dorsal",
+   "biceps",
+   "milieu du dos",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis face à la poulie haute, mains larges sur la barre.",
+   "Poitrine sortie.",
+   "Tire la barre devant, vers le haut de la poitrine.",
+   "Remonte lentement."
+  ],
+  "erreurs": [
+   "Tirer derrière la nuque",
+   "Se balancer"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Wide-Grip_Lat_Pulldown/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Wide-Grip_Lat_Pulldown/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Wide-Grip_Lat_Pulldown",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "tirage-vertical-en-supination-poulie-haute",
+  "nom": "Tirage vertical en supination (poulie haute)",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "grand dorsal",
+   "biceps",
+   "milieu du dos",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Barre de la poulie haute en main, paumes vers toi.",
+   "Assis, buste droit.",
+   "Tire la barre vers la poitrine, coudes près du corps.",
+   "Remonte lentement."
+  ],
+  "erreurs": [
+   "Se balancer",
+   "Plier seulement les poignets"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Underhand_Cable_Pulldowns/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Underhand_Cable_Pulldowns/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Underhand_Cable_Pulldowns",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "tirage-vertical-un-bras-poulie-haute",
+  "nom": "Tirage vertical un bras (poulie haute)",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "grand dorsal",
+   "biceps",
+   "milieu du dos"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Poignée de la poulie haute dans une main.",
+   "Assis ou à genoux, buste droit.",
+   "Tire la poignée vers l'épaule, coude le long du corps.",
+   "Remonte lentement, puis change de côté."
+  ],
+  "erreurs": [
+   "Tourner le buste",
+   "Hausser l'épaule"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One_Arm_Lat_Pulldown/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One_Arm_Lat_Pulldown/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "One_Arm_Lat_Pulldown",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "tirage-a-genoux-poulie-haute",
+  "nom": "Tirage à genoux (poulie haute)",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "grand dorsal",
+   "biceps",
+   "milieu du dos"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "À genoux face à la poulie haute, barre en main.",
+   "Buste droit, bras tendus vers le haut.",
+   "Tire la barre vers le haut du ventre.",
+   "Remonte lentement."
+  ],
+  "erreurs": [
+   "Se pencher en arrière",
+   "Hausser les épaules"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kneeling_High_Pulley_Row/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kneeling_High_Pulley_Row/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Kneeling_High_Pulley_Row",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "tirage-un-bras-a-genoux-poulie-haute",
+  "nom": "Tirage un bras à genoux (poulie haute)",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "grand dorsal",
+   "biceps",
+   "milieu du dos"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "À genoux, poignée de la poulie haute dans une main.",
+   "Tire la poignée vers la hanche.",
+   "Serre l'omoplate en fin de mouvement.",
+   "Remonte lentement, puis change de côté."
+  ],
+  "erreurs": [
+   "Tourner le buste",
+   "Aller trop vite"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kneeling_Single-Arm_High_Pulley_Row/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kneeling_Single-Arm_High_Pulley_Row/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Kneeling_Single-Arm_High_Pulley_Row",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "tirage-horizontal-assis-poulie-basse",
+  "nom": "Tirage horizontal assis (poulie basse)",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "milieu du dos",
+   "biceps",
+   "grand dorsal",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis face à la poulie basse, pieds calés, genoux fléchis.",
+   "Dos droit, poignée en main.",
+   "Tire vers le ventre en serrant les omoplates.",
+   "Reviens lentement sans arrondir le dos."
+  ],
+  "erreurs": [
+   "Se balancer d'avant en arrière",
+   "Dos arrondi"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Cable_Rows/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Cable_Rows/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Seated_Cable_Rows",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "tirage-horizontal-un-bras-poulie-basse",
+  "nom": "Tirage horizontal un bras (poulie basse)",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "milieu du dos",
+   "biceps",
+   "grand dorsal",
+   "trapèzes"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis face à la poulie basse, poignée dans une main.",
+   "Dos droit.",
+   "Tire vers la hanche, coude près du corps.",
+   "Reviens lentement, puis change de côté."
+  ],
+  "erreurs": [
+   "Tourner le buste",
+   "Dos arrondi"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_One-arm_Cable_Pulley_Rows/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_One-arm_Cable_Pulley_Rows/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Seated_One-arm_Cable_Pulley_Rows",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "tirage-bras-tendus-poulie-haute",
+  "nom": "Tirage bras tendus (poulie haute)",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "grand dorsal"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout face à la poulie haute, barre en main, bras tendus.",
+   "Buste légèrement penché.",
+   "Abaisse la barre jusqu'aux cuisses en gardant les bras tendus.",
+   "Remonte lentement."
+  ],
+  "erreurs": [
+   "Plier les coudes",
+   "Cambrer le dos"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Straight-Arm_Pulldown/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Straight-Arm_Pulldown/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Straight-Arm_Pulldown",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rowing-un-bras-debout-poulie-basse",
+  "nom": "Rowing un bras debout (poulie basse)",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "grand dorsal",
+   "biceps",
+   "milieu du dos"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, poignée de la poulie basse dans une main.",
+   "Un pied en avant, buste droit.",
+   "Tire la poignée vers la hanche en tournant légèrement la main.",
+   "Reviens lentement, puis change de côté."
+  ],
+  "erreurs": [
+   "Tourner le buste",
+   "Hausser l'épaule"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Shotgun_Row/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Shotgun_Row/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Shotgun_Row",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "tirage-bras-tendus-allonge-poulie-haute",
+  "nom": "Tirage bras tendus allongé (poulie haute)",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "grand dorsal"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le banc incliné, tête vers la poulie haute.",
+   "Barre en main au-dessus de la tête, bras tendus.",
+   "Ramène la barre vers les cuisses, bras tendus.",
+   "Reviens lentement."
+  ],
+  "erreurs": [
+   "Plier les coudes",
+   "Décoller le dos du banc"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Incline_Pushdown/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Incline_Pushdown/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Cable_Incline_Pushdown",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rowing-en-planche-halteres",
+  "nom": "Rowing en planche (haltères)",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "milieu du dos",
+   "abdominaux",
+   "biceps",
+   "pectoraux",
+   "grand dorsal",
+   "triceps"
+  ],
+  "materiel": [
+   "halteres",
+   "disques"
+  ],
+  "niveau": 3,
+  "categorie": "renforcement",
+  "consignes": [
+   "En position de pompe, mains sur deux haltères, pieds écartés.",
+   "Tire un haltère vers la hanche sans tourner le bassin.",
+   "Repose-le et alterne.",
+   "Garde le corps gainé."
+  ],
+  "erreurs": [
+   "Bassin qui tourne",
+   "Fesses en l'air"
+  ],
+  "sollicite": [
+   "poignets"
+  ],
+  "alternativeDouce": "rowing-poitrine-sur-banc-incline-halteres",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Alternating_Renegade_Row/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Alternating_Renegade_Row/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Alternating_Renegade_Row",
+   "licence": "Unlicense (domaine public)"
+  }
+ }
+]

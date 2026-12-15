@@ -1,0 +1,1307 @@
+[
+ {
+  "id": "pompes",
+  "nom": "Pompes",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Mains au sol un peu plus larges que les épaules, corps droit des talons à la tête.",
+   "Descends la poitrine près du sol, coudes à 45° du corps.",
+   "Pousse pour remonter bras tendus.",
+   "Garde les abdos serrés."
+  ],
+  "erreurs": [
+   "Fesses trop hautes ou bassin qui tombe",
+   "Coudes écartés à 90°",
+   "Tête qui pend"
+  ],
+  "sollicite": [
+   "poignets"
+  ],
+  "alternativeDouce": "pompes-sur-les-genoux",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pushups/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pushups/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Pushups",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "pompes-mains-ecartees",
+  "nom": "Pompes mains écartées",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "abdominaux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Mains bien plus larges que les épaules.",
+   "Corps gainé et droit.",
+   "Descends la poitrine vers le sol.",
+   "Remonte en poussant."
+  ],
+  "erreurs": [
+   "Bassin qui tombe",
+   "Descendre à moitié"
+  ],
+  "sollicite": [
+   "poignets"
+  ],
+  "alternativeDouce": "pompes-sur-les-genoux",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Push-Up_Wide/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Push-Up_Wide/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Push-Up_Wide",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "pompes-inclinees-sur-le-banc",
+  "nom": "Pompes inclinées sur le banc",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Mains sur le bord du banc, pieds en arrière, corps droit.",
+   "Descends la poitrine vers le banc.",
+   "Pousse pour remonter.",
+   "Plus les mains sont hautes, plus c'est facile."
+  ],
+  "erreurs": [
+   "Fesses en l'air",
+   "Coudes trop écartés"
+  ],
+  "sollicite": [
+   "poignets"
+  ],
+  "alternativeDouce": "pompes-contre-le-mur",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Incline_Push-Up/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Incline_Push-Up/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Incline_Push-Up",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "pompes-inclinees-mains-ecartees",
+  "nom": "Pompes inclinées mains écartées",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "abdominaux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Mains écartées sur le bord du banc.",
+   "Corps gainé.",
+   "Descends la poitrine vers le banc.",
+   "Remonte en poussant."
+  ],
+  "erreurs": [
+   "Bassin qui tombe",
+   "Hausser les épaules"
+  ],
+  "sollicite": [
+   "poignets"
+  ],
+  "alternativeDouce": "developpe-couche-barre",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Incline_Push-Up_Wide/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Incline_Push-Up_Wide/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Incline_Push-Up_Wide",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "pompes-inclinees-mains-serrees",
+  "nom": "Pompes inclinées mains serrées",
+  "zones": [
+   "poitrine",
+   "bras"
+  ],
+  "muscles": [
+   "triceps",
+   "pectoraux",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Mains rapprochées sur le bord du banc.",
+   "Coudes le long du corps.",
+   "Descends la poitrine vers les mains.",
+   "Remonte en poussant."
+  ],
+  "erreurs": [
+   "Coudes qui s'écartent",
+   "Bassin qui tombe"
+  ],
+  "sollicite": [
+   "poignets"
+  ],
+  "alternativeDouce": "developpe-couche-prise-serree-barre",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Incline_Push-Up_Close-Grip/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Incline_Push-Up_Close-Grip/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Incline_Push-Up_Close-Grip",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "pompes-pieds-sureleves",
+  "nom": "Pompes pieds surélevés",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Pieds sur le banc, mains au sol sous les épaules.",
+   "Corps droit.",
+   "Descends la poitrine vers le sol.",
+   "Remonte en poussant."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Tête qui pend"
+  ],
+  "sollicite": [
+   "poignets"
+  ],
+  "alternativeDouce": "developpe-couche-barre",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Decline_Push-Up/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Decline_Push-Up/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Decline_Push-Up",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "pompes-en-horloge",
+  "nom": "Pompes en horloge",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Position de pompe.",
+   "Fais une pompe puis déplace mains et pieds d'un quart de tour.",
+   "Fais le tour complet dans un sens.",
+   "Puis dans l'autre sens."
+  ],
+  "erreurs": [
+   "Perdre le gainage en tournant",
+   "Aller trop vite"
+  ],
+  "sollicite": [
+   "poignets"
+  ],
+  "alternativeDouce": "pression-des-paumes",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Clock_Push-Up/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Clock_Push-Up/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Clock_Push-Up",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "pompe-et-gainage-lateral",
+  "nom": "Pompe et gainage latéral",
+  "zones": [
+   "poitrine",
+   "abdos"
+  ],
+  "muscles": [
+   "pectoraux",
+   "abdominaux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Fais une pompe.",
+   "En haut, pivote sur le côté en levant un bras vers le plafond.",
+   "Tiens une seconde en gainage latéral.",
+   "Reviens et alterne les côtés."
+  ],
+  "erreurs": [
+   "Hanches qui tombent en gainage latéral",
+   "Pivoter sans contrôle"
+  ],
+  "sollicite": [
+   "poignets"
+  ],
+  "alternativeDouce": "presse-anti-rotation-avec-rotation-poulie",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Push_Up_to_Side_Plank/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Push_Up_to_Side_Plank/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Push_Up_to_Side_Plank",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "pression-des-paumes",
+  "nom": "Pression des paumes",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout ou assis, mains jointes devant la poitrine, coudes écartés.",
+   "Presse fort les paumes l'une contre l'autre.",
+   "Tiens 10 à 20 secondes en respirant.",
+   "Relâche puis recommence."
+  ],
+  "erreurs": [
+   "Bloquer la respiration",
+   "Hausser les épaules"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Isometric_Chest_Squeezes/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Isometric_Chest_Squeezes/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Isometric_Chest_Squeezes",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "dips-poitrine",
+  "nom": "Dips poitrine",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "En appui sur les poignées de dips, bras tendus.",
+   "Penche le buste en avant.",
+   "Descends jusqu'à ce que les bras soient à l'horizontale.",
+   "Remonte en poussant."
+  ],
+  "erreurs": [
+   "Descendre trop bas",
+   "Hausser les épaules"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "developpe-couche-barre",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dips_-_Chest_Version/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dips_-_Chest_Version/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Dips_-_Chest_Version",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "developpe-couche-a-l-elastique",
+  "nom": "Développé couché à l'élastique",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "elastiques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le banc ou au sol, élastique passé dans le dos.",
+   "Poignées à hauteur de poitrine.",
+   "Pousse les bras vers le plafond.",
+   "Reviens lentement."
+  ],
+  "erreurs": [
+   "Poignets cassés en arrière",
+   "Cambrer le dos"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bench_Press_-_With_Bands/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bench_Press_-_With_Bands/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Bench_Press_-_With_Bands",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "ecarte-debout-a-l-elastique",
+  "nom": "Écarté debout à l'élastique",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "biceps",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "elastiques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Élastique fixé derrière toi à hauteur de poitrine.",
+   "Bras ouverts, coudes légèrement fléchis.",
+   "Ramène les mains l'une vers l'autre devant toi.",
+   "Reviens lentement."
+  ],
+  "erreurs": [
+   "Plier les coudes en poussant",
+   "Cambrer le dos"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cross_Over_-_With_Bands/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cross_Over_-_With_Bands/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Cross_Over_-_With_Bands",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "developpe-couche-barre",
+  "nom": "Développé couché (barre)",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "barre",
+   "disques",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le banc, yeux sous la barre, pieds au sol.",
+   "Mains un peu plus larges que les épaules.",
+   "Descends la barre au milieu de la poitrine.",
+   "Pousse pour tendre les bras."
+  ],
+  "erreurs": [
+   "Rebondir sur la poitrine",
+   "Décoller les fesses",
+   "Charge lourde sans pareur"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Bench_Press_-_Medium_Grip/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Bench_Press_-_Medium_Grip/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Barbell_Bench_Press_-_Medium_Grip",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "developpe-incline-barre",
+  "nom": "Développé incliné (barre)",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "barre",
+   "disques",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Dossier incliné à 30-45°.",
+   "Barre en main, un peu plus large que les épaules.",
+   "Descends la barre vers le haut de la poitrine.",
+   "Pousse pour remonter."
+  ],
+  "erreurs": [
+   "Dossier trop relevé",
+   "Coudes trop écartés"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Incline_Bench_Press_-_Medium_Grip/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Incline_Bench_Press_-_Medium_Grip/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Barbell_Incline_Bench_Press_-_Medium_Grip",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "developpe-au-sol-barre",
+  "nom": "Développé au sol (barre)",
+  "zones": [
+   "poitrine",
+   "bras"
+  ],
+  "muscles": [
+   "triceps",
+   "pectoraux",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "barre",
+   "disques",
+   "tapis-sol"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé au sol, genoux pliés, barre au-dessus de la poitrine.",
+   "Descends jusqu'à poser les coudes au sol.",
+   "Pause d'une seconde.",
+   "Pousse pour tendre les bras."
+  ],
+  "erreurs": [
+   "Laisser tomber les coudes",
+   "Écarter les coudes à 90°"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Floor_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Floor_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Floor_Press",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "developpe-couche-halteres",
+  "nom": "Développé couché (haltères)",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "halteres",
+   "disques",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le banc, un haltère dans chaque main.",
+   "Haltères au niveau de la poitrine.",
+   "Pousse vers le plafond en rapprochant les haltères.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Descendre trop bas"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Bench_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Bench_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Dumbbell_Bench_Press",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "developpe-couche-prise-neutre-halteres",
+  "nom": "Développé couché prise neutre (haltères)",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "halteres",
+   "disques",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé, haltères en main, paumes face à face.",
+   "Coudes près du corps.",
+   "Pousse vers le plafond.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Écarter les coudes",
+   "Décoller les fesses"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Bench_Press_with_Neutral_Grip/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Bench_Press_with_Neutral_Grip/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Dumbbell_Bench_Press_with_Neutral_Grip",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "developpe-incline-halteres",
+  "nom": "Développé incliné (haltères)",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "halteres",
+   "disques",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Dossier incliné à 30-45°, haltères à hauteur d'épaules.",
+   "Pousse vers le plafond.",
+   "Rapproche les haltères en haut.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Dossier trop relevé",
+   "Cambrer le dos"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Incline_Dumbbell_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Incline_Dumbbell_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Incline_Dumbbell_Press",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "ecarte-couche-halteres",
+  "nom": "Écarté couché (haltères)",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux"
+  ],
+  "materiel": [
+   "halteres",
+   "disques",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé, haltères au-dessus de la poitrine, coudes légèrement fléchis.",
+   "Ouvre les bras en arc de cercle.",
+   "Arrête quand les bras sont à hauteur du banc.",
+   "Referme en serrant la poitrine."
+  ],
+  "erreurs": [
+   "Tendre complètement les coudes",
+   "Descendre trop bas"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Flyes/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Flyes/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Dumbbell_Flyes",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "ecarte-incline-halteres",
+  "nom": "Écarté incliné (haltères)",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "halteres",
+   "disques",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Dossier incliné à 30°, haltères au-dessus de la poitrine.",
+   "Ouvre les bras, coudes légèrement fléchis.",
+   "Arrête à hauteur d'épaules.",
+   "Referme lentement."
+  ],
+  "erreurs": [
+   "Charge trop lourde",
+   "Plier puis tendre les coudes"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Incline_Dumbbell_Flyes/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Incline_Dumbbell_Flyes/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Incline_Dumbbell_Flyes",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "developpe-au-sol-halteres",
+  "nom": "Développé au sol (haltères)",
+  "zones": [
+   "poitrine",
+   "bras"
+  ],
+  "muscles": [
+   "triceps",
+   "pectoraux",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "halteres",
+   "disques",
+   "tapis-sol"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé au sol, genoux pliés, haltères en main.",
+   "Coudes au sol, avant-bras verticaux.",
+   "Pousse vers le plafond.",
+   "Redescends jusqu'à effleurer le sol avec les coudes."
+  ],
+  "erreurs": [
+   "Laisser tomber les coudes",
+   "Cambrer le dos"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Floor_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Floor_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Dumbbell_Floor_Press",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "developpe-couche-un-bras-haltere",
+  "nom": "Développé couché un bras (haltère)",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "halteres",
+   "disques",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé, un seul haltère au niveau de la poitrine.",
+   "Serre les abdos pour ne pas basculer.",
+   "Pousse vers le plafond.",
+   "Redescends lentement, puis change de bras."
+  ],
+  "erreurs": [
+   "Buste qui tourne",
+   "Aller trop vite"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One_Arm_Dumbbell_Bench_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One_Arm_Dumbbell_Bench_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "One_Arm_Dumbbell_Bench_Press",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "pull-over-bras-tendus-haltere",
+  "nom": "Pull-over bras tendus (haltère)",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "grand dorsal",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "halteres",
+   "disques",
+   "banc"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le banc, un haltère tenu à deux mains au-dessus de la poitrine.",
+   "Bras presque tendus.",
+   "Descends l'haltère derrière la tête.",
+   "Ramène-le au-dessus de la poitrine."
+  ],
+  "erreurs": [
+   "Descendre trop loin",
+   "Cambrer le dos"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "developpe-couche-barre",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Straight-Arm_Dumbbell_Pullover/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Straight-Arm_Dumbbell_Pullover/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Straight-Arm_Dumbbell_Pullover",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "tour-du-monde-couche-halteres",
+  "nom": "Tour du monde couché (haltères)",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "halteres",
+   "banc"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le banc, haltères légers sur les cuisses, paumes vers le haut.",
+   "Fais un grand demi-cercle bras presque tendus jusqu'au-dessus de la tête.",
+   "Reviens par le même chemin.",
+   "Mouvement lent et contrôlé."
+  ],
+  "erreurs": [
+   "Charge trop lourde",
+   "Cambrer le dos"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Around_The_Worlds/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Around_The_Worlds/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Around_The_Worlds",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "developpe-au-sol-un-bras-kettlebell",
+  "nom": "Développé au sol un bras (kettlebell)",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "triceps"
+  ],
+  "materiel": [
+   "kettlebell",
+   "tapis-sol"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé au sol, kettlebell dans une main, coude au sol.",
+   "Pousse le kettlebell vers le plafond.",
+   "Garde le poignet droit.",
+   "Redescends lentement, puis change de bras."
+  ],
+  "erreurs": [
+   "Poignet cassé",
+   "Laisser tomber le coude"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Kettlebell_Floor_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Kettlebell_Floor_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "One-Arm_Kettlebell_Floor_Press",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "butterfly-banc",
+  "nom": "Butterfly (banc)",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis, dos contre le dossier, avant-bras contre les coussins du butterfly.",
+   "Coudes à hauteur d'épaules.",
+   "Rapproche les bras devant toi.",
+   "Reviens lentement."
+  ],
+  "erreurs": [
+   "Ouvrir trop loin en arrière",
+   "Décoller le dos"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Butterfly/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Butterfly/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Butterfly",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "developpe-un-bras-a-la-poulie",
+  "nom": "Développé un bras à la poulie",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Dos à la poulie réglée à hauteur de poitrine, poignée en main.",
+   "Un pied en avant.",
+   "Pousse la poignée devant toi.",
+   "Reviens lentement, puis change de bras."
+  ],
+  "erreurs": [
+   "Tourner le buste",
+   "Cambrer le dos"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Chest_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Chest_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Cable_Chest_Press",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "ecarte-un-bras-a-la-poulie-haute",
+  "nom": "Écarté un bras à la poulie haute",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "De profil, poignée de la poulie haute dans la main la plus proche.",
+   "Bras ouvert, coude légèrement fléchi.",
+   "Ramène la main vers la hanche opposée.",
+   "Reviens lentement, puis change de côté."
+  ],
+  "erreurs": [
+   "Plier le coude",
+   "Tourner le buste"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Single-Arm_Cable_Crossover/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Single-Arm_Cable_Crossover/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Single-Arm_Cable_Crossover",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "presse-de-disque",
+  "nom": "Presse de disque",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "avant-bras",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, un ou deux disques pressés entre les paumes devant la poitrine.",
+   "Serre fort les mains l'une contre l'autre.",
+   "Pousse les disques devant toi bras tendus.",
+   "Ramène-les à la poitrine sans relâcher."
+  ],
+  "erreurs": [
+   "Relâcher la pression",
+   "Hausser les épaules"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Svend_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Svend_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Svend_Press",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "developpe-incline-prise-neutre-halteres",
+  "nom": "Développé incliné prise neutre (haltères)",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "halteres",
+   "disques",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Dossier incliné à 30-45°, haltères à hauteur de poitrine, paumes face à face.",
+   "Coudes près du corps.",
+   "Pousse vers le plafond.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Écarter les coudes"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hammer_Grip_Incline_DB_Bench_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hammer_Grip_Incline_DB_Bench_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Hammer_Grip_Incline_DB_Bench_Press",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "ecarte-couche-un-bras-haltere",
+  "nom": "Écarté couché un bras (haltère)",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux"
+  ],
+  "materiel": [
+   "halteres",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé, un haltère bras tendu au-dessus de la poitrine, l'autre main sur le ventre.",
+   "Coude légèrement fléchi, ouvre le bras sur le côté.",
+   "Arrête à hauteur du banc.",
+   "Referme lentement, puis change de bras."
+  ],
+  "erreurs": [
+   "Buste qui tourne",
+   "Charge trop lourde"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Flat_Bench_Dumbbell_Flye/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Flat_Bench_Dumbbell_Flye/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "One-Arm_Flat_Bench_Dumbbell_Flye",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "ecarte-incline-avec-rotation-halteres",
+  "nom": "Écarté incliné avec rotation (haltères)",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "halteres",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Dossier incliné à 30°, haltères au-dessus de la poitrine, paumes face à face.",
+   "Ouvre les bras, coudes légèrement fléchis.",
+   "En refermant, tourne les petits doigts l'un vers l'autre.",
+   "Serre la poitrine en haut."
+  ],
+  "erreurs": [
+   "Charge trop lourde",
+   "Descendre trop bas"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Incline_Dumbbell_Flyes_-_With_A_Twist/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Incline_Dumbbell_Flyes_-_With_A_Twist/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Incline_Dumbbell_Flyes_-_With_A_Twist",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "developpe-couche-prise-large-barre",
+  "nom": "Développé couché prise large (barre)",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "barre",
+   "disques",
+   "banc"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le banc, mains nettement plus larges que les épaules.",
+   "Descends la barre vers le milieu de la poitrine.",
+   "Pousse pour tendre les bras.",
+   "Garde les pieds au sol et les fesses sur le banc."
+  ],
+  "erreurs": [
+   "Rebondir sur la poitrine",
+   "Charge lourde sans pareur"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "developpe-couche-barre",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Wide-Grip_Barbell_Bench_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Wide-Grip_Barbell_Bench_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Wide-Grip_Barbell_Bench_Press",
+   "licence": "Unlicense (domaine public)"
+  }
+ }
+]

@@ -1,0 +1,521 @@
+[
+ {
+  "id": "suspension-a-la-barre",
+  "nom": "Suspension à la barre",
+  "zones": [
+   "dos",
+   "mobilite"
+  ],
+  "muscles": [
+   "grand dorsal",
+   "avant-bras",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "espalier"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Attrape la barre de traction, mains largeur d'épaules.",
+   "Laisse-toi pendre bras tendus, pieds touchant le sol au début si besoin.",
+   "Relâche le dos et respire calmement.",
+   "Tiens 10 à 30 secondes, descends doucement."
+  ],
+  "erreurs": [
+   "Lâcher d'un coup",
+   "Se balancer"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "etirement-du-flanc-tenu-a-l-espalier",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "releve-de-genoux-suspendu",
+  "nom": "Relevé de genoux suspendu",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "avant-bras"
+  ],
+  "materiel": [
+   "espalier"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Suspendu à la barre, bras tendus, épaules basses.",
+   "Ramène les genoux vers la poitrine en enroulant le bassin.",
+   "Redescends lentement.",
+   "Évite tout balancement."
+  ],
+  "erreurs": [
+   "Se balancer",
+   "Monter seulement les cuisses sans enrouler le bassin"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "releve-de-genoux-dos-a-l-espalier",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "releve-de-genoux-dos-a-l-espalier",
+  "nom": "Relevé de genoux dos à l'espalier",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "espalier"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Dos contre l'espalier, mains accrochées à un barreau au-dessus de la tête.",
+   "Pieds au sol ou sur le premier barreau.",
+   "Monte les genoux vers la poitrine, dos collé aux barreaux.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Décoller le bas du dos",
+   "Tirer avec les bras"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "traction-negative",
+  "nom": "Traction négative",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "grand dorsal",
+   "biceps",
+   "milieu du dos"
+  ],
+  "materiel": [
+   "espalier"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Monte sur un barreau pour te placer menton au-dessus de la barre.",
+   "Lâche les pieds.",
+   "Redescends le plus lentement possible (3 à 5 secondes) jusqu'aux bras tendus.",
+   "Remonte avec les pieds et recommence."
+  ],
+  "erreurs": [
+   "Se laisser tomber",
+   "Remonter les épaules aux oreilles"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "traction-aidee-a-l-elastique",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "pompes-inclinees-sur-un-barreau",
+  "nom": "Pompes inclinées sur un barreau",
+  "zones": [
+   "poitrine",
+   "bras"
+  ],
+  "muscles": [
+   "pectoraux",
+   "triceps",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "espalier"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Mains sur un barreau à hauteur de hanches, corps droit, pieds en arrière.",
+   "Descends la poitrine vers le barreau.",
+   "Pousse pour remonter.",
+   "Plus le barreau est haut, plus c'est facile."
+  ],
+  "erreurs": [
+   "Fesses en arrière",
+   "Coudes trop écartés"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "squat-tenu-a-l-espalier",
+  "nom": "Squat tenu à l'espalier",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "fessiers"
+  ],
+  "materiel": [
+   "espalier"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Face à l'espalier, mains sur un barreau à hauteur de poitrine.",
+   "Descends en poussant les fesses en arrière, bras qui t'aident.",
+   "Arrête-toi avant toute gêne au genou.",
+   "Remonte en poussant dans les talons."
+  ],
+  "erreurs": [
+   "Tirer avec les bras plutôt que pousser avec les jambes",
+   "Genoux qui rentrent"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "fente-tenue-a-l-espalier",
+  "nom": "Fente tenue à l'espalier",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "fessiers"
+  ],
+  "materiel": [
+   "espalier"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "De profil, une main sur un barreau.",
+   "Un pied en avant, l'autre en arrière.",
+   "Descends à la verticale, sans forcer sur le genou avant.",
+   "Remonte, fais la série puis change de jambe."
+  ],
+  "erreurs": [
+   "Genou avant qui rentre",
+   "Buste penché"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "squat-tenu-a-l-espalier",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "montee-sur-pointes-sur-le-premier-barreau",
+  "nom": "Montée sur pointes sur le premier barreau",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "mollets"
+  ],
+  "materiel": [
+   "espalier"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Avant des pieds sur le premier barreau, mains sur un barreau plus haut.",
+   "Laisse descendre les talons sous le barreau.",
+   "Monte sur la pointe des pieds le plus haut possible.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Rebondir en bas",
+   "Plier les genoux"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "pont-fessier-pieds-sur-un-barreau",
+  "nom": "Pont fessier pieds sur un barreau",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "espalier",
+   "tapis-sol"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le dos, talons posés sur un barreau bas, genoux pliés à 90°.",
+   "Monte le bassin en poussant dans les talons.",
+   "Aligne genoux, hanches et épaules.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Cambrer en haut",
+   "Pousser avec les orteils"
+  ],
+  "sollicite": [
+   "ischios"
+  ],
+  "alternativeDouce": "pont-fessier",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "equilibre-sur-une-jambe-a-l-espalier",
+  "nom": "Équilibre sur une jambe à l'espalier",
+  "zones": [
+   "jambes",
+   "mobilite"
+  ],
+  "muscles": [
+   "mollets",
+   "fessiers",
+   "abdominaux"
+  ],
+  "materiel": [
+   "espalier"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Debout près de l'espalier, un doigt posé sur un barreau.",
+   "Lève un pied et tiens l'équilibre 20 à 30 secondes.",
+   "Lâche le barreau quand tu es stable.",
+   "Change de jambe ; ferme les yeux pour corser."
+  ],
+  "erreurs": [
+   "Bloquer le genou d'appui",
+   "Regarder ses pieds"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "etirement-des-ischios-pied-sur-un-barreau",
+  "nom": "Étirement des ischios pied sur un barreau",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "mollets"
+  ],
+  "materiel": [
+   "espalier"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Face à l'espalier, pose un talon sur un barreau bas, jambe tendue.",
+   "Garde le dos droit.",
+   "Penche doucement le buste en avant jusqu'à sentir l'étirement.",
+   "Tiens 20 à 30 secondes, puis change."
+  ],
+  "erreurs": [
+   "Barreau trop haut",
+   "Arrondir le dos"
+  ],
+  "sollicite": [
+   "ischios"
+  ],
+  "alternativeDouce": "etirement-du-mollet-sur-une-marche",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "etirement-des-pectoraux-au-montant-de-l-espalier",
+  "nom": "Étirement des pectoraux au montant de l'espalier",
+  "zones": [
+   "mobilite",
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "espalier"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "De profil, avant-bras contre le montant, coude à hauteur d'épaule.",
+   "Avance le pied du même côté.",
+   "Tourne doucement le buste à l'opposé.",
+   "Tiens 20 secondes, puis change."
+  ],
+  "erreurs": [
+   "Coude plus haut que l'épaule",
+   "Forcer"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "etirement-du-flanc-tenu-a-l-espalier",
+  "nom": "Étirement du flanc tenu à l'espalier",
+  "zones": [
+   "mobilite",
+   "dos"
+  ],
+  "muscles": [
+   "grand dorsal",
+   "abdominaux"
+  ],
+  "materiel": [
+   "espalier"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "De profil à un pas de l'espalier.",
+   "Attrape un barreau en hauteur avec la main éloignée, par-dessus la tête.",
+   "Pousse doucement la hanche à l'opposé.",
+   "Tiens 20 secondes, puis change."
+  ],
+  "erreurs": [
+   "Tourner le buste",
+   "Forcer sur l'épaule"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "rotation-du-buste-tenu-a-l-espalier",
+  "nom": "Rotation du buste tenu à l'espalier",
+  "zones": [
+   "mobilite",
+   "dos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "milieu du dos"
+  ],
+  "materiel": [
+   "espalier"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Dos à l'espalier, à un pas.",
+   "Tourne le buste pour attraper un barreau à hauteur de taille à deux mains.",
+   "Respire et tourne un peu plus à l'expiration.",
+   "Reviens et change de côté."
+  ],
+  "erreurs": [
+   "Tourner les genoux",
+   "Forcer la rotation"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "grimpeur-en-appui-sur-l-espalier",
+  "nom": "Grimpeur en appui sur l'espalier",
+  "zones": [
+   "corps-entier",
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "quadriceps",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "espalier"
+  ],
+  "niveau": 1,
+  "categorie": "cardio",
+  "consignes": [
+   "Mains sur un barreau à hauteur de poitrine, corps incliné.",
+   "Ramène un genou vers la poitrine.",
+   "Alterne rapidement les jambes.",
+   "Garde le corps droit."
+  ],
+  "erreurs": [
+   "Fesses en arrière",
+   "Regarder ses pieds"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ }
+]

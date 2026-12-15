@@ -1,0 +1,1163 @@
+[
+ {
+  "id": "sauts-ecartes",
+  "nom": "Sauts écartés",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "cardio",
+  "consignes": [
+   "Debout, pieds joints, bras le long du corps.",
+   "Saute en écartant les pieds et en levant les bras au-dessus de la tête.",
+   "Saute pour revenir pieds joints.",
+   "Enchaîne en rythme, réception sur l'avant du pied."
+  ],
+  "erreurs": [
+   "Atterrir talons en premier",
+   "Genoux raides à la réception"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "marche-sur-place-genoux-hauts",
+  "images": [],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Jumping_Jacks",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "burpees",
+  "nom": "Burpees",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "pectoraux",
+   "épaules (deltoïdes)",
+   "abdominaux",
+   "ischio-jambiers",
+   "mollets"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 2,
+  "categorie": "cardio",
+  "consignes": [
+   "Debout, accroupis-toi et pose les mains au sol.",
+   "Lance les pieds en arrière en position de pompe.",
+   "Ramène les pieds vers les mains.",
+   "Redresse-toi avec un petit saut, bras en l'air."
+  ],
+  "erreurs": [
+   "Bassin qui s'effondre en planche",
+   "Réception jambes tendues"
+  ],
+  "sollicite": [
+   "genoux",
+   "poignets"
+  ],
+  "alternativeDouce": "grimpeur-en-appui-sur-l-espalier",
+  "images": [],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Burpees",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "grimpeur",
+  "nom": "Grimpeur",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "pectoraux",
+   "ischio-jambiers",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "pliometrie",
+  "consignes": [
+   "En position de pompe, bras tendus.",
+   "Ramène un genou vers la poitrine.",
+   "Change de jambe rapidement, comme en courant.",
+   "Garde les hanches basses."
+  ],
+  "erreurs": [
+   "Fesses en l'air",
+   "Épaules qui reculent derrière les mains"
+  ],
+  "sollicite": [
+   "genoux",
+   "poignets"
+  ],
+  "alternativeDouce": "grimpeur-en-appui-sur-l-espalier",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Mountain_Climbers/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Mountain_Climbers/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Mountain_Climbers",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "boxe-dans-le-vide",
+  "nom": "Boxe dans le vide",
+  "zones": [
+   "corps-entier",
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "triceps",
+   "abdominaux",
+   "mollets"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "cardio",
+  "consignes": [
+   "En garde, pieds décalés, poings devant le visage.",
+   "Enchaîne des coups droits et crochets dans le vide.",
+   "Reste léger sur les appuis, sautille.",
+   "Ramène vite le poing en garde après chaque coup."
+  ],
+  "erreurs": [
+   "Tendre le bras d'un coup sec",
+   "Baisser la garde"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Shadow_Boxing",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "marche-sur-tapis-de-course",
+  "nom": "Marche sur tapis de course",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "tapis-course"
+  ],
+  "niveau": 1,
+  "categorie": "cardio",
+  "consignes": [
+   "Démarre à vitesse lente.",
+   "Monte jusqu'à une marche rapide (5 à 6,5 km/h).",
+   "Bras qui balancent, sans tenir les poignées.",
+   "Ajoute une pente pour corser."
+  ],
+  "erreurs": [
+   "S'agripper aux poignées",
+   "Regarder ses pieds"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Walking_Treadmill/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Walking_Treadmill/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Walking_Treadmill",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "footing-sur-tapis-de-course",
+  "nom": "Footing sur tapis de course",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "tapis-course"
+  ],
+  "niveau": 1,
+  "categorie": "cardio",
+  "consignes": [
+   "Échauffe-toi 3 minutes en marchant.",
+   "Passe à une allure où tu peux encore parler.",
+   "Foulée courte, pose du pied sous le corps.",
+   "Termine par 3 minutes de marche."
+  ],
+  "erreurs": [
+   "Partir trop vite",
+   "Grandes foulées talon en avant"
+  ],
+  "sollicite": [
+   "genoux",
+   "tfl"
+  ],
+  "alternativeDouce": "marche-sur-tapis-de-course",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Jogging_Treadmill/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Jogging_Treadmill/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Jogging_Treadmill",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "course-rapide-sur-tapis",
+  "nom": "Course rapide sur tapis",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "tapis-course"
+  ],
+  "niveau": 2,
+  "categorie": "cardio",
+  "consignes": [
+   "Échauffe-toi 5 minutes en footing.",
+   "Alterne 30 secondes à 1 minute rapide et 1 à 2 minutes lentes.",
+   "Garde le buste droit, bras actifs.",
+   "Termine par 3 minutes de marche."
+  ],
+  "erreurs": [
+   "Sauter l'échauffement",
+   "Trop de répétitions rapides au début"
+  ],
+  "sollicite": [
+   "genoux",
+   "tfl"
+  ],
+  "alternativeDouce": "marche-sur-tapis-de-course",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Running_Treadmill/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Running_Treadmill/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Running_Treadmill",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "marche-en-pente-sur-tapis",
+  "nom": "Marche en pente sur tapis",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "tapis-course"
+  ],
+  "niveau": 1,
+  "categorie": "cardio",
+  "consignes": [
+   "Règle une pente de 5 à 10 %.",
+   "Marche à vitesse modérée.",
+   "Pousse bien sur la jambe arrière.",
+   "Diminue la pente pour finir."
+  ],
+  "erreurs": [
+   "Tenir les poignées et se pencher en arrière",
+   "Pente trop forte d'emblée"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "marche-sur-tapis-de-course",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Trail_Running_Walking/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Trail_Running_Walking/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Trail_Running_Walking",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "montees-de-genoux-rapides",
+  "nom": "Montées de genoux rapides",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "abducteurs (moyen fessier)",
+   "adducteurs",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "pliometrie",
+  "consignes": [
+   "Sur place ou en avançant, cours en montant les genoux à hauteur de hanches.",
+   "Appuis rapides sur l'avant du pied.",
+   "Bras qui accompagnent.",
+   "Buste droit."
+  ],
+  "erreurs": [
+   "Se pencher en arrière",
+   "Atterrir sur les talons"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "marche-sur-tapis-de-course",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Fast_Skipping/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Fast_Skipping/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Fast_Skipping",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "sauts-talons-fesses",
+  "nom": "Sauts talons-fesses",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "abducteurs (moyen fessier)",
+   "adducteurs",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 2,
+  "categorie": "pliometrie",
+  "consignes": [
+   "Debout, genoux légèrement fléchis.",
+   "Saute en ramenant les deux talons vers les fesses.",
+   "Réception souple sur l'avant des pieds.",
+   "Enchaîne quelques sauts."
+  ],
+  "erreurs": [
+   "Réception jambes tendues",
+   "Cambrer le dos"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "marche-sur-tapis-de-course",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Double_Leg_Butt_Kick/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Double_Leg_Butt_Kick/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Double_Leg_Butt_Kick",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "saut-en-etoile",
+  "nom": "Saut en étoile",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "pliometrie",
+  "consignes": [
+   "Accroupi légèrement, bras croisés devant.",
+   "Saute en ouvrant bras et jambes en étoile.",
+   "Referme avant la réception.",
+   "Atterris souplement, genoux fléchis."
+  ],
+  "erreurs": [
+   "Réception raide",
+   "Genoux qui rentrent"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "marche-sur-tapis-de-course",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Star_Jump/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Star_Jump/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Star_Jump",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "squat-saute",
+  "nom": "Squat sauté",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 2,
+  "categorie": "pliometrie",
+  "consignes": [
+   "Pieds largeur d'épaules, descends en squat.",
+   "Saute le plus haut possible.",
+   "Réception souple directement en squat.",
+   "Enchaîne."
+  ],
+  "erreurs": [
+   "Genoux qui rentrent à la réception",
+   "Atterrir bruyamment"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "marche-sur-tapis-de-course",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Freehand_Jump_Squat/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Freehand_Jump_Squat/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Freehand_Jump_Squat",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "fentes-sautees",
+  "nom": "Fentes sautées",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 2,
+  "categorie": "pliometrie",
+  "consignes": [
+   "En position de fente.",
+   "Saute et inverse les jambes en l'air.",
+   "Réception en fente, genou arrière près du sol.",
+   "Enchaîne en restant gainé."
+  ],
+  "erreurs": [
+   "Genou avant qui rentre",
+   "Réception raide"
+  ],
+  "sollicite": [
+   "genoux",
+   "tfl"
+  ],
+  "alternativeDouce": "marche-sur-tapis-de-course",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Split_Jump/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Split_Jump/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Split_Jump",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "saut-genoux-a-la-poitrine",
+  "nom": "Saut genoux à la poitrine",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "abducteurs (moyen fessier)",
+   "adducteurs",
+   "mollets",
+   "fessiers",
+   "quadriceps"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 2,
+  "categorie": "pliometrie",
+  "consignes": [
+   "Debout, genoux légèrement fléchis.",
+   "Saute en ramenant les genoux vers la poitrine.",
+   "Réception souple sur l'avant des pieds.",
+   "Récupère avant le saut suivant."
+  ],
+  "erreurs": [
+   "Réception jambes tendues",
+   "Enchaîner sans contrôle"
+  ],
+  "sollicite": [
+   "genoux",
+   "ischios"
+  ],
+  "alternativeDouce": "marche-sur-tapis-de-course",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Knee_Tuck_Jump/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Knee_Tuck_Jump/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Knee_Tuck_Jump",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "saut-en-longueur-sans-elan",
+  "nom": "Saut en longueur sans élan",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "pliometrie",
+  "consignes": [
+   "Pieds largeur de hanches, bras en arrière.",
+   "Balance les bras et saute le plus loin possible.",
+   "Atterris pieds joints, genoux fléchis.",
+   "Reviens en marchant et recommence."
+  ],
+  "erreurs": [
+   "Réception sur les talons",
+   "Genoux qui rentrent"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "marche-sur-tapis-de-course",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Long_Jump/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Long_Jump/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Standing_Long_Jump",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "bonds-lateraux",
+  "nom": "Bonds latéraux",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "adducteurs",
+   "abducteurs (moyen fessier)",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers",
+   "quadriceps"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "pliometrie",
+  "consignes": [
+   "Debout sur une jambe.",
+   "Bondis sur le côté pour atterrir sur l'autre jambe.",
+   "Stabilise une seconde.",
+   "Repars dans l'autre sens."
+  ],
+  "erreurs": [
+   "Genou qui rentre à la réception",
+   "Enchaîner sans stabiliser"
+  ],
+  "sollicite": [
+   "genoux",
+   "tfl"
+  ],
+  "alternativeDouce": "marche-sur-tapis-de-course",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lateral_Bound/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lateral_Bound/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Lateral_Bound",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "pas-croises-rapides-carioca",
+  "nom": "Pas croisés rapides (carioca)",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "adducteurs",
+   "abdominaux",
+   "abducteurs (moyen fessier)",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers",
+   "quadriceps"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "cardio",
+  "consignes": [
+   "Déplace-toi de côté.",
+   "Croise le pied arrière devant, puis derrière, en alternance.",
+   "Laisse tourner les hanches, épaules face à l'avant.",
+   "Fais un aller-retour."
+  ],
+  "erreurs": [
+   "S'emmêler les pieds en allant trop vite",
+   "Regarder ses pieds"
+  ],
+  "sollicite": [
+   "genoux",
+   "tfl"
+  ],
+  "alternativeDouce": "marche-sur-tapis-de-course",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Carioca_Quick_Step/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Carioca_Quick_Step/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Carioca_Quick_Step",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "ciseaux-sautes",
+  "nom": "Ciseaux sautés",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "pliometrie",
+  "consignes": [
+   "Un pied devant l'autre, genoux légèrement fléchis.",
+   "Saute et inverse les pieds en l'air.",
+   "Petits sauts rapides.",
+   "Reste sur l'avant des pieds."
+  ],
+  "erreurs": [
+   "Sauter trop haut",
+   "Réception raide"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "marche-sur-tapis-de-course",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Scissors_Jump/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Scissors_Jump/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Scissors_Jump",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "mouvement-de-bras-du-sprinteur-a-genoux",
+  "nom": "Mouvement de bras du sprinteur à genoux",
+  "zones": [
+   "corps-entier",
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "cardio",
+  "consignes": [
+   "À genoux, buste droit.",
+   "Balance les bras comme en courant, coudes à 90°.",
+   "Accélère progressivement.",
+   "Garde les épaules basses."
+  ],
+  "erreurs": [
+   "Croiser les bras devant le corps",
+   "Hausser les épaules"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kneeling_Arm_Drill/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kneeling_Arm_Drill/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Kneeling_Arm_Drill",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "swing-un-bras-au-kettlebell",
+  "nom": "Swing un bras au kettlebell",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "mollets",
+   "fessiers",
+   "bas du dos",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "kettlebell"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Pieds un peu plus larges que les épaules, kettlebell dans une main.",
+   "Recule les fesses et fais passer le kettlebell entre les jambes.",
+   "Pousse fort les hanches vers l'avant pour le monter à hauteur de poitrine.",
+   "Laisse-le redescendre et enchaîne ; change de bras."
+  ],
+  "erreurs": [
+   "Lever avec les bras",
+   "Dos arrondi",
+   "Faire un squat au lieu de pousser les hanches"
+  ],
+  "sollicite": [
+   "ischios",
+   "dos"
+  ],
+  "alternativeDouce": "pont-fessier-a-l-elastique",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Kettlebell_Swings/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Kettlebell_Swings/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "One-Arm_Kettlebell_Swings",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "epaule-au-kettlebell-depuis-le-sol",
+  "nom": "Épaulé au kettlebell depuis le sol",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "mollets",
+   "fessiers",
+   "bas du dos",
+   "quadriceps",
+   "trapèzes"
+  ],
+  "materiel": [
+   "kettlebell"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Kettlebell au sol entre les pieds.",
+   "Accroupis-toi, dos plat, attrape la poignée.",
+   "Redresse-toi d'un coup en ramenant le kettlebell sur l'avant-bras, à l'épaule.",
+   "Repose-le au sol en contrôlant."
+  ],
+  "erreurs": [
+   "Laisser le kettlebell taper l'avant-bras",
+   "Dos arrondi"
+  ],
+  "sollicite": [
+   "ischios",
+   "dos"
+  ],
+  "alternativeDouce": "pont-fessier-a-l-elastique",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kettlebell_Dead_Clean/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kettlebell_Dead_Clean/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Kettlebell_Dead_Clean",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "epaule-un-bras-au-kettlebell",
+  "nom": "Épaulé un bras au kettlebell",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "fessiers",
+   "bas du dos",
+   "épaules (deltoïdes)",
+   "trapèzes"
+  ],
+  "materiel": [
+   "kettlebell"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Fais passer le kettlebell entre les jambes comme pour un swing.",
+   "Pousse les hanches et tire le kettlebell près du corps.",
+   "Fais-le tourner autour de la main pour le recevoir à l'épaule.",
+   "Redescends entre les jambes et enchaîne."
+  ],
+  "erreurs": [
+   "Kettlebell qui cogne le poignet",
+   "Bras trop loin du corps"
+  ],
+  "sollicite": [
+   "ischios",
+   "dos"
+  ],
+  "alternativeDouce": "battements-de-jambes-sur-le-banc",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Kettlebell_Clean/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Kettlebell_Clean/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "One-Arm_Kettlebell_Clean",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "squat-et-developpe-au-kettlebell",
+  "nom": "Squat et développé au kettlebell",
+  "zones": [
+   "corps-entier",
+   "jambes",
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "quadriceps",
+   "triceps"
+  ],
+  "materiel": [
+   "kettlebell"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Kettlebell tenu à l'épaule.",
+   "Descends en squat.",
+   "En remontant, pousse le kettlebell au-dessus de la tête d'un seul mouvement.",
+   "Ramène-le à l'épaule et enchaîne."
+  ],
+  "erreurs": [
+   "Cambrer en poussant",
+   "Genoux qui rentrent"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "developpe-pousse-au-kettlebell",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kettlebell_Thruster/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kettlebell_Thruster/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Kettlebell_Thruster",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "releve-turc-au-kettlebell",
+  "nom": "Relevé turc au kettlebell",
+  "zones": [
+   "corps-entier",
+   "epaules",
+   "abdos"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "abdominaux",
+   "mollets",
+   "ischio-jambiers",
+   "quadriceps",
+   "triceps"
+  ],
+  "materiel": [
+   "kettlebell"
+  ],
+  "niveau": 3,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé, kettlebell bras tendu vers le plafond, genou du même côté plié.",
+   "Monte sur le coude puis sur la main opposée, regard sur le kettlebell.",
+   "Passe la jambe tendue sous toi et redresse-toi jusqu'à debout.",
+   "Fais le chemin inverse lentement. Apprends d'abord sans charge."
+  ],
+  "erreurs": [
+   "Quitter le kettlebell des yeux",
+   "Plier le bras qui tient",
+   "Aller trop vite"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "developpe-pousse-au-kettlebell",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kettlebell_Turkish_Get-Up_Squat_style/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kettlebell_Turkish_Get-Up_Squat_style/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Kettlebell_Turkish_Get-Up_Squat_style",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "developpe-pousse-au-kettlebell",
+  "nom": "Développé poussé au kettlebell",
+  "zones": [
+   "corps-entier",
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "mollets",
+   "quadriceps",
+   "triceps"
+  ],
+  "materiel": [
+   "kettlebell"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Kettlebell à l'épaule.",
+   "Petite flexion des genoux.",
+   "Pousse avec les jambes et tends le bras au-dessus de la tête.",
+   "Redescends à l'épaule, puis change de bras."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Fléchir trop les genoux"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Kettlebell_Push_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Kettlebell_Push_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "One-Arm_Kettlebell_Push_Press",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "epaule-developpe-barre",
+  "nom": "Épaulé-développé (barre)",
+  "zones": [
+   "corps-entier",
+   "epaules",
+   "jambes"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "abdominaux",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers",
+   "bas du dos",
+   "milieu du dos",
+   "quadriceps",
+   "trapèzes",
+   "triceps"
+  ],
+  "materiel": [
+   "barre",
+   "disques"
+  ],
+  "niveau": 3,
+  "categorie": "renforcement",
+  "consignes": [
+   "Barre au sol, prise largeur d'épaules, dos plat.",
+   "Monte la barre d'une traite jusqu'aux épaules en fléchissant les jambes pour la recevoir.",
+   "Pousse-la au-dessus de la tête.",
+   "Redescends aux épaules puis au sol en contrôlant."
+  ],
+  "erreurs": [
+   "Dos arrondi au départ",
+   "Tirer avec les bras",
+   "Charge trop lourde"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": "tirage-haut-en-sumo-kettlebell",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Clean_and_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Clean_and_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Clean_and_Press",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "epaule-aux-halteres",
+  "nom": "Épaulé aux haltères",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "mollets",
+   "avant-bras",
+   "fessiers",
+   "bas du dos",
+   "quadriceps",
+   "épaules (deltoïdes)",
+   "trapèzes"
+  ],
+  "materiel": [
+   "halteres",
+   "disques"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Haltères devant les cuisses, genoux fléchis, dos plat.",
+   "Pousse dans les jambes et hausse les épaules.",
+   "Fais tourner les haltères pour les recevoir aux épaules.",
+   "Redescends en contrôlant."
+  ],
+  "erreurs": [
+   "Tirer avec les bras",
+   "Dos arrondi"
+  ],
+  "sollicite": [
+   "ischios",
+   "dos"
+  ],
+  "alternativeDouce": "pont-fessier-a-la-barre",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Clean/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Clean/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Dumbbell_Clean",
+   "licence": "Unlicense (domaine public)"
+  }
+ }
+]

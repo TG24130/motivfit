@@ -1,0 +1,2221 @@
+[
+ {
+  "id": "squat-au-poids-du-corps",
+  "nom": "Squat au poids du corps",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Pieds largeur d'épaules, pointes légèrement ouvertes, bras tendus devant.",
+   "Descends en poussant les fesses en arrière, comme pour t'asseoir.",
+   "Arrête-toi cuisses parallèles au sol, ou plus haut si besoin.",
+   "Remonte en poussant dans les talons."
+  ],
+  "erreurs": [
+   "Genoux qui rentrent vers l'intérieur",
+   "Talons qui décollent",
+   "Dos qui s'arrondit"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "squat-tenu-a-l-espalier",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bodyweight_Squat/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bodyweight_Squat/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Bodyweight_Squat",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "fentes-marchees",
+  "nom": "Fentes marchées",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, mains sur les hanches.",
+   "Fais un grand pas en avant et descends jusqu'à frôler le sol avec le genou arrière.",
+   "Pousse sur la jambe avant pour ramener l'autre pied devant.",
+   "Enchaîne en avançant, une jambe après l'autre."
+  ],
+  "erreurs": [
+   "Genou avant qui dépasse largement les orteils",
+   "Buste penché en avant",
+   "Pas trop court"
+  ],
+  "sollicite": [
+   "genoux",
+   "tfl"
+  ],
+  "alternativeDouce": "pont-fessier-a-l-elastique",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bodyweight_Walking_Lunge/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bodyweight_Walking_Lunge/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Bodyweight_Walking_Lunge",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "pont-fessier",
+  "nom": "Pont fessier",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le dos, genoux pliés, pieds à plat près des fesses.",
+   "Bras le long du corps, paumes au sol.",
+   "Monte le bassin en serrant les fessiers jusqu'à aligner genoux, hanches et épaules.",
+   "Tiens une seconde puis redescends lentement."
+  ],
+  "erreurs": [
+   "Cambrer le bas du dos en haut",
+   "Pousser avec les orteils au lieu des talons"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Butt_Lift_Bridge/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Butt_Lift_Bridge/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Butt_Lift_Bridge",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "pont-fessier-sur-une-jambe",
+  "nom": "Pont fessier sur une jambe",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le dos, un pied à plat, l'autre jambe tendue en l'air.",
+   "Monte le bassin en poussant dans le talon au sol.",
+   "Garde le bassin bien horizontal.",
+   "Redescends lentement puis change de côté."
+  ],
+  "erreurs": [
+   "Bassin qui bascule d'un côté",
+   "Monter trop vite"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Single_Leg_Glute_Bridge/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Single_Leg_Glute_Bridge/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Single_Leg_Glute_Bridge",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "ruade-arriere-a-quatre-pattes",
+  "nom": "Ruade arrière à quatre pattes",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "À quatre pattes, mains sous les épaules, genoux sous les hanches.",
+   "Pousse un pied vers le plafond, genou plié à 90°.",
+   "Serre le fessier en haut sans cambrer.",
+   "Reviens sans poser le genou et répète, puis change de côté."
+  ],
+  "erreurs": [
+   "Creuser le bas du dos",
+   "Lancer la jambe avec élan"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Glute_Kickback/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Glute_Kickback/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Glute_Kickback",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "extension-de-jambe-a-quatre-pattes",
+  "nom": "Extension de jambe à quatre pattes",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "À quatre pattes, regard vers le sol.",
+   "Tends une jambe vers l'arrière jusqu'à l'horizontale.",
+   "Contracte le fessier une seconde.",
+   "Ramène le genou sous la hanche et répète, puis change de côté."
+  ],
+  "erreurs": [
+   "Lever la jambe plus haut que le dos",
+   "Bassin qui pivote"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Rear_Leg_Raises/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Rear_Leg_Raises/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Rear_Leg_Raises",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "battements-de-jambes-sur-le-banc",
+  "nom": "Battements de jambes sur le banc",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le ventre au bout du banc, hanches au bord, mains agrippées au banc.",
+   "Tends les jambes à la hauteur des hanches.",
+   "Monte et descends les jambes en alternance, petits mouvements rapides.",
+   "Serre les fessiers tout du long."
+  ],
+  "erreurs": [
+   "Monter les jambes trop haut et cambrer",
+   "Plier les genoux"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Flutter_Kicks/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Flutter_Kicks/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Flutter_Kicks",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "flexion-de-jambe-debout",
+  "nom": "Flexion de jambe debout",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, tiens-toi à un support (espalier, chaise).",
+   "Plie un genou pour ramener le talon vers les fesses.",
+   "Garde les cuisses alignées.",
+   "Redescends lentement, puis change de jambe."
+  ],
+  "erreurs": [
+   "Pencher le buste en avant",
+   "Avancer le genou"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg_Lift/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg_Lift/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Leg_Lift",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "fente-sur-place",
+  "nom": "Fente sur place",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "mollets",
+   "fessiers",
+   "quadriceps"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Un grand pas en avant, pieds largeur de hanches.",
+   "Descends à la verticale jusqu'à frôler le sol avec le genou arrière.",
+   "Remonte en poussant sur le talon avant.",
+   "Fais toutes les répétitions puis change de jambe."
+  ],
+  "erreurs": [
+   "Genou avant qui part vers l'intérieur",
+   "Buste penché"
+  ],
+  "sollicite": [
+   "genoux",
+   "ischios",
+   "tfl"
+  ],
+  "alternativeDouce": "pont-fessier-a-l-elastique",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Split_Squats/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Split_Squats/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Split_Squats",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "fente-arriere-croisee",
+  "nom": "Fente arrière croisée",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "bas du dos",
+   "abdominaux",
+   "abducteurs (moyen fessier)",
+   "fessiers",
+   "ischio-jambiers",
+   "quadriceps"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, mains sur les hanches.",
+   "Recule un pied en diagonale, derrière la jambe d'appui.",
+   "Descends en gardant le buste droit.",
+   "Reviens au centre et change de côté."
+  ],
+  "erreurs": [
+   "Perdre l'équilibre en allant trop vite",
+   "Genou avant qui rentre"
+  ],
+  "sollicite": [
+   "genoux",
+   "tfl"
+  ],
+  "alternativeDouce": "chien-d-arret-bras-et-jambe-opposes",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Crossover_Reverse_Lunge/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Crossover_Reverse_Lunge/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Crossover_Reverse_Lunge",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "flexion-nordique-des-ischios",
+  "nom": "Flexion nordique des ischios",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "mollets",
+   "fessiers",
+   "bas du dos"
+  ],
+  "materiel": [
+   "espalier",
+   "tapis-sol"
+  ],
+  "niveau": 3,
+  "categorie": "renforcement",
+  "consignes": [
+   "À genoux sur le tapis, talons calés sous le bas de l'espalier.",
+   "Corps droit des genoux à la tête.",
+   "Bascule lentement vers l'avant en freinant avec l'arrière des cuisses.",
+   "Rattrape-toi avec les mains, puis repousse pour remonter."
+  ],
+  "erreurs": [
+   "Plier les hanches",
+   "Se laisser tomber sans freiner"
+  ],
+  "sollicite": [
+   "ischios"
+  ],
+  "alternativeDouce": "pont-fessier-a-la-barre",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Natural_Glute_Ham_Raise/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Natural_Glute_Ham_Raise/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Natural_Glute_Ham_Raise",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "montee-sur-banc-avec-genou-leve",
+  "nom": "Montée sur banc avec genou levé",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "fessiers",
+   "ischio-jambiers",
+   "quadriceps"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Face au banc, pose un pied dessus.",
+   "Pousse sur ce pied pour monter.",
+   "Monte l'autre genou à hauteur de hanche.",
+   "Redescends en contrôlant et alterne."
+  ],
+  "erreurs": [
+   "Pousser avec la jambe au sol",
+   "Genou d'appui qui rentre"
+  ],
+  "sollicite": [
+   "genoux",
+   "tfl"
+  ],
+  "alternativeDouce": "battements-de-jambes-sur-le-banc",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Step-up_with_Knee_Raise/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Step-up_with_Knee_Raise/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Step-up_with_Knee_Raise",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "bonjour-a-l-elastique",
+  "nom": "Bonjour à l'élastique",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "fessiers",
+   "bas du dos"
+  ],
+  "materiel": [
+   "elastiques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout sur l'élastique, l'autre bout passé derrière la nuque.",
+   "Genoux légèrement fléchis, dos plat.",
+   "Penche le buste en avant en reculant les fesses.",
+   "Remonte en serrant les fessiers."
+  ],
+  "erreurs": [
+   "Dos qui s'arrondit",
+   "Plier trop les genoux"
+  ],
+  "sollicite": [
+   "ischios",
+   "dos"
+  ],
+  "alternativeDouce": "extension-de-hanche-a-l-elastique",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Band_Good_Morning/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Band_Good_Morning/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Band_Good_Morning",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "tirage-entre-les-jambes-a-l-elastique",
+  "nom": "Tirage entre les jambes à l'élastique",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "fessiers",
+   "bas du dos"
+  ],
+  "materiel": [
+   "elastiques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Élastique fixé bas derrière toi, tenu à deux mains entre les jambes.",
+   "Recule les fesses, buste penché, dos plat.",
+   "Redresse-toi en poussant les hanches vers l'avant.",
+   "Serre les fessiers en haut."
+  ],
+  "erreurs": [
+   "Tirer avec les bras",
+   "Dos arrondi en bas"
+  ],
+  "sollicite": [
+   "ischios",
+   "dos"
+  ],
+  "alternativeDouce": "extension-de-hanche-a-l-elastique",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Band_Good_Morning_Pull_Through/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Band_Good_Morning_Pull_Through/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Band_Good_Morning_Pull_Through",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "adduction-de-hanche-a-l-elastique",
+  "nom": "Adduction de hanche à l'élastique",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "adducteurs"
+  ],
+  "materiel": [
+   "elastiques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Élastique fixé bas, attaché à la cheville la plus proche.",
+   "Debout de profil, tiens un support.",
+   "Ramène la jambe vers l'intérieur, devant l'autre.",
+   "Reviens lentement et change de côté."
+  ],
+  "erreurs": [
+   "Pencher le buste",
+   "Laisser l'élastique ramener la jambe d'un coup"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Band_Hip_Adductions/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Band_Hip_Adductions/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Band_Hip_Adductions",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "montee-sur-pointes-a-l-elastique",
+  "nom": "Montée sur pointes à l'élastique",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "mollets"
+  ],
+  "materiel": [
+   "elastiques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout sur l'élastique, poignées aux épaules.",
+   "Monte sur la pointe des pieds le plus haut possible.",
+   "Tiens une seconde.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Plier les genoux",
+   "Rebondir"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Calf_Raises_-_With_Bands/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Calf_Raises_-_With_Bands/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Calf_Raises_-_With_Bands",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "extension-de-hanche-a-l-elastique",
+  "nom": "Extension de hanche à l'élastique",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "elastiques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Élastique fixé bas, attaché à une cheville, face au point d'ancrage.",
+   "Tiens un support.",
+   "Tends la jambe vers l'arrière en serrant le fessier.",
+   "Reviens lentement et change de côté."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Plier le genou"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hip_Extension_with_Bands/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hip_Extension_with_Bands/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Hip_Extension_with_Bands",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "montee-de-genou-a-l-elastique",
+  "nom": "Montée de genou à l'élastique",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps"
+  ],
+  "materiel": [
+   "elastiques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Élastique fixé bas, attaché à une cheville, dos au point d'ancrage.",
+   "Buste droit, tiens un support si besoin.",
+   "Monte le genou à hauteur de hanche.",
+   "Redescends lentement et change de côté."
+  ],
+  "erreurs": [
+   "Pencher le buste en arrière",
+   "Aller trop vite"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hip_Flexion_with_Band/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hip_Flexion_with_Band/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Hip_Flexion_with_Band",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "pont-fessier-a-l-elastique",
+  "nom": "Pont fessier à l'élastique",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "fessiers",
+   "mollets",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "elastiques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le dos, élastique tendu sur les hanches et tenu au sol de chaque côté.",
+   "Genoux pliés, pieds à plat.",
+   "Monte le bassin contre l'élastique en serrant les fessiers.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Cambrer en haut",
+   "Écarter les genoux"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hip_Lift_with_Band/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hip_Lift_with_Band/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Hip_Lift_with_Band",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "marche-laterale-a-l-elastique",
+  "nom": "Marche latérale à l'élastique",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "abducteurs (moyen fessier)"
+  ],
+  "materiel": [
+   "elastiques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Élastique en boucle autour des chevilles ou des genoux.",
+   "Demi-flexion des jambes, buste droit.",
+   "Fais des pas de côté sans relâcher la tension.",
+   "Reviens dans l'autre sens."
+  ],
+  "erreurs": [
+   "Pieds qui se rapprochent trop",
+   "Se redresser en marchant"
+  ],
+  "sollicite": [
+   "tfl"
+  ],
+  "alternativeDouce": "coquillage-a-l-elastique",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Monster_Walk/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Monster_Walk/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Monster_Walk",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "squat-a-l-elastique",
+  "nom": "Squat à l'élastique",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers",
+   "bas du dos"
+  ],
+  "materiel": [
+   "elastiques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout sur l'élastique, poignées aux épaules.",
+   "Descends en poussant les fesses en arrière.",
+   "Garde le dos droit et les genoux dans l'axe des pieds.",
+   "Remonte en poussant dans les talons."
+  ],
+  "erreurs": [
+   "Genoux qui rentrent",
+   "Dos arrondi"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "pont-fessier-a-l-elastique",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Squats_-_With_Bands/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Squats_-_With_Bands/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Squats_-_With_Bands",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "pont-fessier-a-la-barre",
+  "nom": "Pont fessier à la barre",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "fessiers",
+   "mollets",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "barre",
+   "disques",
+   "tapis-sol"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis au sol, barre posée sur les hanches (protège-la avec une serviette).",
+   "Allonge-toi, genoux pliés, pieds à plat.",
+   "Monte le bassin en serrant les fessiers.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Cambrer en haut",
+   "Pousser sur les orteils"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Glute_Bridge/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Glute_Bridge/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Barbell_Glute_Bridge",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "releve-de-bassin-dos-au-banc-barre",
+  "nom": "Relevé de bassin dos au banc (barre)",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "fessiers",
+   "mollets",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "barre",
+   "disques",
+   "banc"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Haut du dos appuyé sur le bord du banc, barre sur les hanches.",
+   "Pieds à plat, genoux pliés.",
+   "Monte le bassin jusqu'à l'horizontale.",
+   "Serre les fessiers puis redescends."
+  ],
+  "erreurs": [
+   "Cambrer le bas du dos",
+   "Menton levé vers le plafond"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Hip_Thrust/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Hip_Thrust/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Barbell_Hip_Thrust",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "fente-avant-a-la-barre",
+  "nom": "Fente avant à la barre",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "barre",
+   "disques"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Barre sur le haut du dos, debout.",
+   "Fais un pas en avant et descends jusqu'à frôler le sol avec le genou arrière.",
+   "Pousse sur le talon avant pour revenir.",
+   "Alterne les jambes."
+  ],
+  "erreurs": [
+   "Buste penché",
+   "Genou avant qui rentre"
+  ],
+  "sollicite": [
+   "genoux",
+   "tfl"
+  ],
+  "alternativeDouce": "pont-fessier-a-la-barre",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Lunge/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Lunge/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Barbell_Lunge",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "squat-a-la-barre",
+  "nom": "Squat à la barre",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers",
+   "bas du dos"
+  ],
+  "materiel": [
+   "barre",
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Barre sur le haut du dos, mains un peu plus larges que les épaules.",
+   "Pieds largeur d'épaules.",
+   "Descends en poussant les fesses en arrière, dos droit.",
+   "Remonte en poussant dans les talons."
+  ],
+  "erreurs": [
+   "Dos qui s'arrondit",
+   "Genoux qui rentrent",
+   "Charge trop lourde sans pareur"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "pont-fessier-a-l-elastique",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Squat/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Squat/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Barbell_Squat",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "squat-assis-sur-le-banc-barre",
+  "nom": "Squat assis sur le banc (barre)",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers",
+   "bas du dos"
+  ],
+  "materiel": [
+   "barre",
+   "disques",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Banc derrière toi, barre sur le haut du dos.",
+   "Descends jusqu'à effleurer le banc avec les fesses.",
+   "Ne t'assois pas : remonte aussitôt.",
+   "Garde le buste droit."
+  ],
+  "erreurs": [
+   "S'affaler sur le banc",
+   "Genoux qui rentrent"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "pont-fessier-a-l-elastique",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Squat_To_A_Bench/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Squat_To_A_Bench/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Barbell_Squat_To_A_Bench",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "squat-barre-devant",
+  "nom": "Squat barre devant",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "barre",
+   "disques"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Barre posée devant les épaules, coudes hauts.",
+   "Pieds largeur d'épaules.",
+   "Descends en gardant le buste bien droit.",
+   "Remonte en poussant dans les talons."
+  ],
+  "erreurs": [
+   "Coudes qui tombent",
+   "Talons qui décollent"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "pont-fessier-a-la-barre",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Front_Barbell_Squat/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Front_Barbell_Squat/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Front_Barbell_Squat",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "montee-sur-banc-a-la-barre",
+  "nom": "Montée sur banc à la barre",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "barre",
+   "disques",
+   "banc"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Barre sur le haut du dos, face au banc.",
+   "Pose un pied sur le banc et monte en poussant dessus.",
+   "Redescends en contrôlant.",
+   "Fais toutes les répétitions puis change de jambe."
+  ],
+  "erreurs": [
+   "Pousser avec la jambe au sol",
+   "Buste penché"
+  ],
+  "sollicite": [
+   "genoux",
+   "tfl"
+  ],
+  "alternativeDouce": "pont-fessier-a-la-barre",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Step_Ups/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Step_Ups/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Barbell_Step_Ups",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "mollets-assis-a-la-barre",
+  "nom": "Mollets assis à la barre",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "mollets"
+  ],
+  "materiel": [
+   "barre",
+   "disques",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis au bout du banc, avant des pieds sur un disque.",
+   "Barre posée sur le bas des cuisses (avec une serviette).",
+   "Monte les talons le plus haut possible.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Rebondir",
+   "Amplitude trop courte"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Seated_Calf_Raise/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Seated_Calf_Raise/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Barbell_Seated_Calf_Raise",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "mollets-debout-a-la-barre",
+  "nom": "Mollets debout à la barre",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "mollets"
+  ],
+  "materiel": [
+   "barre",
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Barre sur le haut du dos, debout.",
+   "Monte sur la pointe des pieds.",
+   "Tiens une seconde en haut.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Plier les genoux",
+   "Perdre l'équilibre en allant vite"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Barbell_Calf_Raise/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Barbell_Calf_Raise/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Standing_Barbell_Calf_Raise",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "souleve-de-terre-jambes-semi-tendues-barre",
+  "nom": "Soulevé de terre jambes semi-tendues (barre)",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "mollets",
+   "fessiers",
+   "bas du dos"
+  ],
+  "materiel": [
+   "barre",
+   "disques"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, barre tenue devant les cuisses.",
+   "Genoux légèrement fléchis, dos plat.",
+   "Descends la barre le long des jambes en reculant les fesses.",
+   "Remonte en serrant les fessiers."
+  ],
+  "erreurs": [
+   "Dos arrondi",
+   "Barre qui s'éloigne des jambes"
+  ],
+  "sollicite": [
+   "ischios",
+   "dos"
+  ],
+  "alternativeDouce": "pont-fessier-a-la-barre",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Romanian_Deadlift/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Romanian_Deadlift/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Romanian_Deadlift",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "souleve-de-terre-sumo-barre",
+  "nom": "Soulevé de terre sumo (barre)",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "adducteurs",
+   "avant-bras",
+   "fessiers",
+   "bas du dos",
+   "milieu du dos",
+   "quadriceps",
+   "trapèzes"
+  ],
+  "materiel": [
+   "barre",
+   "disques"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Pieds très écartés, pointes ouvertes, barre au sol devant les tibias.",
+   "Attrape la barre bras tendus entre les jambes.",
+   "Dos plat, pousse dans le sol pour te redresser.",
+   "Redescends en contrôlant."
+  ],
+  "erreurs": [
+   "Dos arrondi",
+   "Genoux qui rentrent"
+  ],
+  "sollicite": [
+   "ischios",
+   "dos"
+  ],
+  "alternativeDouce": "pont-fessier-a-la-barre",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Sumo_Deadlift/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Sumo_Deadlift/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Sumo_Deadlift",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "fente-laterale-a-la-barre",
+  "nom": "Fente latérale à la barre",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "ischio-jambiers",
+   "bas du dos"
+  ],
+  "materiel": [
+   "barre",
+   "disques"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Barre sur le haut du dos, pieds très écartés.",
+   "Plie une jambe et descends de ce côté, l'autre reste tendue.",
+   "Remonte en poussant sur le talon.",
+   "Alterne les côtés."
+  ],
+  "erreurs": [
+   "Genou qui dépasse vers l'intérieur",
+   "Buste penché"
+  ],
+  "sollicite": [
+   "genoux",
+   "tfl"
+  ],
+  "alternativeDouce": "pont-fessier-a-la-barre",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Side_Split_Squat/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Side_Split_Squat/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Barbell_Side_Split_Squat",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "fentes-avant-aux-halteres",
+  "nom": "Fentes avant aux haltères",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "halteres",
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, un haltère dans chaque main, bras le long du corps.",
+   "Fais un pas en avant et descends jusqu'à frôler le sol avec le genou arrière.",
+   "Pousse sur le talon avant pour revenir.",
+   "Alterne les jambes."
+  ],
+  "erreurs": [
+   "Buste penché",
+   "Genou avant qui rentre"
+  ],
+  "sollicite": [
+   "genoux",
+   "tfl"
+  ],
+  "alternativeDouce": "pont-fessier-a-l-elastique",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Lunges/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Lunges/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Dumbbell_Lunges",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "fentes-arriere-aux-halteres",
+  "nom": "Fentes arrière aux haltères",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "halteres",
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, un haltère dans chaque main.",
+   "Recule un pied et descends jusqu'à frôler le sol avec le genou.",
+   "Reviens en poussant sur la jambe avant.",
+   "Alterne les jambes."
+  ],
+  "erreurs": [
+   "Pas trop court",
+   "Buste qui bascule"
+  ],
+  "sollicite": [
+   "genoux",
+   "tfl"
+  ],
+  "alternativeDouce": "pont-fessier-a-l-elastique",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Rear_Lunge/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Rear_Lunge/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Dumbbell_Rear_Lunge",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "squat-aux-halteres",
+  "nom": "Squat aux haltères",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers",
+   "bas du dos"
+  ],
+  "materiel": [
+   "halteres",
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Un haltère dans chaque main, bras le long du corps.",
+   "Pieds largeur d'épaules.",
+   "Descends en poussant les fesses en arrière.",
+   "Remonte en poussant dans les talons."
+  ],
+  "erreurs": [
+   "Dos arrondi",
+   "Talons qui décollent"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "pont-fessier-a-l-elastique",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Squat/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Squat/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Dumbbell_Squat",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "squat-assis-sur-le-banc-halteres",
+  "nom": "Squat assis sur le banc (haltères)",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers",
+   "bas du dos"
+  ],
+  "materiel": [
+   "halteres",
+   "disques",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Banc derrière toi, un haltère dans chaque main.",
+   "Descends jusqu'à effleurer le banc.",
+   "Remonte aussitôt sans t'asseoir.",
+   "Garde les genoux dans l'axe des pieds."
+  ],
+  "erreurs": [
+   "S'affaler sur le banc",
+   "Genoux qui rentrent"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "pont-fessier-a-l-elastique",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Squat_To_A_Bench/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Squat_To_A_Bench/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Dumbbell_Squat_To_A_Bench",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "montee-sur-banc-aux-halteres",
+  "nom": "Montée sur banc aux haltères",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "halteres",
+   "disques",
+   "banc"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Un haltère dans chaque main, face au banc.",
+   "Pose un pied sur le banc et monte en poussant dessus.",
+   "Redescends en contrôlant.",
+   "Change de jambe après la série."
+  ],
+  "erreurs": [
+   "Pousser avec la jambe au sol",
+   "Genou d'appui qui rentre"
+  ],
+  "sollicite": [
+   "genoux",
+   "tfl"
+  ],
+  "alternativeDouce": "pont-fessier-a-la-barre",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Step_Ups/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Step_Ups/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Dumbbell_Step_Ups",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "squat-sumo-a-l-haltere",
+  "nom": "Squat sumo à l'haltère",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "abdominaux",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "halteres",
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Pieds très écartés, pointes ouvertes.",
+   "Tiens un haltère à deux mains entre les jambes.",
+   "Descends en gardant le buste droit.",
+   "Remonte en serrant les fessiers."
+  ],
+  "erreurs": [
+   "Genoux qui rentrent",
+   "Buste penché"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "pont-fessier-a-l-elastique",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Plie_Dumbbell_Squat/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Plie_Dumbbell_Squat/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Plie_Dumbbell_Squat",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "fente-bulgare-aux-halteres",
+  "nom": "Fente bulgare aux haltères",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "halteres",
+   "disques",
+   "banc"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Dos au banc, pose le dessus d'un pied sur le banc.",
+   "Haltères en mains, l'autre pied loin devant.",
+   "Descends à la verticale.",
+   "Remonte en poussant sur le talon avant."
+  ],
+  "erreurs": [
+   "Pied avant trop près du banc",
+   "Genou avant qui rentre"
+  ],
+  "sollicite": [
+   "genoux",
+   "tfl"
+  ],
+  "alternativeDouce": "battements-de-jambes-sur-le-banc",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Split_Squat_with_Dumbbells/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Split_Squat_with_Dumbbells/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Split_Squat_with_Dumbbells",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "souleve-de-terre-jambes-semi-tendues-halteres",
+  "nom": "Soulevé de terre jambes semi-tendues (haltères)",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "fessiers",
+   "bas du dos"
+  ],
+  "materiel": [
+   "halteres",
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, haltères devant les cuisses.",
+   "Genoux légèrement fléchis, dos plat.",
+   "Descends les haltères le long des jambes en reculant les fesses.",
+   "Remonte en serrant les fessiers."
+  ],
+  "erreurs": [
+   "Dos arrondi",
+   "Descendre plus bas que la souplesse ne le permet"
+  ],
+  "sollicite": [
+   "ischios",
+   "dos"
+  ],
+  "alternativeDouce": "battements-de-jambes-sur-le-banc",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Stiff-Legged_Dumbbell_Deadlift/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Stiff-Legged_Dumbbell_Deadlift/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Stiff-Legged_Dumbbell_Deadlift",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "mollets-debout-aux-halteres",
+  "nom": "Mollets debout aux haltères",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "mollets"
+  ],
+  "materiel": [
+   "halteres",
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Un haltère dans chaque main, avant des pieds sur un disque ou une marche.",
+   "Monte sur la pointe des pieds.",
+   "Tiens une seconde.",
+   "Redescends talons sous le niveau des pointes."
+  ],
+  "erreurs": [
+   "Rebondir en bas",
+   "Plier les genoux"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Dumbbell_Calf_Raise/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Dumbbell_Calf_Raise/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Standing_Dumbbell_Calf_Raise",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "mollet-assis-sur-une-jambe-haltere",
+  "nom": "Mollet assis sur une jambe (haltère)",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "mollets"
+  ],
+  "materiel": [
+   "halteres",
+   "disques",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis sur le banc, avant d'un pied sur un disque.",
+   "Haltère posé sur le genou de ce côté.",
+   "Monte le talon le plus haut possible.",
+   "Redescends lentement, puis change de jambe."
+  ],
+  "erreurs": [
+   "Aller trop vite",
+   "Amplitude trop courte"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Seated_One-Leg_Calf_Raise/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Seated_One-Leg_Calf_Raise/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Dumbbell_Seated_One-Leg_Calf_Raise",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "squat-gobelet-au-kettlebell",
+  "nom": "Squat gobelet au kettlebell",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "kettlebell"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Tiens le kettlebell contre la poitrine, coudes vers le bas.",
+   "Pieds un peu plus larges que les épaules.",
+   "Descends entre les talons, buste droit.",
+   "Remonte en poussant dans les talons."
+  ],
+  "erreurs": [
+   "Dos arrondi",
+   "Genoux qui rentrent"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "squat-tenu-a-l-espalier",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Goblet_Squat/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Goblet_Squat/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Goblet_Squat",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "souleve-de-terre-sur-une-jambe-kettlebell",
+  "nom": "Soulevé de terre sur une jambe (kettlebell)",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "fessiers",
+   "bas du dos"
+  ],
+  "materiel": [
+   "kettlebell"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout sur une jambe, kettlebell dans la main opposée.",
+   "Penche le buste en avant, l'autre jambe tendue vers l'arrière.",
+   "Descends jusqu'à sentir l'arrière de la cuisse, dos plat.",
+   "Remonte en serrant le fessier, puis change de côté."
+  ],
+  "erreurs": [
+   "Bassin qui s'ouvre",
+   "Dos arrondi"
+  ],
+  "sollicite": [
+   "ischios",
+   "dos"
+  ],
+  "alternativeDouce": "battements-de-jambes-sur-le-banc",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kettlebell_One-Legged_Deadlift/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kettlebell_One-Legged_Deadlift/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Kettlebell_One-Legged_Deadlift",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "fente-avec-passage-du-kettlebell",
+  "nom": "Fente avec passage du kettlebell",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "mollets",
+   "fessiers",
+   "quadriceps"
+  ],
+  "materiel": [
+   "kettlebell"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, kettlebell dans une main.",
+   "Fais une fente avant.",
+   "Passe le kettlebell sous la cuisse avant, dans l'autre main.",
+   "Reviens debout et alterne."
+  ],
+  "erreurs": [
+   "Buste qui s'effondre",
+   "Genou avant qui rentre"
+  ],
+  "sollicite": [
+   "genoux",
+   "ischios",
+   "tfl"
+  ],
+  "alternativeDouce": "pont-fessier-a-l-elastique",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lunge_Pass_Through/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lunge_Pass_Through/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Lunge_Pass_Through",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "extension-de-jambes-banc",
+  "nom": "Extension de jambes (banc)",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis sur le banc, chevilles sous les boudins.",
+   "Tiens les poignées.",
+   "Tends les jambes jusqu'à l'horizontale.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Donner de l'élan",
+   "Charge trop lourde pour les genoux"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "chaise-contre-le-mur",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg_Extensions/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg_Extensions/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Leg_Extensions",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "extension-d-une-jambe-banc",
+  "nom": "Extension d'une jambe (banc)",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis sur le banc, une cheville sous les boudins.",
+   "Tends la jambe complètement.",
+   "Tiens une seconde.",
+   "Redescends lentement, puis change de jambe."
+  ],
+  "erreurs": [
+   "Soulever les fesses",
+   "Redescendre d'un coup"
+  ],
+  "sollicite": [
+   "genoux",
+   "tfl"
+  ],
+  "alternativeDouce": "chaise-contre-le-mur",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Single-Leg_Leg_Extension/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Single-Leg_Leg_Extension/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Single-Leg_Leg_Extension",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "flexion-de-jambes-allonge-banc",
+  "nom": "Flexion de jambes allongé (banc)",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le ventre, talons sous les boudins.",
+   "Tiens le banc.",
+   "Ramène les talons vers les fesses.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Décoller les hanches",
+   "Donner des à-coups"
+  ],
+  "sollicite": [
+   "ischios"
+  ],
+  "alternativeDouce": "battements-de-jambes-sur-le-banc",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lying_Leg_Curls/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lying_Leg_Curls/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Lying_Leg_Curls",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "flexion-d-une-jambe-debout-banc",
+  "nom": "Flexion d'une jambe debout (banc)",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout face au banc, une cheville sous le boudin de curl.",
+   "Tiens le banc, buste légèrement penché.",
+   "Ramène le talon vers la fesse.",
+   "Redescends lentement, puis change de jambe."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Balancer la jambe"
+  ],
+  "sollicite": [
+   "ischios"
+  ],
+  "alternativeDouce": "battements-de-jambes-sur-le-banc",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Leg_Curl/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Leg_Curl/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Standing_Leg_Curl",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "extension-de-hanche-a-la-poulie-basse",
+  "nom": "Extension de hanche à la poulie basse",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Sangle de la poulie basse à une cheville, face à la poulie.",
+   "Tiens la station.",
+   "Tends la jambe vers l'arrière en serrant le fessier.",
+   "Reviens lentement et change de côté."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Pencher le buste"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Legged_Cable_Kickback/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Legged_Cable_Kickback/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "One-Legged_Cable_Kickback",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "tirage-entre-les-jambes-a-la-poulie-basse",
+  "nom": "Tirage entre les jambes à la poulie basse",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "fessiers",
+   "ischio-jambiers",
+   "bas du dos"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Dos à la poulie basse, corde tenue entre les jambes.",
+   "Recule les fesses, dos plat.",
+   "Redresse-toi en poussant les hanches vers l'avant.",
+   "Serre les fessiers en haut."
+  ],
+  "erreurs": [
+   "Tirer avec les bras",
+   "Dos arrondi"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": "battements-de-jambes-sur-le-banc",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pull_Through/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pull_Through/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Pull_Through",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "adduction-de-hanche-a-la-poulie-basse",
+  "nom": "Adduction de hanche à la poulie basse",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Sangle de la poulie basse à la cheville la plus proche.",
+   "Debout de profil, tiens la station.",
+   "Ramène la jambe devant l'autre.",
+   "Reviens lentement et change de côté."
+  ],
+  "erreurs": [
+   "Pencher le buste",
+   "Aller trop vite"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Hip_Adduction/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Hip_Adduction/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Cable_Hip_Adduction",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "souleve-de-terre-a-la-poulie-basse",
+  "nom": "Soulevé de terre à la poulie basse",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "avant-bras",
+   "fessiers",
+   "ischio-jambiers",
+   "bas du dos"
+  ],
+  "materiel": [
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Face à la poulie basse, poignée en main.",
+   "Fléchis hanches et genoux, dos plat.",
+   "Redresse-toi en poussant dans les talons.",
+   "Redescends en contrôlant."
+  ],
+  "erreurs": [
+   "Dos arrondi",
+   "Tirer avec les bras"
+  ],
+  "sollicite": [
+   "ischios",
+   "dos"
+  ],
+  "alternativeDouce": "battements-de-jambes-sur-le-banc",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Deadlifts/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Deadlifts/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Cable_Deadlifts",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "flexion-de-jambes-assis-a-l-elastique",
+  "nom": "Flexion de jambes assis à l'élastique",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "elastiques",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Élastique fixé bas devant toi, autour des chevilles.",
+   "Assis sur le banc, jambes tendues.",
+   "Ramène les talons sous le banc.",
+   "Reviens lentement."
+  ],
+  "erreurs": [
+   "Relâcher d'un coup",
+   "Se pencher en arrière"
+  ],
+  "sollicite": [
+   "ischios"
+  ],
+  "alternativeDouce": "battements-de-jambes-sur-le-banc",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Band_Hamstring_Curl/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Band_Hamstring_Curl/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Seated_Band_Hamstring_Curl",
+   "licence": "Unlicense (domaine public)"
+  }
+ }
+]
