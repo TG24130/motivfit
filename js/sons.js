@@ -3,6 +3,9 @@
 // Piège iPhone : tout ce qui démarre le son (AudioContext, audio.play()) doit être appelé directement
 // dans le toucher, sans `await` avant.
 
+import { morceauxDe, reprendreAnciens } from './musique-db.js';
+import { ordreLecture, suivant, titreMorceau, ordreValide, MAX_MORCEAUX } from './musique.js';
+
 // Voix de coach : un MP3 par coach, découpé en phrases (début, fin en secondes) ; gain pour égaliser le volume.
 // Voix de femme pour Thierry, voix d'homme pour Séverine.
 const COACHS = {
@@ -86,53 +89,76 @@ export async function garderEcranAllume() {
 export function relacherEcran() { verrou?.release().catch(() => {}); verrou = null; }
 export const ecranAllumePossible = () => 'wakeLock' in navigator;
 
-// ---------- musique : nos MP3 gardés dans le téléphone (base « mf-son », la même que la page test-son) ----------
-let morceaux = [];
-const lecteur = typeof Audio !== 'undefined' ? new Audio() : null;
-let rang = 0, urlCourante = null, minuterieVolume = null;
+// ---------- musique : nos MP3 du profil, gardés dans le téléphone (js/musique-db.js) ----------
+// Le lecteur est un simple élément audio (pas branché sur Web Audio : sur iPhone, ça peut rendre la musique muette).
+// Les morceaux sont chargés à l'avance : audio.play() doit partir directement du toucher.
 
-export function prechargerMusique() {
-  if (typeof indexedDB === 'undefined') return Promise.resolve([]);
-  return new Promise((res) => {
-    const r = indexedDB.open('mf-son', 1);
-    r.onupgradeneeded = () => r.result.createObjectStore('mp3', { keyPath: 'name' });
-    r.onerror = () => res([]);
-    r.onsuccess = () => {
-      const db = r.result;
-      try {
-        const q = db.transaction('mp3').objectStore('mp3').getAll();
-        q.onsuccess = () => { morceaux = q.result || []; db.close(); res(morceaux); };
-        q.onerror = () => { db.close(); res([]); };
-      } catch { db.close(); res([]); }
-    };
-  });
+let morceaux = [], ordre = 'aleatoire', liste = [], pos = 0, profilCharge = null;
+const lecteur = typeof Audio !== 'undefined' ? new Audio() : null;
+let urlCourante = null, minuterieVolume = null;
+const ecouteurs = new Set();
+export const surChangementMorceau = (f) => ecouteurs.add(f);
+
+// Charge les morceaux du profil (et, une seule fois, ceux de l'ancienne page test-son).
+export async function prechargerMusique(profil) {
+  if (!profil || typeof indexedDB === 'undefined') { morceaux = []; return morceaux; }
+  ordre = ordreValide(profil.musique?.ordre);
+  try {
+    await reprendreAnciens(profil.id, MAX_MORCEAUX);
+    const l = await morceauxDe(profil.id);
+    if (profilCharge !== profil.id || l.length !== morceaux.length || l.some((m, i) => m.id !== morceaux[i]?.id)) {
+      if (profilCharge !== profil.id) arreterMusique();
+      morceaux = l; liste = []; pos = 0;
+    }
+    profilCharge = profil.id;
+  } catch { morceaux = []; }
+  return morceaux;
 }
 export const nbMorceaux = () => morceaux.length;
+export function changerOrdre(o) { ordre = ordreValide(o); liste = []; }
 
-function lire(i) {
+function lire() {
   if (!morceaux.length || !lecteur) return;
-  rang = i % morceaux.length;
+  const m = morceaux[liste[pos]];
   if (urlCourante) URL.revokeObjectURL(urlCourante);
-  urlCourante = URL.createObjectURL(morceaux[rang].blob);
+  urlCourante = URL.createObjectURL(m.blob);
   lecteur.src = urlCourante;
   lecteur.play().catch(() => {});
+  ecouteurs.forEach((f) => f());
 }
-if (lecteur) lecteur.onended = () => lire(rang + 1);
+function avancer() {
+  ({ liste, pos } = suivant(liste, pos, ordre));
+  lire();
+}
+let erreurs = 0; // morceaux illisibles d'affilée : on les saute, sans boucler sans fin
+if (lecteur) {
+  lecteur.onended = avancer;
+  lecteur.onplaying = () => { erreurs = 0; };
+  lecteur.onerror = () => { if (lecteur.getAttribute('src') && ++erreurs < morceaux.length) setTimeout(avancer, 300); };
+}
 
-// Dans le toucher : démarre (au hasard) ou reprend la musique.
+// Dans le toucher : démarre (premier morceau de la liste) ou reprend la musique.
 export function demarrerMusique() {
   if (!morceaux.length || !lecteur) return false;
-  if (lecteur.src && lecteur.paused && lecteur.currentTime > 0) lecteur.play().catch(() => {});
-  else lire(Math.floor(Math.random() * morceaux.length));
+  if (lecteur.src && lecteur.paused && liste.length) lecteur.play().catch(() => {});
+  else { liste = ordreLecture(morceaux.length, ordre); pos = 0; lire(); }
   return true;
 }
+// Dans le toucher : morceau suivant (démarre la musique si elle était arrêtée).
+export function morceauSuivant() {
+  if (!morceaux.length || !lecteur) return false;
+  if (!liste.length) return demarrerMusique();
+  avancer();
+  return true;
+}
+export const morceauCourant = () => (lecteur?.src && liste.length ? titreMorceau(morceaux[liste[pos]]?.nom) : '');
 export function pauseMusique() { lecteur?.pause(); }
 export const musiqueEnCours = () => !!lecteur && !lecteur.paused;
 export function arreterMusique() {
   if (!lecteur) return;
   lecteur.pause(); lecteur.removeAttribute('src'); lecteur.load();
   if (urlCourante) URL.revokeObjectURL(urlCourante);
-  urlCourante = null;
+  urlCourante = null; liste = []; pos = 0;
 }
 // Volume baissé pendant la voix. Sur iPhone, Safari ignore le volume d'un lecteur audio : la musique ne baisse pas.
 function baisserMusique(ms) {

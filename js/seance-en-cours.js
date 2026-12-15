@@ -83,7 +83,10 @@ function dessiner() {
     <div class="live-haut">
       <button class="rond" data-a="arreter" aria-label="Arrêter la séance">${ic(I.croix, 18)}</button>
       <div class="live-repere">${esc(repere(effort ? e : cible || e))}</div>
-      <button class="rond${en.musique && son.musiqueEnCours() ? ' actif' : ''}" data-a="musique" aria-label="Musique : lecture ou pause"${son.nbMorceaux() ? '' : ' disabled'}>${ic(I.musique, 18)}</button>
+      <div class="live-sono">
+        <button class="rond${en.musique && son.musiqueEnCours() ? ' actif' : ''}" data-a="musique" aria-label="Musique : lecture ou pause"${son.nbMorceaux() ? '' : ' disabled'}>${ic(I.musique, 18)}</button>
+        ${son.nbMorceaux() > 1 ? `<button class="rond" data-a="morceau" aria-label="Morceau suivant">${ic(I.suivant, 16)}</button>` : ''}
+      </div>
     </div>
     <div class="live-barre"><i></i></div>
     ${effort ? `
@@ -102,8 +105,7 @@ function dessiner() {
       <button class="rond enorme" data-a="pause" aria-label="${m.pause ? 'Reprendre' : 'Pause'}">${ic(m.pause ? I.lecture : I.pause, 30, true)}</button>
       <button class="rond grand" data-a="passer" aria-label="Passer">${ic(I.suivant)}</button>
     </div>
-    <p class="live-musique">${son.nbMorceaux() ? `Vos MP3 : ${son.nbMorceaux()} morceau${son.nbMorceaux() > 1 ? 'x' : ''} · bouton ♪ en haut pour lecture / pause`
-      : 'Pas de MP3 dans l\'app : lancez Spotify ou Deezer avant la séance, les bips passent par-dessus (sur iPhone, la musique peut s\'interrompre).'}</p>
+    <p class="live-musique">${texteMusique()}</p>
     ${m.pause ? '<div class="live-voile">EN PAUSE</div>' : ''}
     ${en.confirmer ? `<div class="live-confirmer" role="alertdialog" aria-label="Arrêter la séance ?"><div>
       <h2>Arrêter la séance ?</h2><p>Ce qui est déjà fait sera enregistré dans vos progrès.</p>
@@ -111,6 +113,14 @@ function dessiner() {
       <button class="bouton sombre" data-a="stop">Arrêter</button></div></div>` : ''}`;
   majTemps();
 }
+
+function texteMusique() {
+  const n = son.nbMorceaux();
+  if (!n) return 'Pas de MP3 pour ce profil (onglet Moi) : lancez Spotify ou Deezer avant la séance, les bips passent par-dessus. Sur iPhone, la musique peut se couper : à vérifier chez vous.';
+  const t = son.morceauCourant();
+  return t && son.musiqueEnCours() ? `♪ ${esc(t)}` : `Vos MP3 : ${n} morceau${n > 1 ? 'x' : ''} · ♪ en haut pour lecture / pause`;
+}
+son.surChangementMorceau(() => { const p = en?.el.querySelector('.live-musique'); if (p) p.innerHTML = texteMusique(); });
 
 function majTemps() {
   const { file, m, el } = en;
@@ -140,6 +150,7 @@ function clic(ev) {
     case 'musique':
       if (son.musiqueEnCours()) { son.pauseMusique(); en.musique = false; } else en.musique = son.demarrerMusique();
       dessiner(); break;
+    case 'morceau': en.musique = son.morceauSuivant(); dessiner(); break;
     case 'arreter': en.confirmer = true; dessiner(); break;
     case 'continuer': en.confirmer = false; en.dernier = Date.now(); dessiner(); break;
     case 'stop': en.confirmer = false; terminer(false); break;

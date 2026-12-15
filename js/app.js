@@ -8,9 +8,11 @@ import { nouvelleSeance, nouvelleSerie, changerFormat, dupliquer, dureeSerie, du
 import { charger, enregistrer, protegerStockage } from './db.js';
 import { construireFile } from './deroule.js';
 import { lancer } from './seance-en-cours.js';
-import { prechargerMusique } from './sons.js';
+import { prechargerMusique, changerOrdre } from './sons.js';
+import { morceauxDe, ajouter, supprimer, place } from './musique-db.js';
+import { trierImports, titreMorceau, taille, ordreValide, ORDRES, MAX_MORCEAUX } from './musique.js';
 
-export const VERSION_APP = '0.4.0';
+export const VERSION_APP = '0.5.0';
 
 let etat = null;
 const app = document.getElementById('app');
@@ -160,6 +162,19 @@ function ecranMoi(p) {
       }).join('')}</div>
     </div>
 
+    <div class="carte" id="carte-musique">
+      <h2>Musique</h2>
+      <p>Vos MP3 pour les séances de ${esc(p.prenom)} (jusqu'à ${MAX_MORCEAUX} morceaux), gardés sur ce téléphone.</p>
+      <label class="bouton" for="fichier-musique">Importer des MP3</label>
+      <input type="file" id="fichier-musique" multiple hidden>
+      <div class="champ">Ordre de lecture<div class="puces">${ORDRES.map((o) =>
+        `<button class="puce" data-action="musique-ordre" data-id="${o.id}" aria-pressed="${ordreValide(p.musique?.ordre) === o.id}">${o.nom}</button>`).join('')}</div></div>
+      <div id="musique-liste"><p class="note">Chargement…</p></div>
+      <p class="note">Les MP3 ne sont <b>pas</b> dans la sauvegarde exportée (trop gros) : gardez vos fichiers d'origine.
+        Sur iPhone, la musique ne baisse pas pendant la voix du coach (Safari ne le permet pas).
+        Sans MP3 : lancez Spotify ou Deezer avant la séance, les bips passent par-dessus ; sur iPhone, la musique peut se couper (à vérifier chez vous).</p>
+    </div>
+
     <div class="carte">
       <h2>Sauvegarde</h2>
       <p>Vos données restent sur ce téléphone. Exportez une sauvegarde de temps en temps (dans Fichiers ou par mail à vous-même).</p>
@@ -180,6 +195,43 @@ function ecranMoi(p) {
     </div>
     <p class="version">MotivFit ${VERSION_APP} · sans publicité</p>
   </div>`;
+}
+
+// Liste des MP3 du profil et place prise (lu en différé : IndexedDB est asynchrone).
+async function majMusique(p) {
+  const zone = document.getElementById('musique-liste');
+  if (!zone) return;
+  let l = [], pl = {};
+  try { [l, pl] = await Promise.all([morceauxDe(p.id), place()]); }
+  catch { zone.innerHTML = '<p class="note">Stockage de la musique indisponible sur ce navigateur.</p>'; return; }
+  if (document.getElementById('musique-liste') !== zone) return;
+  const total = l.reduce((t, m) => t + (m.taille || m.blob?.size || 0), 0);
+  zone.innerHTML = `
+    <p><b>${l.length} / ${MAX_MORCEAUX}</b> morceau${l.length > 1 ? 'x' : ''} · ${taille(total)}</p>
+    <p class="note">Place prise par l'app : ${taille(pl.prise)} sur ${taille(pl.autorisee)} autorisés par le navigateur.
+      ${pl.protege ? 'Stockage protégé : le téléphone ne l\'effacera pas en cas de manque de place.' : ''}</p>
+    ${pl.protege ? '' : '<button class="bouton secondaire" data-action="musique-proteger">Protéger le stockage</button>'}
+    ${l.length ? `<ul class="morceaux">${l.map((m) => `<li><span>${esc(titreMorceau(m.nom))}</span><small>${taille(m.taille || m.blob?.size)}</small>
+      <button data-action="musique-suppr" data-id="${esc(m.id)}" aria-label="Supprimer ${esc(titreMorceau(m.nom))}">✕</button></li>`).join('')}</ul>`
+      : '<p class="note">Aucun MP3 pour l\'instant.</p>'}`;
+}
+
+async function importerMusique(p, fichiers) {
+  const r = trierImports((await morceauxDe(p.id)).map((m) => m.nom), fichiers);
+  let n = 0, plein = false;
+  for (const f of r.gardes) {
+    message(`Import ${n + 1} / ${r.gardes.length}…`);
+    try { await ajouter(p.id, f); n++; }
+    catch (e) { plein = e?.name === 'QuotaExceededError'; if (plein) break; }
+  }
+  const bilan = [`${n} morceau${n > 1 ? 'x' : ''} ajouté${n > 1 ? 's' : ''}`];
+  if (plein) bilan.push('plus de place sur le téléphone');
+  if (r.tropNombreux.length) bilan.push(`${r.tropNombreux.length} au-delà de ${MAX_MORCEAUX}`);
+  if (r.doublons.length) bilan.push(`${r.doublons.length} déjà là`);
+  if (r.ignores.length) bilan.push(`${r.ignores.length} ignoré${r.ignores.length > 1 ? 's' : ''} (pas un son)`);
+  message(bilan.join(' · '));
+  if (n) protegerStockage();
+  await prechargerMusique(p); majMusique(p);
 }
 
 // ---------- séances ----------
@@ -461,6 +513,7 @@ function rendre(garderScroll = false) {
   if (r === 'exercices' && !idFiche()) { majCatalogue(p); window.scrollTo(0, cat.scroll || 0); }
   else if (r === 'seances' && parties()[2] === 'ajouter' && document.getElementById('liste-ex')) { majCatalogue(p); if (!garderScroll) window.scrollTo(0, 0); }
   else if (!garderScroll) window.scrollTo(0, 0);
+  if (r === 'moi') majMusique(p);
 }
 
 // ---------- actions ----------
@@ -492,12 +545,19 @@ document.addEventListener('click', (e) => {
   const p = profilActif(etat), id = b.dataset.id;
   switch (b.dataset.action) {
     case 'choisir-profil':
-      etat.profilActif = id; sauver(); protegerStockage(); location.hash = '#/aujourdhui'; rendre(); break;
+      etat.profilActif = id; sauver(); protegerStockage(); prechargerMusique(profilActif(etat)); location.hash = '#/aujourdhui'; rendre(); break;
     case 'couleur': p.couleur = id; sauver(); rendre(); break;
     case 'zone':
       p.zonesSensibles = p.zonesSensibles.includes(id) ? p.zonesSensibles.filter((z) => z !== id) : [...p.zonesSensibles, id];
       sauver(); b.setAttribute('aria-pressed', p.zonesSensibles.includes(id)); break;
     case 'exporter': exporterSauvegarde(); break;
+    case 'musique-ordre':
+      p.musique = { ...p.musique, ordre: ordreValide(id) }; changerOrdre(id); sauver();
+      document.querySelectorAll('[data-action="musique-ordre"]').forEach((x) => x.setAttribute('aria-pressed', x.dataset.id === id)); break;
+    case 'musique-suppr':
+      supprimer(id).then(() => prechargerMusique(p)).then(() => majMusique(p)).catch(() => message('Suppression impossible.')); break;
+    case 'musique-proteger':
+      protegerStockage().then((ok) => { message(ok ? 'Stockage protégé.' : 'Le navigateur a refusé (sur iPhone : ajoutez l\'app à l\'écran d\'accueil).'); majMusique(p); }); break;
     case 'lancer': lancerSeance(p, id); break;
     case 'cat-groupe': cat.groupes = cat.groupes.includes(id) ? cat.groupes.filter((g) => g !== id) : [...cat.groupes, id]; majCatalogue(p); break;
     case 'cat-zone': cat.zones = cat.zones.includes(id) ? cat.zones.filter((z) => z !== id) : [...cat.zones, id]; majCatalogue(p); break;
@@ -653,6 +713,7 @@ document.addEventListener('change', (e) => {
   const t = e.target, p = profilActif(etat);
   if (!p) return;
   if (t.id === 'fichier-import' && t.files[0]) { importerSauvegarde(t.files[0]); t.value = ''; return; }
+  if (t.id === 'fichier-musique' && t.files.length) { const f = [...t.files]; t.value = ''; importerMusique(p, f); return; }
   if (t.dataset.action === 'materiel') { p.materiel.find((m) => m.id === t.dataset.id).actif = t.checked; sauver(); return; }
   if (t.dataset.action === 'charges') {
     const vals = t.value.split(/[;,\s]+/).map((x) => parseFloat(x.replace(',', '.'))).filter((x) => x > 0 && x < 500);
@@ -686,6 +747,6 @@ window.addEventListener('hashchange', rendre);
   try { const lu = await charger(); etat = lu ? completer(lu) : etatInitial(); }
   catch { etat = etatInitial(); message("Stockage indisponible : les réglages ne seront pas gardés."); }
   rendre();
-  chargerBibliotheque(); prechargerMusique();
+  chargerBibliotheque(); prechargerMusique(profilActif(etat));
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 })();

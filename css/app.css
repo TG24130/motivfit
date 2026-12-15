@@ -190,6 +190,13 @@ body.en-seance nav.onglets, body.en-seance #app { display: none; }
 .live .rond.grand { width: 58px; height: 58px; border-radius: 29px; }
 .live .rond.enorme { width: 84px; height: 84px; border-radius: 42px; background: var(--acc); color: var(--sur-acc); }
 .live-haut { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.live-sono { display: flex; gap: 6px; }
+.morceaux { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.morceaux li { display: flex; align-items: center; gap: 8px; background: var(--carte2); border-radius: 12px; padding: 6px 6px 6px 12px; font-size: 14px; }
+.morceaux li span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.morceaux li small { color: var(--tres-doux); }
+.morceaux button { flex: none; width: 36px; height: 36px; border-radius: 50%; border: none; background: transparent; color: var(--doux); font-size: 18px; }
+.note { font-size: 13px; color: var(--doux); }
 .live-repere { font-size: 12px; font-weight: 700; letter-spacing: 1px; color: var(--doux); text-align: center; }
 .live-barre { height: 5px; border-radius: 3px; background: var(--trait); overflow: hidden; }
 .live-barre i { display: block; height: 100%; width: 0; background: var(--acc); transition: width .2s linear; }

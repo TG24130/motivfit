@@ -75,6 +75,7 @@ export function nouveauProfil(id, prenom, couleur) {
     seanceDuJour: null,
     historique: [],
     records: {},
+    musique: { ordre: 'aleatoire' },
     creeLe: new Date().toISOString()
   };
 }
