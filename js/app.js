@@ -12,7 +12,7 @@ import { prechargerMusique, changerOrdre } from './sons.js';
 import { morceauxDe, ajouter, supprimer, place } from './musique-db.js';
 import { trierImports, titreMorceau, taille, ordreValide, ORDRES, MAX_MORCEAUX } from './musique.js';
 
-export const VERSION_APP = '0.5.1';
+export const VERSION_APP = '0.5.2';
 
 let etat = null;
 const app = document.getElementById('app');
