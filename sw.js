@@ -1,9 +1,12 @@
 // Service worker de MotivFit : l'app s'ouvre même sans réseau.
 // Incrémenter CACHE_NAME à chaque livraison.
-const CACHE_NAME = 'motivfit-v2';
+const CACHE_NAME = 'motivfit-v3';
 const FICHIERS = ['./', './index.html', './manifest.webmanifest', './css/app.css',
-  './js/app.js', './js/modele.js', './js/sauvegarde.js', './js/db.js',
-  './icones/icone-192.png', './icones/apple-touch-icon.png'];
+  './js/app.js', './js/modele.js', './js/catalogue.js', './js/sauvegarde.js', './js/db.js',
+  './icones/icone-192.png', './icones/apple-touch-icon.png',
+  // Bibliothèque d'exercices (les photos restent distantes).
+  './donnees/index.json', ...['abdos', 'bras', 'complements', 'corps-entier', 'dos', 'epaules', 'espalier', 'jambes', 'mobilite', 'poitrine']
+    .map((z) => `./donnees/exercices-${z}.json`)];
 
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE_NAME).then((c) => c.addAll(FICHIERS))); self.skipWaiting(); });
 self.addEventListener('activate', (e) => {
