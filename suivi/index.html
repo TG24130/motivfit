@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E0F12">
+<title>MotivFit — suivi du projet</title>
+<style>
+  :root { --bg:#0E0F12; --card:#1A1C21; --line:#2A2D34; --txt:#F4F5F7; --mut:#A3A7B0; --acc:#D4FF3A; --acc2:#FF8A66; --todo:#3A3D45; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt); font-family:-apple-system, system-ui, "Segoe UI", sans-serif; }
+  main { max-width:880px; margin:0 auto; padding:calc(env(safe-area-inset-top) + 24px) 16px 48px; }
+  h1 { font-size:30px; margin:0; }
+  .sub { color:var(--mut); margin:4px 0 20px; font-size:14px; }
+  .card { background:var(--card); border-radius:20px; padding:18px; margin-bottom:16px; }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:10px; }
+  .kpi b { display:block; font-size:30px; color:var(--acc); }
+  .kpi span { color:var(--mut); font-size:13px; }
+  .bar { height:18px; border-radius:9px; background:var(--todo); overflow:hidden; margin:14px 0 6px; }
+  .bar > div { height:100%; background:var(--acc); border-radius:9px; }
+  h2 { font-size:13px; letter-spacing:1px; color:var(--mut); margin:0 0 12px; text-transform:uppercase; }
+  ol { list-style:none; margin:0; padding:0; }
+  li.step { display:grid; grid-template-columns:40px minmax(0,1fr); gap:12px; position:relative; padding-bottom:16px; }
+  li.step:not(:last-child)::before { content:""; position:absolute; left:19px; top:40px; bottom:0; width:2px; background:var(--line); }
+  li.step.fait:not(:last-child)::before { background:var(--acc); }
+  .dot { width:40px; height:40px; border-radius:20px; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:14px;
+         background:var(--todo); color:var(--mut); }
+  .fait .dot { background:var(--acc); color:#0E0F12; }
+  .encours .dot { background:var(--acc2); color:#0E0F12; box-shadow:0 0 0 5px rgba(255,138,102,.25); }
+  .attente .dot { background:#24272E; color:var(--acc2); border:2px dashed var(--acc2); }
+  .t { font-weight:700; font-size:16px; display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+  .tag { font-size:11px; font-weight:700; border-radius:8px; padding:3px 7px; background:var(--todo); color:var(--txt); }
+  .fait .tag { background:var(--acc); color:#0E0F12; } .encours .tag, .attente .tag { background:var(--acc2); color:#0E0F12; }
+  .d { color:var(--mut); font-size:13px; line-height:1.45; margin-top:3px; }
+  .tok { display:grid; grid-template-columns:70px minmax(0,1fr) 54px; gap:6px 8px; align-items:center; font-size:12px; color:var(--mut); margin-top:8px; max-width:420px; }
+  .tok .b { height:8px; border-radius:4px; background:#24272E; overflow:hidden; } .tok .b div { height:100%; border-radius:4px; }
+  .legend { display:flex; gap:16px; font-size:12px; color:var(--mut); margin-top:4px; flex-wrap:wrap; }
+  .sw { display:inline-block; width:10px; height:10px; border-radius:3px; margin-right:6px; vertical-align:-1px; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  td, th { text-align:left; padding:6px 4px; border-top:1px solid var(--line); } th { color:var(--mut); font-weight:600; }
+</style>
+</head>
+<body>
+<main>
+  <h1>MotivFit · suivi du projet</h1>
+  <p class="sub" id="maj"></p>
+
+  <section class="card">
+    <div class="kpis" id="kpis"></div>
+    <div class="bar" aria-label="Avancement global"><div id="barFill"></div></div>
+    <div class="legend"><span id="barTxt"></span></div>
+  </section>
+
+  <section class="card">
+    <h2>Échelle de progression</h2>
+    <div class="legend" style="margin-bottom:14px">
+      <span><span class="sw" style="background:var(--acc)"></span>Fait</span>
+      <span><span class="sw" style="background:var(--acc2)"></span>En cours / à toi de jouer</span>
+      <span><span class="sw" style="background:var(--todo)"></span>À faire</span>
+    </div>
+    <ol id="steps"></ol>
+  </section>
+
+  <section class="card">
+    <h2>Tokens : prévu / réel</h2>
+    <p class="d">Mesure : points de la <b>limite hebdomadaire</b> de l'abonnement Pro consommés par l'étape (lue au début et à la fin de chaque
+      session dans l'app Claude, Réglages → Utilisation, ou sur le bandeau jauge-tokens). Le « prévu » est une estimation.</p>
+    <table id="tokTable"></table>
+  </section>
+</main>
+
+<script>
+// ===================== DONNÉES DU SUIVI (mises à jour à chaque étape) =====================
+// statut : "fait" | "encours" | "attente" (en attente de Thierry) | "afaire"
+// prevu / reel : points de la limite hebdomadaire Pro (en %). reel = null tant que non mesuré.
+const MAJ = '2026-12-15';
+const ETAPES = [
+  { n: 0, titre: 'Cadrage, maquettes, test du son', statut: 'fait', prevu: 8, reel: null, date: '2026-12-15',
+    desc: 'Étude des apps de référence et de GitHub, plan, 6 maquettes validées, page de test du son.' },
+  { n: 1, titre: 'Socle de l\'app en ligne', statut: 'encours', prevu: 4, reel: null,
+    desc: 'Dépôt GitHub, mise en ligne, 5 onglets, thèmes vert citron / corail, choix du profil, sauvegarde sur le téléphone, export / import.' },
+  { n: 2, titre: 'Test du son sur vos 2 iPhone', statut: 'attente', prevu: 1, reel: null,
+    desc: 'À faire par vous : bips, voix, écran allumé, MP3, Spotify, Deezer. Coller le rapport à Claude.' },
+  { n: 3, titre: 'Bibliothèque d\'exercices en français', statut: 'afaire', prevu: 8, reel: null,
+    desc: '~120 exercices tirés de free-exercise-db, compatibles avec votre matériel, traduits, étiquetés (zones, matériel, articulations sollicitées).' },
+  { n: 4, titre: 'Catalogue + fiche exercice', statut: 'afaire', prevu: 4, reel: null,
+    desc: 'Recherche, filtres zones / matériel / « doux genoux », fiche avec photos animées, consignes, erreurs à éviter, variantes.' },
+  { n: 5, titre: 'Composer ma séance (séries enchaînées)', statut: 'afaire', prevu: 6, reel: null,
+    desc: 'Séries au choix (circuit, séries × reps, Tabata, EMOM, gainage), réordonner, enregistrer, proposition automatique.' },
+  { n: 6, titre: 'Séance en cours : minuteur, bips, voix', statut: 'afaire', prevu: 6, reel: null,
+    desc: 'Moteur de séance, écran allumé, consignes et charges personnelles, ressenti (RPE) en fin de séance.' },
+  { n: 7, titre: 'Musique', statut: 'afaire', prevu: 4, reel: null,
+    desc: 'Vos MP3 (60 morceaux par profil) + mode Spotify / Deezer en fond avec bips par-dessus.' },
+  { n: 8, titre: 'Fiches de progrès', statut: 'afaire', prevu: 5, reel: null,
+    desc: 'Historique, minutes par semaine, records, charges, régularité, trophées, pour chaque profil.' },
+  { n: 9, titre: 'Programmes 50+ prêts à l\'emploi', statut: 'afaire', prevu: 4, reel: null,
+    desc: 'Découverte 4 sem., force 8 sem., mobilité / dos, complément course à pied ; adaptés aux zones sensibles de chacun.' },
+  { n: 10, titre: 'Vos vidéos d\'exercices', statut: 'afaire', prevu: 4, reel: null,
+    desc: 'Tournage par vous dans l\'abri (10-20 s par exercice) et intégration dans l\'app, sans aucune publicité.' },
+  { n: 11, titre: 'Essai réel et corrections', statut: 'afaire', prevu: 5, reel: null,
+    desc: '2 semaines d\'utilisation, liste de corrections, version 1 terminée.' },
+  { n: 12, titre: 'Version 2', statut: 'afaire', prevu: 8, reel: null,
+    desc: 'Synchro entre les 2 iPhone, Apple Santé / Garmin, tapis de course connecté.' }
+];
+// ==========================================================================================
+
+const lab = { fait: 'Fait', encours: 'En cours', attente: 'À toi de jouer', afaire: 'À faire' };
+const done = ETAPES.filter((e) => e.statut === 'fait').length;
+const pct = Math.round(done / ETAPES.length * 100);
+const prevuTot = ETAPES.reduce((a, e) => a + e.prevu, 0);
+const reelTot = ETAPES.reduce((a, e) => a + (e.reel || 0), 0);
+const cur = ETAPES.find((e) => e.statut === 'encours' || e.statut === 'attente');
+document.getElementById('maj').textContent = 'Mis à jour le ' + MAJ.split('-').reverse().join('/');
+document.getElementById('kpis').innerHTML =
+  '<div class="kpi"><b>' + pct + ' %</b><span>du projet fait</span></div>' +
+  '<div class="kpi"><b>' + done + ' / ' + ETAPES.length + '</b><span>étapes terminées</span></div>' +
+  '<div class="kpi"><b>' + (cur ? 'Étape ' + cur.n : '—') + '</b><span>' + (cur ? cur.titre : '') + '</span></div>' +
+  '<div class="kpi"><b>' + reelTot + ' / ' + prevuTot + '</b><span>tokens réel / prévu (pts hebdo)</span></div>';
+document.getElementById('barFill').style.width = pct + '%';
+document.getElementById('barTxt').textContent = 'Reste ' + (ETAPES.length - done) + ' étapes';
+const max = Math.max(...ETAPES.map((e) => Math.max(e.prevu, e.reel || 0)));
+document.getElementById('steps').innerHTML = ETAPES.map((e) =>
+  '<li class="step ' + e.statut + '"><div class="dot">' + e.n + '</div><div>' +
+  '<div class="t">' + e.titre + ' <span class="tag">' + lab[e.statut] + (e.date ? ' · ' + e.date.split('-').reverse().join('/') : '') + '</span></div>' +
+  '<div class="d">' + e.desc + '</div>' +
+  '<div class="tok"><span>prévu</span><div class="b"><div style="width:' + (e.prevu / max * 100) + '%;background:#6B6F78"></div></div><span>' + e.prevu + ' pts</span>' +
+  '<span>réel</span><div class="b"><div style="width:' + ((e.reel || 0) / max * 100) + '%;background:' + ((e.reel || 0) > e.prevu ? 'var(--acc2)' : 'var(--acc)') + '"></div></div><span>' + (e.reel == null ? '—' : e.reel + ' pts') + '</span></div>' +
+  '</div></li>').join('');
+document.getElementById('tokTable').innerHTML = '<tr><th>Étape</th><th>Prévu</th><th>Réel</th><th>Écart</th></tr>' +
+  ETAPES.map((e) => '<tr><td>' + e.n + ' · ' + e.titre + '</td><td>' + e.prevu + '</td><td>' + (e.reel == null ? '—' : e.reel) + '</td><td>' +
+  (e.reel == null ? '' : (e.reel - e.prevu > 0 ? '+' : '') + (e.reel - e.prevu)) + '</td></tr>').join('') +
+  '<tr><th>Total</th><th>' + prevuTot + '</th><th>' + reelTot + '</th><th></th></tr>';
+</script>
+</body>
+</html>

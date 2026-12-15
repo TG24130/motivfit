@@ -1,0 +1,10 @@
+{
+  "name": "MotivFit — test du son",
+  "short_name": "Test son",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0E0F12",
+  "theme_color": "#0E0F12",
+  "lang": "fr"
+}

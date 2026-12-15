@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Test son">
+<meta name="theme-color" content="#0E0F12">
+<link rel="manifest" href="manifest.webmanifest">
+<title>MotivFit — test du son</title>
+<style>
+  :root { --bg:#0E0F12; --card:#1A1C21; --line:#2A2D34; --txt:#F4F5F7; --mut:#A3A7B0; --acc:#D4FF3A; --acc2:#FF8A66; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt); font-family:-apple-system, system-ui, sans-serif;
+         padding:calc(env(safe-area-inset-top) + 16px) 16px calc(env(safe-area-inset-bottom) + 24px); }
+  h1 { font-size:26px; margin:0 0 4px; }
+  h2 { font-size:15px; margin:0 0 10px; color:var(--acc); letter-spacing:.5px; text-transform:uppercase; }
+  p, li { color:var(--mut); font-size:14px; line-height:1.45; }
+  section { background:var(--card); border-radius:18px; padding:16px; margin:14px 0; }
+  button, select { font:inherit; font-size:16px; border-radius:14px; border:1px solid var(--line); background:#24272E; color:var(--txt);
+           min-height:48px; padding:0 16px; margin:4px 6px 4px 0; }
+  button.main { background:var(--acc); color:#0E0F12; border:none; font-weight:700; }
+  .big { font-size:72px; font-weight:800; text-align:center; margin:8px 0; font-variant-numeric:tabular-nums; }
+  .state { text-align:center; font-weight:700; letter-spacing:2px; }
+  .row { display:flex; flex-wrap:wrap; align-items:center; }
+  .ok { color:var(--acc); } .ko { color:var(--acc2); }
+  label.q { display:flex; gap:10px; align-items:center; padding:8px 0; border-top:1px solid var(--line); font-size:15px; }
+  label.q input { width:24px; height:24px; accent-color:var(--acc); flex-shrink:0; }
+  #log { font-family:ui-monospace, monospace; font-size:12px; white-space:pre-wrap; color:var(--mut); max-height:200px; overflow:auto; }
+  ol { padding-left:20px; }
+</style>
+</head>
+<body>
+<h1>Test du son MotivFit</h1>
+<p>Page d'essai, à faire sur chaque iPhone. Elle vérifie que les bips, la voix, la musique et l'écran allumé marchent, avant de construire l'app.</p>
+
+<section>
+  <h2>Où suis-je ?</h2>
+  <p id="env"></p>
+  <ol>
+    <li>Faire les tests une 1<sup>re</sup> fois dans Safari.</li>
+    <li>Puis Partager → « Sur l'écran d'accueil », ouvrir l'icône « Test son » et refaire tous les tests.</li>
+    <li>Fermer complètement l'icône (balayer vers le haut), la rouvrir, et refaire le test des bips : c'est là qu'iOS a parfois des bugs.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>1 · Minuteur avec bips</h2>
+  <div class="row">
+    <label for="mode" style="font-size:14px;color:var(--mut);margin-right:6px">Mélange avec la musique :</label>
+    <select id="mode">
+      <option value="ambient">Par-dessus Spotify/Deezer (ambient)</option>
+      <option value="playback">Son prioritaire (playback)</option>
+      <option value="auto">Par défaut d'iOS (auto)</option>
+    </select>
+  </div>
+  <div class="row">
+    <label style="font-size:14px;color:var(--mut)"><input type="checkbox" id="voice" checked> Annonce vocale</label>
+    <label style="font-size:14px;color:var(--mut);margin-left:14px"><input type="checkbox" id="htmlBeep"> Bip « secours » (lecteur audio)</label>
+  </div>
+  <div class="state" id="phase">PRÊT</div>
+  <div class="big" id="count">40</div>
+  <div class="row">
+    <button class="main" id="start">Démarrer (40 s / 20 s)</button>
+    <button id="stop">Arrêter</button>
+    <button id="beepNow">Un bip</button>
+  </div>
+  <p>Bips : 3-2-1 avant chaque changement, bip long au départ de l'effort. Écran allumé : <span id="wake">—</span></p>
+</section>
+
+<section>
+  <h2>2 · Nos MP3 dans l'app</h2>
+  <p>Choisir plusieurs MP3 (dans Fichiers). Ils sont gardés sur le téléphone, même après fermeture.</p>
+  <input type="file" id="files" accept="audio/*" multiple style="font-size:15px;margin:6px 0">
+  <p id="lib">—</p>
+  <div class="row">
+    <button id="play">Lire la playlist</button>
+    <button id="pause">Pause</button>
+    <button id="next">Suivant</button>
+    <button id="clear">Tout effacer</button>
+  </div>
+  <p>Place : <span id="quota">—</span></p>
+</section>
+
+<section>
+  <h2>3 · Avec Spotify ou Deezer</h2>
+  <p>Lancer une playlist dans Spotify (ou Deezer), revenir ici, choisir « Par-dessus Spotify/Deezer », puis Démarrer le minuteur. La musique doit continuer, les bips par-dessus.</p>
+</section>
+
+<section>
+  <h2>4 · Résultats</h2>
+  <div id="checks"></div>
+  <button class="main" id="copy">Copier le rapport</button>
+  <p id="copied"></p>
+  <p>Ensuite : coller le rapport dans la conversation avec Claude.</p>
+</section>
+
+<section>
+  <h2>Journal technique</h2>
+  <div id="log"></div>
+</section>
+
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const log = (m) => { const t = new Date().toLocaleTimeString('fr-FR'); $('log').textContent = t + '  ' + m + '\n' + $('log').textContent; };
+  window.addEventListener('error', (e) => log('ERREUR ' + e.message));
+
+  // ---------- environnement ----------
+  const standalone = window.navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
+  const launches = Number(localStorage.getItem('mf-launches') || 0) + 1;
+  localStorage.setItem('mf-launches', launches);
+  const ios = (navigator.userAgent.match(/OS (\d+)_(\d+)/) || []).slice(1).join('.') || '?';
+  $('env').textContent = (standalone ? 'Icône écran d\'accueil' : 'Safari') + ' · iOS ' + ios + ' · ouverture n° ' + launches;
+  $('env').className = standalone ? 'ok' : '';
+
+  // ---------- session audio (mélange avec la musique) ----------
+  const applyMode = () => {
+    const v = $('mode').value;
+    if ('audioSession' in navigator) { try { navigator.audioSession.type = v; log('audioSession.type = ' + v); } catch (e) { log('audioSession erreur ' + e.message); } }
+    else log('audioSession non disponible sur ce navigateur');
+  };
+  $('mode').addEventListener('change', applyMode);
+
+  // ---------- bips ----------
+  let ctx = null;
+  const ensureCtx = async () => {
+    if (!ctx || ctx.state === 'closed') { ctx = new (window.AudioContext || window.webkitAudioContext)(); log('AudioContext créé'); }
+    if (ctx.state !== 'running') { try { await ctx.resume(); } catch (e) { log('resume échoue ' + e.message); } }
+    log('AudioContext état : ' + ctx.state);
+    return ctx;
+  };
+  // bip de secours en lecteur audio (fichier WAV généré)
+  const wavUrl = (() => {
+    const sr = 22050, n = Math.floor(sr * 0.18), buf = new ArrayBuffer(44 + n * 2), v = new DataView(buf);
+    const w = (o, s) => [...s].forEach((c, i) => v.setUint8(o + i, c.charCodeAt(0)));
+    w(0, 'RIFF'); v.setUint32(4, 36 + n * 2, true); w(8, 'WAVE'); w(12, 'fmt '); v.setUint32(16, 16, true);
+    v.setUint16(20, 1, true); v.setUint16(22, 1, true); v.setUint32(24, sr, true); v.setUint32(28, sr * 2, true);
+    v.setUint16(32, 2, true); v.setUint16(34, 16, true); w(36, 'data'); v.setUint32(40, n * 2, true);
+    for (let i = 0; i < n; i++) v.setInt16(44 + i * 2, Math.sin(2 * Math.PI * 880 * i / sr) * 12000 * Math.min(1, (n - i) / 400), true);
+    return URL.createObjectURL(new Blob([buf], { type: 'audio/wav' }));
+  })();
+  const htmlBeep = new Audio(wavUrl);
+  let beeps = 0;
+  const beep = (freq = 880, dur = 0.15) => {
+    beeps++;
+    if ($('htmlBeep').checked) { htmlBeep.currentTime = 0; htmlBeep.play().catch((e) => log('bip secours refusé ' + e.message)); return; }
+    if (!ctx) return;
+    if (ctx.state !== 'running') { log('bip alors que AudioContext = ' + ctx.state); ctx.resume(); }
+    const o = ctx.createOscillator(), g = ctx.createGain(), t = ctx.currentTime;
+    o.frequency.value = freq; o.type = 'sine';
+    g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.6, t + 0.01); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    o.connect(g).connect(ctx.destination); o.start(t); o.stop(t + dur + 0.02);
+  };
+  const say = (txt) => {
+    if (!$('voice').checked || !('speechSynthesis' in window)) return;
+    const u = new SpeechSynthesisUtterance(txt); u.lang = 'fr-FR'; u.rate = 1.05; speechSynthesis.speak(u);
+  };
+  $('beepNow').onclick = async () => { applyMode(); await ensureCtx(); beep(); };
+
+  // ---------- écran allumé ----------
+  let lock = null;
+  const keepAwake = async () => {
+    if (!('wakeLock' in navigator)) { $('wake').textContent = 'non disponible'; $('wake').className = 'ko'; return; }
+    try { lock = await navigator.wakeLock.request('screen'); $('wake').textContent = 'oui'; $('wake').className = 'ok';
+      lock.addEventListener('release', () => { $('wake').textContent = 'relâché'; $('wake').className = 'ko'; }); }
+    catch (e) { $('wake').textContent = 'refusé (' + e.message + ')'; $('wake').className = 'ko'; }
+  };
+  document.addEventListener('visibilitychange', () => {
+    log('page ' + (document.hidden ? 'cachée' : 'visible'));
+    if (!document.hidden && timer) { keepAwake(); ensureCtx(); }
+  });
+
+  // ---------- minuteur ----------
+  const exos = ['Rowing élastique', 'Pompes inclinées', 'Pont fessier', 'Gainage planche'];
+  let timer = null, left = 40, work = true, idx = 0;
+  const show = () => { $('count').textContent = left; $('phase').textContent = work ? 'EFFORT · ' + exos[idx % exos.length] : 'RÉCUPÉRATION'; $('phase').style.color = work ? 'var(--acc)' : 'var(--acc2)'; };
+  const tick = () => {
+    left--;
+    if (left <= 3 && left >= 1) beep(660, 0.12);
+    if (!work && left === 6) say('Ensuite : ' + exos[(idx + 1) % exos.length]);
+    if (left <= 0) {
+      work = !work; if (work) idx++;
+      left = work ? 40 : 20;
+      beep(work ? 990 : 520, work ? 0.5 : 0.3);
+      if (work) say('Go ! ' + exos[idx % exos.length]); else say('Repos');
+    }
+    show();
+  };
+  $('start').onclick = async () => {
+    applyMode(); await ensureCtx(); keepAwake();
+    clearInterval(timer); left = 40; work = true; idx = 0; show();
+    beep(990, 0.5); say('Go ! ' + exos[0]);
+    timer = setInterval(tick, 1000); log('minuteur démarré');
+  };
+  $('stop').onclick = () => { clearInterval(timer); timer = null; if (lock) lock.release(); $('phase').textContent = 'ARRÊTÉ'; log('minuteur arrêté, bips joués : ' + beeps); };
+
+  // ---------- MP3 dans IndexedDB ----------
+  let db;
+  const open = () => new Promise((res, rej) => { const r = indexedDB.open('mf-son', 1);
+    r.onupgradeneeded = () => r.result.createObjectStore('mp3', { keyPath: 'name' });
+    r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); });
+  const all = () => new Promise((res) => { const r = db.transaction('mp3').objectStore('mp3').getAll(); r.onsuccess = () => res(r.result); });
+  const refresh = async () => {
+    const list = await all();
+    const mo = list.reduce((a, x) => a + x.blob.size, 0) / 1048576;
+    $('lib').textContent = list.length + ' morceau(x) gardé(s) · ' + mo.toFixed(1) + ' Mo' + (list.length ? ' · ' + list.slice(0, 3).map((x) => x.name).join(', ') + (list.length > 3 ? '…' : '') : '');
+    if (navigator.storage && navigator.storage.estimate) {
+      const e = await navigator.storage.estimate();
+      const p = navigator.storage.persisted ? await navigator.storage.persisted() : false;
+      $('quota').textContent = (e.usage / 1048576).toFixed(0) + ' Mo utilisés sur ' + (e.quota / 1048576).toFixed(0) + ' Mo autorisés · protégé : ' + (p ? 'oui' : 'non');
+    }
+    return list;
+  };
+  $('files').onchange = async (ev) => {
+    if (navigator.storage && navigator.storage.persist) { const ok = await navigator.storage.persist(); log('stockage protégé demandé : ' + ok); }
+    for (const f of ev.target.files) {
+      await new Promise((res) => { const t = db.transaction('mp3', 'readwrite'); t.objectStore('mp3').put({ name: f.name, blob: f }); t.oncomplete = res; t.onerror = () => { log('échec stockage ' + f.name + ' : ' + t.error); res(); }; });
+    }
+    log(ev.target.files.length + ' fichier(s) ajouté(s)'); refresh();
+  };
+  const player = new Audio(); let queue = [], qi = 0, curUrl = null;
+  const playAt = (i) => {
+    if (!queue.length) return; qi = i % queue.length;
+    if (curUrl) URL.revokeObjectURL(curUrl);
+    curUrl = URL.createObjectURL(queue[qi].blob); player.src = curUrl;
+    player.play().then(() => log('lecture : ' + queue[qi].name)).catch((e) => log('lecture refusée : ' + e.message));
+  };
+  player.onended = () => playAt(qi + 1);
+  $('play').onclick = async () => { applyMode(); queue = await all(); if (!queue.length) { log('aucun MP3'); return; } playAt(qi); };
+  $('pause').onclick = () => player.pause();
+  $('next').onclick = () => playAt(qi + 1);
+  $('clear').onclick = async () => { if (!confirm('Effacer tous les MP3 de cette page de test ?')) return; player.pause();
+    await new Promise((res) => { const t = db.transaction('mp3', 'readwrite'); t.objectStore('mp3').clear(); t.oncomplete = res; }); refresh(); };
+
+  // ---------- résultats ----------
+  const qs = [
+    'Bips entendus dans Safari',
+    'Bips entendus depuis l\'icône écran d\'accueil',
+    'Bips entendus après fermeture complète et réouverture de l\'icône',
+    'Voix française entendue',
+    'Écran resté allumé pendant le minuteur',
+    'Bips OK écran verrouillé (bonus)',
+    'Nos MP3 importés et joués',
+    'MP3 toujours là après fermeture / réouverture',
+    'Bips par-dessus nos MP3',
+    'Spotify continue + bips par-dessus',
+    'Deezer continue + bips par-dessus',
+    'Musique baissée (pas coupée) pendant la voix'
+  ];
+  const saved = JSON.parse(localStorage.getItem('mf-checks') || '{}');
+  $('checks').innerHTML = qs.map((q, i) => '<label class="q"><input type="checkbox" data-i="' + i + '"' + (saved[i] ? ' checked' : '') + '> ' + q + '</label>').join('');
+  $('checks').addEventListener('change', (e) => { saved[e.target.dataset.i] = e.target.checked; localStorage.setItem('mf-checks', JSON.stringify(saved)); });
+  $('copy').onclick = async () => {
+    const lines = ['Rapport test son MotivFit', $('env').textContent, 'Mode : ' + $('mode').value + ' · audioSession : ' + ('audioSession' in navigator ? 'oui' : 'non') + ' · wakeLock : ' + ('wakeLock' in navigator ? 'oui' : 'non'),
+      'MP3 : ' + $('lib').textContent, 'Place : ' + $('quota').textContent, ''];
+    qs.forEach((q, i) => lines.push((saved[i] ? '[OUI] ' : '[non] ') + q));
+    lines.push('', 'Journal :', $('log').textContent.split('\n').slice(0, 25).join('\n'));
+    const txt = lines.join('\n');
+    try { await navigator.clipboard.writeText(txt); $('copied').textContent = 'Rapport copié.'; }
+    catch (e) { $('copied').textContent = 'Copie impossible, faire une capture d\'écran.'; }
+  };
+
+  open().then((d) => { db = d; refresh(); }).catch((e) => log('IndexedDB indisponible : ' + e));
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').then(() => log('service worker OK')).catch((e) => log('service worker : ' + e.message));
+  show();
+})();
+</script>
+</body>
+</html>
