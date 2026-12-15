@@ -72,7 +72,7 @@
   </div>
   <div class="state" id="phase">PRÊT</div>
   <div class="big" id="count">40</div>
-  <div class="state" id="next" style="color:var(--acc2);min-height:22px"></div>
+  <div id="next" style="color:var(--acc2);min-height:40px;font-size:34px;font-weight:900;line-height:1.1;text-align:center"></div>
   <div class="row">
     <button class="main" id="start">Démarrer (40 s / 20 s)</button>
     <button id="stop">Arrêter</button>
@@ -234,17 +234,16 @@
   const tick = () => {
     left--;
     const coach = !!COACHS[$('voiceMode').value];
-    // Effort : GO au départ, « on tient » à 10 s, bips 5-4-3-2-1, BRAVO.
-    if (work && left === 10) say('ontient', 'On tient, on tient !');
+    // Effort : GO au départ, bips 5-4-3-2-1, BRAVO. Repos : exercice suivant en grand, 5-4-3-2-1, GO.
     if (left <= 5 && left >= 1) beep(660, 0.12);
     // Repos : l'exercice suivant s'affiche en grand avec un carillon (pas de voix).
-    if (!work && left === 15) { carillon(); $('next').textContent = 'ENSUITE : ' + exos[(idx + 1) % exos.length].toUpperCase();
-      if (!coach) say('suivant-' + ((idx + 1) % exos.length), 'Exercice suivant : ' + exos[(idx + 1) % exos.length]); }
     if (left <= 0) {
       work = !work; if (work) idx++;
       left = work ? 40 : 20;
       if (work) { $('next').textContent = ''; beep(990, 0.5); setTimeout(() => say('go', 'Go !'), 550); }
-      else { beep(520, 0.3); setTimeout(() => say('bravo', 'Bravo !'), 350); setTimeout(() => say('repos', 'Repos'), 1900); }
+      else { beep(520, 0.3); setTimeout(() => say('bravo', 'Bravo !'), 350);
+        $('next').textContent = 'ENSUITE : ' + exos[(idx + 1) % exos.length].toUpperCase();
+        if (!coach) setTimeout(() => say('suivant-' + ((idx + 1) % exos.length), 'Exercice suivant : ' + exos[(idx + 1) % exos.length]), 1800); }
     }
     show();
   };
@@ -257,7 +256,7 @@
   $('ecoute').onclick = async () => {
     applyMode(); await ensureCtx(); await loadClips(); await loadCoachs();
     if (!COACHS[$('voiceMode').value]) { $('voiceMode').value = 'coach-thierry'; }
-    ['go', 'ontient', 'bravo', 'repos'].forEach((k, i) => setTimeout(() => { $('phase').textContent = ['GO !', 'ON TIENT, ON TIENT !', 'BRAVO !', 'REPOS'][i]; say(k, k); }, i * 3200));
+    ['go', 'bravo'].forEach((k, i) => setTimeout(() => { $('phase').textContent = ['GO !', 'BRAVO !'][i]; say(k, k); }, i * 3200));
   };
   $('stop').onclick = () => { clearInterval(timer); timer = null; if (lock) lock.release(); $('phase').textContent = 'ARRÊTÉ'; log('minuteur arrêté, bips joués : ' + beeps); };
 
@@ -311,8 +310,8 @@
     'Bips OK écran verrouillé (bonus)',
     'Décompte 5-4-3-2-1 entendu (effort et repos)',
     'Voix enregistrée : bien compréhensible, assez lente',
-    'Effort : GO, On tient (à 10 s), 5-4-3-2-1, BRAVO',
-    'Repos : Repos, exercice suivant affiché + carillon, 5-4-3-2-1, GO',
+    'Effort : GO, bips 5-4-3-2-1, BRAVO',
+    'Repos : exercice suivant en gros, 5-4-3-2-1, GO',
     'Coach : ton assez dynamique et motivant',
     'Nos MP3 importés et joués',
     'MP3 toujours là après fermeture / réouverture',
