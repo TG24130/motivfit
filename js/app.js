@@ -6,8 +6,11 @@ import { exporter, lire, nomFichier } from './sauvegarde.js';
 import { nouvelleSeance, nouvelleSerie, changerFormat, dupliquer, dureeSerie, dureeSeance, formaterDuree,
   etiquettes, resumeSerie, verifier, FORMATS, FORMATS_PAR_ROLE, REGLAGES } from './seance.js';
 import { charger, enregistrer, protegerStockage } from './db.js';
+import { construireFile } from './deroule.js';
+import { lancer } from './seance-en-cours.js';
+import { prechargerMusique } from './sons.js';
 
-export const VERSION_APP = '0.3.3';
+export const VERSION_APP = '0.4.0';
 
 let etat = null;
 const app = document.getElementById('app');
@@ -30,7 +33,8 @@ const ICONES = {
   bas: 'M6 9l6 6 6-6',
   croix: 'M6 6l12 12M18 6L6 18',
   poignee: 'M5 8h14M5 12h14M5 16h14',
-  coche: 'M5 12l5 5 9-10'
+  coche: 'M5 12l5 5 9-10',
+  lecture: 'M7 4l13 8-13 8z'
 };
 const ONGLETS = [
   { id: 'aujourdhui', nom: "Aujourd'hui" },
@@ -199,18 +203,19 @@ function carteSeanceDuJour(p) {
     <p>${s.series.length} série${s.series.length > 1 ? 's' : ''} enchaînée${s.series.length > 1 ? 's' : ''} · ${formaterDuree(dureeSeance(s))}</p>
     <p>${s.series.map((x, i) => `${lettres[i]}. ${esc(x.nom)}`).join(' → ')}</p>
     ${av.length ? `<p><strong>${esc(av[0].texte)}</strong></p>` : ''}
-    <a class="bouton sombre" href="#/seances/${encodeURIComponent(s.id)}">Voir ma séance</a>
-    <p style="font-size:12px">Lancement avec minuteur et bips : étape 6.</p></div>`;
+    <button class="bouton sombre" data-action="lancer" data-id="${esc(s.id)}">${ic(ICONES.lecture, 18)} Lancer</button>
+    <a class="lien-sombre" href="#/seances/${encodeURIComponent(s.id)}">Voir ou modifier ma séance</a></div>`;
 }
 
 function ecranSeances(p) {
   const jour = seanceDuJour(p);
   return `<div class="ecran">
     <div class="entete"><h1>Séances</h1><span class="date">${p.seances.length} séance${p.seances.length > 1 ? 's' : ''}</span></div>
-    ${p.seances.length ? p.seances.map((s) => `<a class="carte lien-carte" href="#/seances/${encodeURIComponent(s.id)}">
+    ${p.seances.length ? p.seances.map((s) => `<div class="seance-ligne"><a class="carte lien-carte" href="#/seances/${encodeURIComponent(s.id)}">
       <div class="entete"><span class="nom-ex">${esc(s.nom)}</span>${s === jour ? '<span class="etiquette acc">Du jour</span>' : ''}</div>
       <span class="meta-ex">${s.series.length} série${s.series.length > 1 ? 's' : ''} · ${formaterDuree(dureeSeance(s))}</span>
-      <span class="meta-ex">${esc(s.series.map((x) => x.nom).join(' → '))}</span></a>`).join('')
+      <span class="meta-ex">${esc(s.series.map((x) => x.nom).join(' → '))}</span></a>
+      <button class="bouton-lancer" data-action="lancer" data-id="${esc(s.id)}" aria-label="Lancer « ${esc(s.nom)} »">${ic(ICONES.lecture, 20)}</button></div>`).join('')
     : `<div class="carte vide"><p>Aucune séance pour l'instant. Une séance enchaîne des séries : échauffement, circuit, séries × répétitions, Tabata, retour au calme.</p></div>`}
     <button class="ajout-serie" data-action="seance-nouvelle">+ Nouvelle séance</button>
   </div>`;
@@ -279,8 +284,7 @@ function ecranComposer(p, sid) {
       <button class="puce" data-action="seance-supprimer">Supprimer</button>
     </div>
     <p class="date">Enregistrement automatique à chaque modification.</p>
-    <button class="bouton" disabled>Lancer · ${duree}</button>
-    <p class="version">Le lancement (minuteur, bips, musique) arrive à l'étape 6.</p>
+    <button class="bouton" data-action="lancer" data-id="${esc(s.id)}">${ic(ICONES.lecture, 18)} Lancer · ${duree}</button>
   </div>`;
 }
 
@@ -494,6 +498,7 @@ document.addEventListener('click', (e) => {
       p.zonesSensibles = p.zonesSensibles.includes(id) ? p.zonesSensibles.filter((z) => z !== id) : [...p.zonesSensibles, id];
       sauver(); b.setAttribute('aria-pressed', p.zonesSensibles.includes(id)); break;
     case 'exporter': exporterSauvegarde(); break;
+    case 'lancer': lancerSeance(p, id); break;
     case 'cat-groupe': cat.groupes = cat.groupes.includes(id) ? cat.groupes.filter((g) => g !== id) : [...cat.groupes, id]; majCatalogue(p); break;
     case 'cat-zone': cat.zones = cat.zones.includes(id) ? cat.zones.filter((z) => z !== id) : [...cat.zones, id]; majCatalogue(p); break;
     case 'cat-materiel': cat.materiel = cat.materiel.includes(id) ? cat.materiel.filter((m) => m !== id) : [...cat.materiel, id]; majCatalogue(p); break;
@@ -524,6 +529,17 @@ document.addEventListener('click', (e) => {
 });
 
 // Enregistre une modification de séance et rafraîchit l'écran sans perdre la position.
+// Lance une séance : appelé directement dans le toucher (son et musique démarrent dans le geste sur iPhone).
+function lancerSeance(p, sid) {
+  const s = p.seances.find((x) => x.id === sid);
+  if (!s) return;
+  if (!construireFile(s).length) { message('Ajoutez des exercices à cette séance avant de la lancer.'); return; }
+  if (!bib) chargerBibliotheque();
+  lancer({ seance: s, profil: p, ex: (id) => bib?.parId.get(id),
+    enregistrer: (entree) => { p.historique.push(entree); sauver(); },
+    quandFerme: () => { location.hash = '#/aujourdhui'; rendre(); } });
+}
+
 function modifie(s, redessiner = true) { s.majLe = new Date().toISOString(); sauver(); if (redessiner) rendre(true); }
 
 function actionSeance(p, b) {
@@ -670,5 +686,6 @@ window.addEventListener('hashchange', rendre);
   try { const lu = await charger(); etat = lu ? completer(lu) : etatInitial(); }
   catch { etat = etatInitial(); message("Stockage indisponible : les réglages ne seront pas gardés."); }
   rendre();
+  chargerBibliotheque(); prechargerMusique();
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 })();

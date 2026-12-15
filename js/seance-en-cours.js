@@ -1,0 +1,182 @@
+// Écran plein écran « Séance en cours » : affiche le déroulé (js/deroule.js) et joue les sons (js/sons.js).
+import { construireFile, demarrer, tic, fait, passer, precedent, basculerPause, progression, entreeHistorique, repere } from './deroule.js';
+import * as son from './sons.js';
+
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const ic = (d, w = 22, plein = false) => `<svg width="${w}" height="${w}" viewBox="0 0 24 24" ${plein ? 'fill="currentColor"' : 'fill="none" stroke="currentColor"'} stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
+const I = {
+  croix: 'M6 6l12 12M18 6L6 18', pause: 'M6 5h4v14H6zM14 5h4v14h-4z', lecture: 'M7 4l13 8-13 8z',
+  precedent: 'M18 6L9 12l9 6zM6 6v12', suivant: 'M6 6l9 6-9 6zM18 6v12', coche: 'M5 12l5 5 9-10',
+  musique: 'M9 18V5l11-2v13M6 21a3 3 0 100-6 3 3 0 000 6zM17 19a3 3 0 100-6 3 3 0 000 6z'
+};
+const PARTIES = { '1': 'Échauf.', '2': 'Calme' };
+const R = 100, C = 2 * Math.PI * R;
+const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+
+let en = null; // séance en cours : { seance, file, m, ex, enregistrer, quandFerme, el, boucle, dernier, i, pause, confirmer }
+
+// À appeler directement dans le toucher « Lancer » (son et musique doivent démarrer dans le geste).
+export function lancer({ seance, profil, ex, enregistrer, quandFerme }) {
+  if (en) return;
+  const file = construireFile(seance);
+  son.activerSon(son.coachDuProfil(profil));
+  const musique = son.demarrerMusique();
+  const el = document.createElement('div');
+  el.className = 'live'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'Séance en cours');
+  document.body.appendChild(el);
+  document.body.classList.add('en-seance');
+  en = { seance, file, m: demarrer(file), ex, enregistrer, quandFerme, el, dernier: Date.now(), i: -1, pause: null, confirmer: false, musique, fin: null };
+  son.garderEcranAllume();
+  el.addEventListener('click', clic);
+  en.boucle = setInterval(battement, 200);
+  dessiner();
+}
+
+export const enCours = () => !!en;
+
+function battement() {
+  if (!en || en.fin) return;
+  const t = Date.now(), dt = Math.min(t - en.dernier, 2000); // au retour d'une mise en veille, pas de saut de plusieurs étapes
+  en.dernier = t;
+  if (en.confirmer) return;
+  const r = tic(en.file, en.m, dt);
+  appliquer(r);
+}
+
+function appliquer({ m, sons }) {
+  en.m = m;
+  if (sons.length) son.jouer(sons);
+  if (m.fini) return terminer(true);
+  if (m.i !== en.i || m.pause !== en.pause) dessiner(); else majTemps();
+}
+
+// ---------- affichage ----------
+const nomDe = (e) => (e?.exId ? en.ex(e.exId)?.nom ?? e.exId : e?.nom ?? '');
+function photos(e) {
+  const x = e?.exId ? en.ex(e.exId) : null;
+  if (!x?.images?.length) return '';
+  return `<div class="photos live-photos${x.images.length > 1 ? ' anime' : ''}" role="img" aria-label="Photos de l'exercice">
+    ${x.images.map((u) => `<img src="${esc(u)}" alt="" decoding="async">`).join('')}</div>`;
+}
+function puces() {
+  const vues = [];
+  for (const e of en.file) if (!vues.some((v) => v.partie === e.partie)) vues.push(e);
+  const cour = en.file[en.m.i].partie;
+  return `<div class="live-parties">${vues.map((e) => `<span class="${e.partie === cour ? 'cour' : e.partie < cour ? 'passee' : ''}">${esc(e.lettre)} ${esc(PARTIES[e.lettre] || e.serieNom)}</span>`).join('')}</div>`;
+}
+
+function dessiner() {
+  const { file, m, el } = en;
+  en.i = m.i; en.pause = m.pause;
+  const e = file[m.i];
+  const effort = e.type === 'effort';
+  const cible = effort ? e : file[e.prochain];
+  const suite = effort ? file.slice(m.i + 1).find((x) => x.type === 'effort') : null;
+  const phase = effort ? 'EFFORT' : e.preparation ? 'PRÉPARE-TOI' : 'RÉCUPÉRATION';
+  const consigne = effort && e.duree == null
+    ? `<div class="live-reps"><b>${e.reps}</b><span>répétitions${e.charge ? ' · ' + esc(e.charge) : ''}</span></div>
+       <button class="bouton live-fait" data-a="fait">${ic(I.coche, 22)} Fait</button>`
+    : `<div class="live-anneau"><svg viewBox="0 0 220 220" aria-hidden="true"><circle cx="110" cy="110" r="${R}" class="fond"/>
+         <circle cx="110" cy="110" r="${R}" class="trait${effort ? '' : ' repos'}" stroke-dasharray="${C} ${C}" transform="rotate(-90 110 110)"/></svg>
+         <div><b class="live-sec" aria-live="off"></b><span>secondes</span></div></div>`;
+  el.innerHTML = `
+    <div class="live-haut">
+      <button class="rond" data-a="arreter" aria-label="Arrêter la séance">${ic(I.croix, 18)}</button>
+      <div class="live-repere">${esc(repere(effort ? e : cible || e))}</div>
+      <button class="rond${en.musique && son.musiqueEnCours() ? ' actif' : ''}" data-a="musique" aria-label="Musique : lecture ou pause"${son.nbMorceaux() ? '' : ' disabled'}>${ic(I.musique, 18)}</button>
+    </div>
+    <div class="live-barre"><i></i></div>
+    ${effort ? `
+      <div class="live-titre"><span class="live-phase">${phase}</span><h1>${esc(nomDe(e))}</h1>${e.detail ? `<p>${esc(e.detail)}</p>` : ''}</div>
+      ${photos(e)}
+      ${consigne}
+      ${suite ? `<div class="live-ensuite"><span>ENSUITE</span><b>${esc(nomDe(suite))}</b></div>` : ''}`
+    : `
+      <div class="live-titre repos"><span class="live-phase">${phase} · ENSUITE</span><h1 class="live-suivant">${esc(nomDe(cible))}</h1>${cible?.detail ? `<p>${esc(cible.detail)}</p>` : ''}
+        ${cible?.duree == null && cible?.reps ? `<p class="live-consigne">${cible.reps} répétitions${cible.charge ? ' · ' + esc(cible.charge) : ''}</p>` : ''}</div>
+      ${photos(cible)}
+      ${consigne}`}
+    ${puces()}
+    <div class="live-commandes">
+      <button class="rond grand" data-a="precedent" aria-label="Exercice précédent">${ic(I.precedent)}</button>
+      <button class="rond enorme" data-a="pause" aria-label="${m.pause ? 'Reprendre' : 'Pause'}">${ic(m.pause ? I.lecture : I.pause, 30, true)}</button>
+      <button class="rond grand" data-a="passer" aria-label="Passer">${ic(I.suivant)}</button>
+    </div>
+    <p class="live-musique">${son.nbMorceaux() ? `Vos MP3 : ${son.nbMorceaux()} morceau${son.nbMorceaux() > 1 ? 'x' : ''} · bouton ♪ en haut pour lecture / pause`
+      : 'Pas de MP3 dans l\'app : lancez Spotify ou Deezer avant la séance, les bips passent par-dessus (sur iPhone, la musique peut s\'interrompre).'}</p>
+    ${m.pause ? '<div class="live-voile">EN PAUSE</div>' : ''}
+    ${en.confirmer ? `<div class="live-confirmer" role="alertdialog" aria-label="Arrêter la séance ?"><div>
+      <h2>Arrêter la séance ?</h2><p>Ce qui est déjà fait sera enregistré dans vos progrès.</p>
+      <button class="bouton" data-a="continuer">Continuer la séance</button>
+      <button class="bouton sombre" data-a="stop">Arrêter</button></div></div>` : ''}`;
+  majTemps();
+}
+
+function majTemps() {
+  const { file, m, el } = en;
+  const e = file[m.i];
+  el.querySelector('.live-barre i').style.width = (progression(file, m) * 100).toFixed(1) + '%';
+  if (e.duree == null) return;
+  const s = Math.max(0, Math.ceil(m.restant / 1000));
+  const sec = el.querySelector('.live-sec');
+  if (sec) sec.textContent = s >= 60 ? mmss(s) : s;
+  el.querySelector('.live-anneau .trait')?.setAttribute('stroke-dasharray', `${C * m.restant / (e.duree * 1000)} ${C}`);
+}
+
+// ---------- commandes ----------
+function clic(ev) {
+  const b = ev.target.closest('[data-a]');
+  if (!b || !en) return;
+  son.reveiller();
+  const { file } = en;
+  switch (b.dataset.a) {
+    case 'pause':
+      en.m = basculerPause(en.m);
+      if (en.musique) { if (en.m.pause) son.pauseMusique(); else son.demarrerMusique(); }
+      dessiner(); break;
+    case 'fait': appliquer(fait(file, en.m)); break;
+    case 'passer': appliquer(passer(file, en.m)); break;
+    case 'precedent': appliquer(precedent(file, en.m)); break;
+    case 'musique':
+      if (son.musiqueEnCours()) { son.pauseMusique(); en.musique = false; } else en.musique = son.demarrerMusique();
+      dessiner(); break;
+    case 'arreter': en.confirmer = true; dessiner(); break;
+    case 'continuer': en.confirmer = false; en.dernier = Date.now(); dessiner(); break;
+    case 'stop': en.confirmer = false; terminer(false); break;
+    case 'fermer': fermer(); break;
+  }
+}
+
+function terminer(complete) {
+  clearInterval(en.boucle);
+  son.arreterMusique();
+  son.relacherEcran();
+  const entree = entreeHistorique(en.seance, en.file, en.m);
+  en.fin = entree.efforts > 0 ? entree : null;
+  if (en.fin) en.enregistrer(en.fin);
+  const s = entree.secondes;
+  en.el.innerHTML = `<div class="live-fin">
+    <span class="live-phase">${complete ? 'SÉANCE TERMINÉE' : 'SÉANCE ARRÊTÉE'}</span>
+    <h1>BRAVO !</h1>
+    <p class="live-seance">${esc(en.seance.nom)}</p>
+    <div class="grille3">
+      <div class="carte"><div class="gros-titre">${mmss(s)}</div><p>durée réelle</p></div>
+      <div class="carte"><div class="gros-titre">${entree.efforts}</div><p>effort${entree.efforts > 1 ? 's' : ''} faits</p></div>
+      <div class="carte"><div class="gros-titre">${entree.exercices.length}</div><p>exercice${entree.exercices.length > 1 ? 's' : ''}</p></div>
+    </div>
+    <p>${en.fin ? 'Séance enregistrée dans vos progrès.' : 'Aucun effort terminé : rien n\'est enregistré.'}</p>
+    <button class="bouton" data-a="fermer">Terminer</button></div>`;
+}
+
+function fermer() {
+  const { el, quandFerme } = en;
+  el.remove();
+  document.body.classList.remove('en-seance');
+  en = null;
+  quandFerme();
+}
+
+document.addEventListener('visibilitychange', () => {
+  if (!en || document.hidden || en.fin) return;
+  son.garderEcranAllume(); son.reveiller();
+});
