@@ -7,7 +7,7 @@ import { nouvelleSeance, nouvelleSerie, changerFormat, dupliquer, dureeSerie, du
   etiquettes, resumeSerie, verifier, FORMATS, FORMATS_PAR_ROLE, REGLAGES } from './seance.js';
 import { charger, enregistrer, protegerStockage } from './db.js';
 
-export const VERSION_APP = '0.3.1';
+export const VERSION_APP = '0.3.2';
 
 let etat = null;
 const app = document.getElementById('app');
@@ -325,7 +325,7 @@ function chargerBibliotheque() {
 
 function preparerFiltres(p) {
   if (cat.profil === p.id) return;
-  Object.assign(cat, { profil: p.id, materiel: p.materiel.filter((m) => m.actif).map((m) => m.id), doux: p.zonesSensibles.length > 0, scroll: 0 });
+  Object.assign(cat, { profil: p.id, materiel: p.materiel.filter((m) => m.actif).map((m) => m.id), scroll: 0 });
 }
 
 function ecranExercices(p) {
