@@ -181,7 +181,7 @@
     if (m === 'none') return;
     if (m === 'tts') {
       if (!('speechSynthesis' in window)) return;
-      const u = new SpeechSynthesisUtterance(txt); u.lang = 'fr-FR'; u.rate = 0.8; speechSynthesis.speak(u); return;
+      const u = new SpeechSynthesisUtterance(txt); u.lang = 'fr-FR'; u.rate = clip === 'go' ? 1.1 : 0.8; if (clip === 'go') u.pitch = 1.4; speechSynthesis.speak(u); return;
     }
     const b = buffers[clip]; if (!b || !ctx) return;
     const src = ctx.createBufferSource(), g = ctx.createGain(); g.gain.value = 1;
@@ -216,14 +216,14 @@
       work = !work; if (work) idx++;
       left = work ? 40 : 20;
       beep(work ? 990 : 520, work ? 0.5 : 0.3);
-      if (work) setTimeout(() => say('go', "C'est parti !"), 550); else setTimeout(() => say('repos', 'Repos'), 350);
+      if (work) setTimeout(() => say('go', 'Go !'), 550); else setTimeout(() => say('repos', 'Repos'), 350);
     }
     show();
   };
   $('start').onclick = async () => {
     applyMode(); await ensureCtx(); keepAwake(); await loadClips(); showSession();
     clearInterval(timer); left = 40; work = true; idx = 0; show();
-    beep(990, 0.5); setTimeout(() => say('go', "C'est parti !"), 550);
+    beep(990, 0.5); setTimeout(() => say('go', 'Go !'), 550);
     timer = setInterval(tick, 1000); log('minuteur démarré');
   };
   $('stop').onclick = () => { clearInterval(timer); timer = null; if (lock) lock.release(); $('phase').textContent = 'ARRÊTÉ'; log('minuteur arrêté, bips joués : ' + beeps); };
