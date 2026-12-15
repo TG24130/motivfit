@@ -58,7 +58,9 @@
   <div class="row">
     <label for="voiceMode" style="font-size:14px;color:var(--mut);margin-right:6px">Voix :</label>
     <select id="voiceMode">
-      <option value="rec">Voix enregistrée (mélangée à la musique)</option>
+      <option value="coach-thierry">Coach femme (profil Thierry)</option>
+      <option value="coach-severine">Coach homme (profil Séverine)</option>
+      <option value="rec">Voix Windows enregistrée</option>
       <option value="tts">Voix de l'iPhone (synthèse)</option>
       <option value="none">Pas de voix (bips seuls)</option>
     </select>
@@ -74,6 +76,7 @@
     <button class="main" id="start">Démarrer (40 s / 20 s)</button>
     <button id="stop">Arrêter</button>
     <button id="beepNow">Un bip</button>
+    <button id="ecoute">Écouter les 4 phrases du coach</button>
   </div>
   <p>Version 2 : décompte 5-4-3-2-1 avant chaque changement (effort et repos), voix plus lente, annonce de l'exercice suivant pendant le repos. Écran allumé : <span id="wake">—</span></p>
 </section>
@@ -107,6 +110,7 @@
 
 <section>
   <h2>Journal technique</h2>
+  <p>Voix de coach générées avec ElevenLabs.</p>
   <div id="log"></div>
 </section>
 
@@ -175,6 +179,19 @@
     }));
     log('voix enregistrées chargées : ' + Object.keys(buffers).length);
   };
+  // Voix de coach ElevenLabs : un MP3 par coach, découpé en phrases (début, fin en secondes).
+  const COACHS = {
+    'coach-thierry': { gain: 2.0, go: [0, 0.5], repos: [0.68, 2.03], cinq: [2.03, 2.92], bravo: [3.0, 5.55] },
+    'coach-severine': { gain: 1.28, go: [0.02, 0.5], repos: [0.64, 1.3], cinq: [1.56, 3.4], bravo: [3.46, 6.2] }
+  };
+  const coachBuf = {};
+  const loadCoachs = async () => {
+    for (const k of Object.keys(COACHS)) {
+      if (coachBuf[k]) continue;
+      try { coachBuf[k] = await ctx.decodeAudioData(await (await fetch('voix/' + k + '.mp3')).arrayBuffer()); }
+      catch (e) { log('coach ' + k + ' : ' + e.message); }
+    }
+  };
   let duck = null; // gain de nos MP3, baissé pendant la voix
   const say = (clip, txt) => {
     const m = $('voiceMode').value;
@@ -183,11 +200,15 @@
       if (!('speechSynthesis' in window)) return;
       const u = new SpeechSynthesisUtterance(txt); u.lang = 'fr-FR'; u.rate = clip === 'go' ? 1.1 : 0.8; if (clip === 'go') u.pitch = 1.4; speechSynthesis.speak(u); return;
     }
-    const b = buffers[clip]; if (!b || !ctx) return;
-    const src = ctx.createBufferSource(), g = ctx.createGain(); g.gain.value = 1;
+    if (!ctx) return;
+    let b = buffers[clip], off = 0, dur, vol = 1;
+    const c = COACHS[m];
+    if (c && c[clip] && coachBuf[m]) { b = coachBuf[m]; off = c[clip][0]; dur = c[clip][1] - c[clip][0]; vol = c.gain; }
+    else if (!b || ['cinq', 'bravo'].includes(clip)) return;
+    const src = ctx.createBufferSource(), g = ctx.createGain(); g.gain.value = vol;
     src.buffer = b; src.connect(g).connect(ctx.destination);
     if (duck) { duck.gain.setTargetAtTime(0.25, ctx.currentTime, 0.1); src.onended = () => duck.gain.setTargetAtTime(1, ctx.currentTime, 0.3); }
-    src.start();
+    src.start(0, off, dur);
   };
   $('beepNow').onclick = async () => { applyMode(); await ensureCtx(); beep(); };
 
@@ -210,7 +231,8 @@
   const show = () => { $('count').textContent = left; $('phase').textContent = work ? 'EFFORT · ' + exos[idx % exos.length] : 'RÉCUPÉRATION'; $('phase').style.color = work ? 'var(--acc)' : 'var(--acc2)'; };
   const tick = () => {
     left--;
-    if (left <= 5 && left >= 1) beep(660, 0.12);
+    if (left === 5 && COACHS[$('voiceMode').value]) say('cinq', 'Plus que 5');
+    else if (left <= 5 && left >= 1) beep(660, 0.12);
     if (!work && left === 15) say('suivant-' + ((idx + 1) % exos.length), 'Exercice suivant : ' + exos[(idx + 1) % exos.length]);
     if (left <= 0) {
       work = !work; if (work) idx++;
@@ -221,12 +243,17 @@
     show();
   };
   $('start').onclick = async () => {
-    applyMode(); await ensureCtx(); keepAwake(); await loadClips(); showSession();
+    applyMode(); await ensureCtx(); keepAwake(); await loadClips(); await loadCoachs(); showSession();
     clearInterval(timer); left = 40; work = true; idx = 0; show();
     beep(990, 0.5); setTimeout(() => say('go', 'Go !'), 550);
     timer = setInterval(tick, 1000); log('minuteur démarré');
   };
-  $('stop').onclick = () => { clearInterval(timer); timer = null; if (lock) lock.release(); $('phase').textContent = 'ARRÊTÉ'; log('minuteur arrêté, bips joués : ' + beeps); };
+  $('ecoute').onclick = async () => {
+    applyMode(); await ensureCtx(); await loadClips(); await loadCoachs();
+    if (!COACHS[$('voiceMode').value]) { $('voiceMode').value = 'coach-thierry'; }
+    ['go', 'repos', 'cinq', 'bravo'].forEach((k, i) => setTimeout(() => { $('phase').textContent = ['GO !', 'REPOS', 'PLUS QUE 5 !', 'BRAVO !'][i]; say(k, k); }, i * 3200));
+  };
+  $('stop').onclick = () => { if (timer) say('bravo', 'Bravo !'); clearInterval(timer); timer = null; if (lock) lock.release(); $('phase').textContent = 'ARRÊTÉ'; log('minuteur arrêté, bips joués : ' + beeps); };
 
   // ---------- MP3 dans IndexedDB ----------
   let db;
@@ -278,6 +305,8 @@
     'Bips OK écran verrouillé (bonus)',
     'Décompte 5-4-3-2-1 entendu (effort et repos)',
     'Voix enregistrée : bien compréhensible, assez lente',
+    'Coach : les 4 phrases sont dans le bon ordre (GO, Repos, Plus que 5, Bravo)',
+    'Coach : ton assez dynamique et motivant',
     'Nos MP3 importés et joués',
     'MP3 toujours là après fermeture / réouverture',
     'Bips par-dessus nos MP3',
