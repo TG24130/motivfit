@@ -2,24 +2,23 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="MotivFit">
 <meta name="theme-color" content="#0E0F12">
 <title>MotivFit</title>
-<style>
-  body { margin:0; background:#0E0F12; color:#F4F5F7; font-family:-apple-system, system-ui, sans-serif; display:flex; min-height:100vh; align-items:center; justify-content:center; }
-  main { max-width:420px; padding:24px; }
-  h1 { font-size:40px; margin:0 0 6px; } h1 span { color:#D4FF3A; }
-  p { color:#A3A7B0; line-height:1.5; }
-  a { display:block; margin:12px 0; padding:16px; border-radius:16px; background:#1A1C21; color:#F4F5F7; text-decoration:none; font-weight:600; }
-  a:first-of-type { background:#D4FF3A; color:#0E0F12; }
-</style>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icones/apple-touch-icon.png">
+<link rel="icon" href="icones/icone-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
 </head>
 <body>
-<main>
-  <h1>Motiv<span>Fit</span></h1>
-  <p>L'application est en construction. En attendant :</p>
-  <a href="test-son/">Page de test du son (à faire sur chaque iPhone)</a>
-  <a href="suivi/">Suivi du projet</a>
-</main>
+<main id="app"><p style="padding:40px;color:#A3A7B0">Chargement de MotivFit…</p></main>
+<script type="module" src="js/app.js"></script>
 </body>
 </html>

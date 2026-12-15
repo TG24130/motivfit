@@ -1,0 +1,90 @@
+// Modèle de données de MotivFit : profils, matériel, état complet de l'app.
+// Aucune donnée personnelle n'est écrite ici : âges, zones sensibles, etc. sont saisis
+// dans l'app et restent sur le téléphone.
+
+export const VERSION_DONNEES = 1;
+
+export const COULEURS = {
+  citron: { nom: 'Vert citron', accent: '#D4FF3A', accentClair: '#E8FF8A' },
+  corail: { nom: 'Corail', accent: '#FF8A66', accentClair: '#FFB199' }
+};
+
+export const ZONES_SENSIBLES = [
+  { id: 'genoux', nom: 'Genoux' },
+  { id: 'ischios', nom: 'Ischio-jambiers' },
+  { id: 'tfl', nom: 'Bandelette / TFL (genou)' },
+  { id: 'dos', nom: 'Bas du dos' },
+  { id: 'epaules', nom: 'Épaules' },
+  { id: 'poignets', nom: 'Poignets' }
+];
+
+export const NIVEAUX = [
+  { id: 1, nom: 'Débutant' },
+  { id: 2, nom: 'Intermédiaire' },
+  { id: 3, nom: 'Confirmé' }
+];
+
+// Matériel de la salle. `charges` : poids disponibles en kg (modifiables dans l'app).
+export const MATERIEL = [
+  { id: 'poids-corps', nom: 'Sans matériel' },
+  { id: 'espalier', nom: 'Espalier + barre de traction' },
+  { id: 'elastiques', nom: 'Élastiques (4 niveaux, ancre de porte, poignées)' },
+  { id: 'kettlebell', nom: 'Kettlebell', charges: [6] },
+  { id: 'banc', nom: 'Banc (dossier réglable, pupitre biceps, curl jambes, butterfly, dips, poulie)' },
+  { id: 'barre', nom: 'Barre longue 170 cm (10 kg)', charges: [10] },
+  { id: 'halteres', nom: 'Haltères courts (2,5 kg)', charges: [2.5] },
+  { id: 'disques', nom: 'Disques', charges: [1.25, 1.25, 1.25, 1.25, 2.5, 2.5, 2.5, 2.5, 5, 5, 5, 5, 10, 10] },
+  { id: 'tapis-sol', nom: 'Tapis de sol' },
+  { id: 'rouleau', nom: 'Rouleau de massage' },
+  { id: 'tapis-course', nom: 'Tapis de course connecté' }
+];
+
+export function nouveauProfil(id, prenom, couleur) {
+  return {
+    id,
+    prenom,
+    couleur,
+    anneeNaissance: null,
+    niveau: 1,
+    zonesSensibles: [],
+    seancesParSemaine: 3,
+    materiel: MATERIEL.map((m) => ({ id: m.id, actif: true, charges: m.charges ? [...m.charges] : undefined })),
+    historique: [],
+    records: {},
+    creeLe: new Date().toISOString()
+  };
+}
+
+export function etatInitial() {
+  return {
+    version: VERSION_DONNEES,
+    profilActif: null,
+    profils: {
+      thierry: nouveauProfil('thierry', 'Thierry', 'citron'),
+      severine: nouveauProfil('severine', 'Séverine', 'corail')
+    },
+    majLe: new Date().toISOString()
+  };
+}
+
+export function profilActif(etat) {
+  return etat.profilActif ? etat.profils[etat.profilActif] || null : null;
+}
+
+// Complète un état lu (ancien ou partiel) avec les champs manquants, sans rien perdre.
+export function completer(etat) {
+  const base = etatInitial();
+  const out = { ...base, ...etat, profils: { ...base.profils } };
+  for (const [id, p] of Object.entries(etat.profils || {})) {
+    const def = base.profils[id] || nouveauProfil(id, p.prenom || id, p.couleur || 'citron');
+    const materiel = MATERIEL.map((m) => {
+      const lu = (p.materiel || []).find((x) => x.id === m.id);
+      const d = def.materiel.find((x) => x.id === m.id);
+      return lu ? { ...d, ...lu } : d;
+    });
+    out.profils[id] = { ...def, ...p, materiel };
+  }
+  if (out.profilActif && !out.profils[out.profilActif]) out.profilActif = null;
+  out.version = VERSION_DONNEES;
+  return out;
+}

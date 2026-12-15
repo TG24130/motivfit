@@ -1,0 +1,22 @@
+// Service worker de MotivFit : l'app s'ouvre même sans réseau.
+// Incrémenter CACHE_NAME à chaque livraison.
+const CACHE_NAME = 'motivfit-v1';
+const FICHIERS = ['./', './index.html', './manifest.webmanifest', './css/app.css',
+  './js/app.js', './js/modele.js', './js/sauvegarde.js', './js/db.js',
+  './icones/icone-192.png', './icones/apple-touch-icon.png'];
+
+self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE_NAME).then((c) => c.addAll(FICHIERS))); self.skipWaiting(); });
+self.addEventListener('activate', (e) => {
+  e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('motivfit-') && k !== CACHE_NAME).map((k) => caches.delete(k)))));
+  self.clients.claim();
+});
+// Réseau d'abord (mises à jour immédiates), cache en secours hors ligne.
+self.addEventListener('fetch', (e) => {
+  if (e.request.method !== 'GET') return;
+  const url = new URL(e.request.url);
+  if (url.origin !== location.origin) return;
+  e.respondWith(fetch(e.request).then((r) => {
+    if (r.ok) { const copie = r.clone(); caches.open(CACHE_NAME).then((c) => c.put(e.request, copie)); }
+    return r;
+  }).catch(() => caches.match(e.request).then((r) => r || caches.match('./index.html'))));
+});
