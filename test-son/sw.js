@@ -1,5 +1,5 @@
 // Service worker minimal : met la page en cache pour qu'elle s'ouvre hors ligne.
-const CACHE_NAME = 'mf-test-son-v1';
+const CACHE_NAME = 'mf-test-son-v2';
 const FILES = ['./', './index.html', './manifest.webmanifest'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE_NAME).then((c) => c.addAll(FILES))); self.skipWaiting(); });
 self.addEventListener('activate', (e) => {

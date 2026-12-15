@@ -56,7 +56,16 @@
     </select>
   </div>
   <div class="row">
-    <label style="font-size:14px;color:var(--mut)"><input type="checkbox" id="voice" checked> Annonce vocale</label>
+    <label for="voiceMode" style="font-size:14px;color:var(--mut);margin-right:6px">Voix :</label>
+    <select id="voiceMode">
+      <option value="rec">Voix enregistrée (mélangée à la musique)</option>
+      <option value="tts">Voix de l'iPhone (synthèse)</option>
+      <option value="none">Pas de voix (bips seuls)</option>
+    </select>
+  </div>
+  <p style="color:var(--acc2);font-weight:600">Important : bouton latéral de l'iPhone sur « sonnerie » (pas en silencieux), sinon les bips mélangés à la musique sont muets.</p>
+  <p>Mode son : <span id="sessionInfo">—</span></p>
+  <div class="row">
     <label style="font-size:14px;color:var(--mut);margin-left:14px"><input type="checkbox" id="htmlBeep"> Bip « secours » (lecteur audio)</label>
   </div>
   <div class="state" id="phase">PRÊT</div>
@@ -66,7 +75,7 @@
     <button id="stop">Arrêter</button>
     <button id="beepNow">Un bip</button>
   </div>
-  <p>Bips : 3-2-1 avant chaque changement, bip long au départ de l'effort. Écran allumé : <span id="wake">—</span></p>
+  <p>Version 2 : décompte 5-4-3-2-1 avant chaque changement (effort et repos), voix plus lente, annonce de l'exercice suivant pendant le repos. Écran allumé : <span id="wake">—</span></p>
 </section>
 
 <section>
@@ -85,7 +94,7 @@
 
 <section>
   <h2>3 · Avec Spotify ou Deezer</h2>
-  <p>Lancer une playlist dans Spotify (ou Deezer), revenir ici, choisir « Par-dessus Spotify/Deezer », puis Démarrer le minuteur. La musique doit continuer, les bips par-dessus.</p>
+  <p>Lancer une playlist dans Spotify (ou Deezer), revenir ici, garder « Par-dessus Spotify/Deezer » et « Voix enregistrée », puis Démarrer. La musique doit continuer, bips et voix par-dessus. Refaire ensuite avec « Pas de voix » pour savoir si ce sont les bips ou la voix qui coupent la musique.</p>
 </section>
 
 <section>
@@ -122,6 +131,8 @@
     else log('audioSession non disponible sur ce navigateur');
   };
   $('mode').addEventListener('change', applyMode);
+  const showSession = () => { $('sessionInfo').textContent = 'audioSession' in navigator ? 'pris en charge, type = ' + navigator.audioSession.type : 'non pris en charge par cet iPhone'; };
+  showSession(); $('mode').addEventListener('change', showSession);
 
   // ---------- bips ----------
   let ctx = null;
@@ -153,9 +164,30 @@
     g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.6, t + 0.01); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
     o.connect(g).connect(ctx.destination); o.start(t); o.stop(t + dur + 0.02);
   };
-  const say = (txt) => {
-    if (!$('voice').checked || !('speechSynthesis' in window)) return;
-    const u = new SpeechSynthesisUtterance(txt); u.lang = 'fr-FR'; u.rate = 1.05; speechSynthesis.speak(u);
+  // Voix enregistrées, jouées par Web Audio : se mélangent à la musique (pas d'interruption).
+  const CLIPS = ['go', 'repos', 'fin', 'suivant-0', 'suivant-1', 'suivant-2', 'suivant-3'];
+  const buffers = {};
+  const loadClips = async () => {
+    if (Object.keys(buffers).length) return;
+    await Promise.all(CLIPS.map(async (k) => {
+      try { const r = await fetch('voix/' + k + '.wav'); buffers[k] = await ctx.decodeAudioData(await r.arrayBuffer()); }
+      catch (e) { log('voix ' + k + ' : ' + e.message); }
+    }));
+    log('voix enregistrées chargées : ' + Object.keys(buffers).length);
+  };
+  let duck = null; // gain de nos MP3, baissé pendant la voix
+  const say = (clip, txt) => {
+    const m = $('voiceMode').value;
+    if (m === 'none') return;
+    if (m === 'tts') {
+      if (!('speechSynthesis' in window)) return;
+      const u = new SpeechSynthesisUtterance(txt); u.lang = 'fr-FR'; u.rate = 0.8; speechSynthesis.speak(u); return;
+    }
+    const b = buffers[clip]; if (!b || !ctx) return;
+    const src = ctx.createBufferSource(), g = ctx.createGain(); g.gain.value = 1;
+    src.buffer = b; src.connect(g).connect(ctx.destination);
+    if (duck) { duck.gain.setTargetAtTime(0.25, ctx.currentTime, 0.1); src.onended = () => duck.gain.setTargetAtTime(1, ctx.currentTime, 0.3); }
+    src.start();
   };
   $('beepNow').onclick = async () => { applyMode(); await ensureCtx(); beep(); };
 
@@ -178,20 +210,20 @@
   const show = () => { $('count').textContent = left; $('phase').textContent = work ? 'EFFORT · ' + exos[idx % exos.length] : 'RÉCUPÉRATION'; $('phase').style.color = work ? 'var(--acc)' : 'var(--acc2)'; };
   const tick = () => {
     left--;
-    if (left <= 3 && left >= 1) beep(660, 0.12);
-    if (!work && left === 6) say('Ensuite : ' + exos[(idx + 1) % exos.length]);
+    if (left <= 5 && left >= 1) beep(660, 0.12);
+    if (!work && left === 15) say('suivant-' + ((idx + 1) % exos.length), 'Exercice suivant : ' + exos[(idx + 1) % exos.length]);
     if (left <= 0) {
       work = !work; if (work) idx++;
       left = work ? 40 : 20;
       beep(work ? 990 : 520, work ? 0.5 : 0.3);
-      if (work) say('Go ! ' + exos[idx % exos.length]); else say('Repos');
+      if (work) setTimeout(() => say('go', "C'est parti !"), 550); else setTimeout(() => say('repos', 'Repos'), 350);
     }
     show();
   };
   $('start').onclick = async () => {
-    applyMode(); await ensureCtx(); keepAwake();
+    applyMode(); await ensureCtx(); keepAwake(); await loadClips(); showSession();
     clearInterval(timer); left = 40; work = true; idx = 0; show();
-    beep(990, 0.5); say('Go ! ' + exos[0]);
+    beep(990, 0.5); setTimeout(() => say('go', "C'est parti !"), 550);
     timer = setInterval(tick, 1000); log('minuteur démarré');
   };
   $('stop').onclick = () => { clearInterval(timer); timer = null; if (lock) lock.release(); $('phase').textContent = 'ARRÊTÉ'; log('minuteur arrêté, bips joués : ' + beeps); };
@@ -228,7 +260,9 @@
     player.play().then(() => log('lecture : ' + queue[qi].name)).catch((e) => log('lecture refusée : ' + e.message));
   };
   player.onended = () => playAt(qi + 1);
-  $('play').onclick = async () => { applyMode(); queue = await all(); if (!queue.length) { log('aucun MP3'); return; } playAt(qi); };
+  $('play').onclick = async () => { applyMode(); await ensureCtx(); await loadClips();
+    if (!duck) { try { duck = ctx.createGain(); ctx.createMediaElementSource(player).connect(duck).connect(ctx.destination); log('MP3 reliés au mixage'); } catch (e) { duck = null; log('mixage MP3 impossible : ' + e.message); } }
+    queue = await all(); if (!queue.length) { log('aucun MP3'); return; } playAt(qi); };
   $('pause').onclick = () => player.pause();
   $('next').onclick = () => playAt(qi + 1);
   $('clear').onclick = async () => { if (!confirm('Effacer tous les MP3 de cette page de test ?')) return; player.pause();
@@ -242,18 +276,22 @@
     'Voix française entendue',
     'Écran resté allumé pendant le minuteur',
     'Bips OK écran verrouillé (bonus)',
+    'Décompte 5-4-3-2-1 entendu (effort et repos)',
+    'Voix enregistrée : bien compréhensible, assez lente',
     'Nos MP3 importés et joués',
     'MP3 toujours là après fermeture / réouverture',
     'Bips par-dessus nos MP3',
-    'Spotify continue + bips par-dessus',
-    'Deezer continue + bips par-dessus',
-    'Musique baissée (pas coupée) pendant la voix'
+    'Spotify + voix enregistrée : la musique continue',
+    'Spotify : bips entendus par-dessus',
+    'Deezer + voix enregistrée : la musique continue',
+    'Deezer : bips entendus par-dessus',
+    'Nos MP3 baissés (pas coupés) pendant la voix'
   ];
-  const saved = JSON.parse(localStorage.getItem('mf-checks') || '{}');
+  const saved = JSON.parse(localStorage.getItem('mf-checks-v2') || '{}');
   $('checks').innerHTML = qs.map((q, i) => '<label class="q"><input type="checkbox" data-i="' + i + '"' + (saved[i] ? ' checked' : '') + '> ' + q + '</label>').join('');
-  $('checks').addEventListener('change', (e) => { saved[e.target.dataset.i] = e.target.checked; localStorage.setItem('mf-checks', JSON.stringify(saved)); });
+  $('checks').addEventListener('change', (e) => { saved[e.target.dataset.i] = e.target.checked; localStorage.setItem('mf-checks-v2', JSON.stringify(saved)); });
   $('copy').onclick = async () => {
-    const lines = ['Rapport test son MotivFit', $('env').textContent, 'Mode : ' + $('mode').value + ' · audioSession : ' + ('audioSession' in navigator ? 'oui' : 'non') + ' · wakeLock : ' + ('wakeLock' in navigator ? 'oui' : 'non'),
+    const lines = ['Rapport test son MotivFit (v2)', 'Voix : ' + $('voiceMode').value, $('env').textContent, 'Mode : ' + $('mode').value + ' · audioSession : ' + ('audioSession' in navigator ? 'oui' : 'non') + ' · wakeLock : ' + ('wakeLock' in navigator ? 'oui' : 'non'),
       'MP3 : ' + $('lib').textContent, 'Place : ' + $('quota').textContent, ''];
     qs.forEach((q, i) => lines.push((saved[i] ? '[OUI] ' : '[non] ') + q));
     lines.push('', 'Journal :', $('log').textContent.split('\n').slice(0, 25).join('\n'));
