@@ -2217,5 +2217,177 @@
    "id": "Seated_Band_Hamstring_Curl",
    "licence": "Unlicense (domaine public)"
   }
+ },
+ {
+  "id": "hack-squat-barre-derriere-les-jambes",
+  "nom": "Hack squat (barre derrière les jambes)",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "avant-bras",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "barre",
+   "disques"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, barre tenue derrière les jambes, bras tendus.",
+   "Pieds largeur d'épaules.",
+   "Descends en pliant les genoux, dos droit.",
+   "Pousse dans les talons pour remonter."
+  ],
+  "erreurs": [
+   "Arrondir le dos",
+   "Genoux qui rentrent"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "pont-fessier-a-la-barre",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Hack_Squat/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Hack_Squat/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Barbell_Hack_Squat",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "squat-jefferson-barre-entre-les-jambes",
+  "nom": "Squat Jefferson (barre entre les jambes)",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers",
+   "bas du dos",
+   "trapèzes"
+  ],
+  "materiel": [
+   "barre",
+   "disques"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Barre au sol entre les jambes, dans la longueur.",
+   "Une main devant, une main derrière.",
+   "Monte en tendant les jambes, dos droit.",
+   "Redescends en pliant les genoux."
+  ],
+  "erreurs": [
+   "Tourner le buste",
+   "Arrondir le dos"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "pont-fessier-a-la-barre",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Jefferson_Squats/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Jefferson_Squats/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Jefferson_Squats",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "squat-pistol-kettlebell",
+  "nom": "Squat pistol (kettlebell)",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "kettlebell"
+  ],
+  "niveau": 3,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout sur une jambe, kettlebell tenue devant toi à deux mains.",
+   "L'autre jambe tendue devant.",
+   "Descends lentement sur la jambe d'appui.",
+   "Remonte en poussant dans le talon."
+  ],
+  "erreurs": [
+   "Genou qui rentre",
+   "Talon qui décolle"
+  ],
+  "sollicite": [
+   "genoux",
+   "tfl"
+  ],
+  "alternativeDouce": "pont-fessier-a-l-elastique",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kettlebell_Pistol_Squat/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kettlebell_Pistol_Squat/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Kettlebell_Pistol_Squat",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "squat-kettlebell-tenue-au-dessus-de-la-tete",
+  "nom": "Squat kettlebell tenue au-dessus de la tête",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "kettlebell"
+  ],
+  "niveau": 3,
+  "categorie": "renforcement",
+  "consignes": [
+   "Kettlebell tenue bras tendu au-dessus de la tête.",
+   "Pieds largeur d'épaules.",
+   "Descends en squat, bras toujours vertical.",
+   "Remonte en poussant dans les talons."
+  ],
+  "erreurs": [
+   "Bras qui part en avant",
+   "Dos qui s'arrondit"
+  ],
+  "sollicite": [
+   "genoux",
+   "epaules"
+  ],
+  "alternativeDouce": "pont-fessier-a-l-elastique",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Overhead_Kettlebell_Squats/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Overhead_Kettlebell_Squats/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "One-Arm_Overhead_Kettlebell_Squats",
+   "licence": "Unlicense (domaine public)"
+  }
  }
 ]

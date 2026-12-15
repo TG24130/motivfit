@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { MATERIEL, ZONES_SENSIBLES, ZONES, CATEGORIES } from '../js/modele.js';
+import { groupesDe, normaliser } from '../js/catalogue.js';
 
 const DOSSIER = new URL('../donnees/', import.meta.url);
 const index = JSON.parse(readFileSync(new URL('index.json', DOSSIER), 'utf8'));
@@ -19,8 +20,8 @@ test('index : tous les fichiers listés, total exact', () => {
   assert.equal(index.total, exercices.length);
 });
 
-test('environ 400 exercices', () => {
-  assert.ok(exercices.length >= 380 && exercices.length <= 450, `${exercices.length} exercices`);
+test('environ 460 exercices', () => {
+  assert.ok(exercices.length >= 450 && exercices.length <= 520, `${exercices.length} exercices`);
 });
 
 test('identifiants uniques', () => {
@@ -57,6 +58,20 @@ test('alternatives douces : existent et ne sollicitent pas plus de zones sensibl
     assert.notEqual(a.id, e.id);
     assert.ok(a.sollicite.every((s) => e.sollicite.includes(s)), `${e.id} -> ${a.id} sollicite plus`);
   }
+});
+
+const doublons = (valeurs) => valeurs.filter((v, i) => valeurs.indexOf(v) !== i);
+
+test('aucun doublon : noms (sans accents ni ponctuation), ids et exercices source', () => {
+  const noms = exercices.map((e) => normaliser(e.nom).replace(/[^a-z0-9]+/g, ' ').trim());
+  assert.deepEqual(doublons(noms), [], 'noms en double');
+  assert.deepEqual(doublons(exercices.map((e) => e.id)), [], 'ids en double');
+  const sources = exercices.filter((e) => e.source.id).map((e) => e.source.id);
+  assert.deepEqual(doublons(sources), [], 'exercice source repris deux fois');
+});
+
+test('chaque exercice est rangé dans au moins un groupe musculaire', () => {
+  for (const e of exercices) assert.ok(groupesDe(e).length >= 1, e.id);
 });
 
 test('pliométrie (sauts) marquée genoux', () => {

@@ -449,5 +449,542 @@
    "nom": "MotivFit",
    "licence": "domaine public"
   }
+ },
+ {
+  "id": "marche-du-fermier-halteres",
+  "nom": "Marche du fermier (haltères)",
+  "zones": [
+   "bras",
+   "abdos"
+  ],
+  "muscles": [
+   "avant-bras",
+   "trapèzes",
+   "abdominaux"
+  ],
+  "materiel": [
+   "halteres",
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Un haltère chargé dans chaque main, bras le long du corps.",
+   "Épaules basses, dos droit.",
+   "Marche à petits pas pendant 20 à 40 secondes.",
+   "Pose les haltères en pliant les jambes."
+  ],
+  "erreurs": [
+   "Pencher d'un côté",
+   "Hausser les épaules"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "marche-du-serveur-kettlebell-au-dessus-de-la-tete",
+  "nom": "Marche du serveur (kettlebell au-dessus de la tête)",
+  "zones": [
+   "epaules",
+   "abdos"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "trapèzes",
+   "abdominaux"
+  ],
+  "materiel": [
+   "kettlebell"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Kettlebell tenue bras tendu au-dessus de la tête.",
+   "Bras vertical, poignet droit.",
+   "Marche lentement 20 à 30 secondes.",
+   "Change de bras."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Bras qui part en avant"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "marche-du-fermier-halteres",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "squat-cosaque",
+  "nom": "Squat cosaque",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "adducteurs",
+   "quadriceps",
+   "fessiers"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Pieds très écartés, pointes un peu ouvertes.",
+   "Descends sur une jambe, l'autre reste tendue.",
+   "Talon de la jambe pliée au sol.",
+   "Remonte et passe de l'autre côté."
+  ],
+  "erreurs": [
+   "Talon qui décolle",
+   "Dos rond"
+  ],
+  "sollicite": [
+   "genoux",
+   "tfl"
+  ],
+  "alternativeDouce": "squat-tenu-a-l-espalier",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "gainage-de-copenhague-genou-sur-le-banc",
+  "nom": "Gainage de Copenhague (genou sur le banc)",
+  "zones": [
+   "jambes",
+   "abdos"
+  ],
+  "muscles": [
+   "adducteurs",
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps",
+   "banc"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Sur le côté, appui sur l'avant-bras.",
+   "Genou du dessus posé sur le banc.",
+   "Soulève le bassin, corps aligné.",
+   "Tiens 15 à 30 secondes, puis change de côté."
+  ],
+  "erreurs": [
+   "Bassin qui tombe",
+   "Épaule écrasée vers l'oreille"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "position-creuse-gainage-sur-le-dos",
+  "nom": "Position creuse (gainage sur le dos)",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps",
+   "tapis-sol"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le dos, bas du dos plaqué au sol.",
+   "Décolle les épaules et les jambes tendues.",
+   "Bras tendus derrière la tête.",
+   "Tiens 15 à 30 secondes en respirant."
+  ],
+  "erreurs": [
+   "Bas du dos qui se creuse",
+   "Bloquer la respiration"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": "insecte-mort",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "marche-de-l-ours",
+  "nom": "Marche de l'ours",
+  "zones": [
+   "corps-entier",
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "abdominaux",
+   "quadriceps"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 2,
+  "categorie": "cardio",
+  "consignes": [
+   "À quatre pattes, genoux décollés de quelques centimètres.",
+   "Dos plat.",
+   "Avance la main droite et le pied gauche ensemble.",
+   "Puis l'autre côté, à petits pas."
+  ],
+  "erreurs": [
+   "Fesses trop hautes",
+   "Genoux qui touchent le sol"
+  ],
+  "sollicite": [
+   "poignets"
+  ],
+  "alternativeDouce": "boxe-dans-le-vide",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "pompes-en-v-fesses-hautes",
+  "nom": "Pompes en V, fesses hautes",
+  "zones": [
+   "epaules",
+   "bras"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Position de pompe, puis monte les fesses : le corps fait un V renversé.",
+   "Mains largeur d'épaules.",
+   "Plie les coudes pour amener la tête vers le sol.",
+   "Pousse pour remonter."
+  ],
+  "erreurs": [
+   "Écarter les coudes",
+   "Creuser le dos"
+  ],
+  "sollicite": [
+   "epaules",
+   "poignets"
+  ],
+  "alternativeDouce": "developpe-au-sol-barre",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "glisses-des-bras-contre-le-mur",
+  "nom": "Glissés des bras contre le mur",
+  "zones": [
+   "mobilite",
+   "epaules"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "trapèzes"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Dos au mur, fesses et épaules contre le mur.",
+   "Bras en chandelier, coudes et dos des mains au mur.",
+   "Glisse les bras vers le haut sans les décoller.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Décoller les mains du mur"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "livre-ouvert-rotation-couche-sur-le-cote",
+  "nom": "Livre ouvert (rotation couché sur le côté)",
+  "zones": [
+   "mobilite",
+   "dos"
+  ],
+  "muscles": [
+   "milieu du dos",
+   "pectoraux"
+  ],
+  "materiel": [
+   "poids-corps",
+   "tapis-sol"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Allongé sur le côté, genoux pliés à 90°, bras tendus devant.",
+   "Ouvre le bras du dessus vers l'arrière.",
+   "Suis la main du regard, genoux collés.",
+   "Reviens, fais 8 à 10 fois, puis change de côté."
+  ],
+  "erreurs": [
+   "Genoux qui se séparent",
+   "Forcer sur l'épaule"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "releve-des-orteils-dos-au-mur",
+  "nom": "Relevé des orteils dos au mur",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "mollets"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Dos au mur, talons à 30 cm du mur.",
+   "Jambes tendues.",
+   "Relève la pointe des pieds le plus haut possible.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Plier les genoux",
+   "Aller trop vite"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "avion-de-hanche-tenu-a-l-espalier",
+  "nom": "Avion de hanche tenu à l'espalier",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "fessiers",
+   "abducteurs (moyen fessier)",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "poids-corps",
+   "espalier"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout sur une jambe, une main sur l'espalier.",
+   "Penche le buste, l'autre jambe tendue en arrière.",
+   "Ouvre le bassin vers le côté, puis referme-le.",
+   "Fais 6 à 8 fois, puis change de jambe."
+  ],
+  "erreurs": [
+   "Lâcher l'espalier trop tôt",
+   "Genou d'appui verrouillé"
+  ],
+  "sollicite": [
+   "ischios",
+   "tfl"
+  ],
+  "alternativeDouce": "coquillage",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "gainage-inverse-sur-le-dos",
+  "nom": "Gainage inversé (sur le dos)",
+  "zones": [
+   "jambes",
+   "dos"
+  ],
+  "muscles": [
+   "fessiers",
+   "bas du dos",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "poids-corps",
+   "tapis-sol"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis, jambes tendues, mains au sol derrière les fesses.",
+   "Doigts tournés vers les pieds.",
+   "Monte le bassin : corps droit des talons aux épaules.",
+   "Tiens 15 à 30 secondes."
+  ],
+  "erreurs": [
+   "Bassin qui tombe",
+   "Hausser les épaules"
+  ],
+  "sollicite": [
+   "poignets",
+   "epaules"
+  ],
+  "alternativeDouce": "chien-d-arret-bras-et-jambe-opposes",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "gainage-bras-tendus-avec-touches-d-epaule",
+  "nom": "Gainage bras tendus avec touches d'épaule",
+  "zones": [
+   "abdos",
+   "epaules"
+  ],
+  "muscles": [
+   "abdominaux",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Position de pompe, bras tendus, pieds écartés.",
+   "Touche l'épaule gauche avec la main droite.",
+   "Repose la main, puis change de côté.",
+   "Garde le bassin immobile."
+  ],
+  "erreurs": [
+   "Bassin qui tourne",
+   "Fesses trop hautes"
+  ],
+  "sollicite": [
+   "poignets"
+  ],
+  "alternativeDouce": "gainage-sur-les-genoux",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "rowing-assis-a-l-elastique",
+  "nom": "Rowing assis à l'élastique",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "milieu du dos",
+   "grand dorsal",
+   "biceps"
+  ],
+  "materiel": [
+   "elastiques",
+   "tapis-sol"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis, jambes tendues, élastique autour des pieds.",
+   "Une extrémité dans chaque main, bras tendus.",
+   "Tire les mains vers le ventre en serrant les omoplates.",
+   "Reviens lentement."
+  ],
+  "erreurs": [
+   "Arrondir le dos",
+   "Hausser les épaules"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "tirage-vertical-a-l-elastique-espalier",
+  "nom": "Tirage vertical à l'élastique (espalier)",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "grand dorsal",
+   "biceps"
+  ],
+  "materiel": [
+   "elastiques",
+   "espalier"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Élastique accroché en haut de l'espalier.",
+   "À genoux face à l'espalier, une extrémité dans chaque main.",
+   "Tire les coudes vers les côtes.",
+   "Remonte lentement les bras."
+  ],
+  "erreurs": [
+   "Se pencher en arrière",
+   "Hausser les épaules"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
  }
 ]

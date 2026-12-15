@@ -59,11 +59,11 @@ test('variantes : même muscle, niveau voisin, matériel dispo préféré', () =
   assert.deepEqual(v.difficiles.map((e) => e.id), ['squat-barre']);
 });
 
-test('vraie bibliothèque : 401 exercices, filtres cohérents', () => {
+test('vraie bibliothèque : tous les exercices, filtres cohérents', () => {
   const D = new URL('../donnees/', import.meta.url);
   const idx = JSON.parse(readFileSync(new URL('index.json', D), 'utf8'));
   const vraie = preparer(idx.fichiers.flatMap((f) => JSON.parse(readFileSync(new URL(f, D), 'utf8'))));
-  assert.equal(filtrer(vraie, {}).length, 401);
+  assert.equal(filtrer(vraie, {}).length, idx.total);
   const doux = filtrer(vraie, { doux: true, zonesSensibles: ['genoux', 'ischios'] });
   assert.ok(doux.length > 200 && doux.every((r) => !r.ex.sollicite.some((z) => z === 'genoux' || z === 'ischios')));
   assert.ok(filtrer(vraie, { texte: 'epaule' }).length > 0);

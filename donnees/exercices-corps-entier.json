@@ -1159,5 +1159,175 @@
    "id": "Dumbbell_Clean",
    "licence": "Unlicense (domaine public)"
   }
+ },
+ {
+  "id": "saut-par-dessus-le-banc",
+  "nom": "Saut par-dessus le banc",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "poids-corps",
+   "banc"
+  ],
+  "niveau": 2,
+  "categorie": "pliometrie",
+  "consignes": [
+   "Debout, banc devant toi.",
+   "Petite flexion, bras en arrière.",
+   "Saute par-dessus le banc en lançant les bras.",
+   "Atterris genoux pliés, retourne-toi et recommence."
+  ],
+  "erreurs": [
+   "Atterrir jambes tendues",
+   "Banc trop haut pour toi"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "marche-sur-tapis-de-course",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bench_Jump/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bench_Jump/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Bench_Jump",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "montees-de-genoux-penche-contre-le-mur",
+  "nom": "Montées de genoux penché contre le mur",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "mollets",
+   "fessiers",
+   "quadriceps"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "pliometrie",
+  "consignes": [
+   "Penché à 45° contre un mur, mains à plat.",
+   "Pieds joints, fesses serrées.",
+   "Monte vite un genou puis frappe le sol avec le pied.",
+   "Change de jambe et enchaîne."
+  ],
+  "erreurs": [
+   "Plier le buste",
+   "Poser le pied loin derrière"
+  ],
+  "sollicite": [
+   "genoux",
+   "ischios"
+  ],
+  "alternativeDouce": "marche-sur-tapis-de-course",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Linear_Acceleration_Wall_Drill/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Linear_Acceleration_Wall_Drill/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Linear_Acceleration_Wall_Drill",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "passages-lateraux-par-dessus-le-banc",
+  "nom": "Passages latéraux par-dessus le banc",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "abducteurs (moyen fessier)",
+   "adducteurs",
+   "mollets",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "poids-corps",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "pliometrie",
+  "consignes": [
+   "À côté du banc, un pied posé dessus.",
+   "Saute par-dessus pour passer de l'autre côté.",
+   "L'autre pied arrive sur le banc.",
+   "Enchaîne en t'aidant des bras."
+  ],
+  "erreurs": [
+   "Regarder ses pieds",
+   "Banc trop haut"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "marche-sur-tapis-de-course",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_to_Side_Box_Shuffle/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_to_Side_Box_Shuffle/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Side_to_Side_Box_Shuffle",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "sauts-pieds-vers-les-mains-groiners",
+  "nom": "Sauts pieds vers les mains (groiners)",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "adducteurs"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 2,
+  "categorie": "cardio",
+  "consignes": [
+   "Position de pompe, bras tendus.",
+   "Saute pour poser les pieds près des mains.",
+   "Garde la tête haute.",
+   "Reviens en position de pompe et enchaîne."
+  ],
+  "erreurs": [
+   "Dos rond",
+   "Hanches qui tombent au retour"
+  ],
+  "sollicite": [
+   "genoux",
+   "poignets"
+  ],
+  "alternativeDouce": "montees-de-genoux-rapides",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Groiners/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Groiners/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Groiners",
+   "licence": "Unlicense (domaine public)"
+  }
  }
 ]

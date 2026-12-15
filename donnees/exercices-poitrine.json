@@ -1303,5 +1303,288 @@
    "id": "Wide-Grip_Barbell_Bench_Press",
    "licence": "Unlicense (domaine public)"
   }
+ },
+ {
+  "id": "developpe-decline-barre",
+  "nom": "Développé décliné (barre)",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "barre",
+   "disques",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Banc en position déclinée, pieds calés.",
+   "Barre tenue un peu plus large que les épaules.",
+   "Descends la barre vers le bas de la poitrine.",
+   "Pousse pour tendre les bras."
+  ],
+  "erreurs": [
+   "Rebondir sur la poitrine",
+   "Barre qui part vers le cou"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Decline_Barbell_Bench_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Decline_Barbell_Bench_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Decline_Barbell_Bench_Press",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "developpe-decline-halteres",
+  "nom": "Développé décliné (haltères)",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "halteres",
+   "disques",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Banc en position déclinée, pieds calés.",
+   "Un haltère dans chaque main, bras tendus au-dessus de la poitrine.",
+   "Descends les haltères sur les côtés de la poitrine.",
+   "Pousse pour tendre les bras."
+  ],
+  "erreurs": [
+   "Écarter les coudes à 90°",
+   "Descendre trop vite"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Decline_Dumbbell_Bench_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Decline_Dumbbell_Bench_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Decline_Dumbbell_Bench_Press",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "ecarte-decline-halteres",
+  "nom": "Écarté décliné (haltères)",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux"
+  ],
+  "materiel": [
+   "halteres",
+   "disques",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Banc en position déclinée, pieds calés.",
+   "Haltères au-dessus de la poitrine, paumes face à face.",
+   "Ouvre les bras sur les côtés, coudes un peu pliés.",
+   "Referme en serrant les pectoraux."
+  ],
+  "erreurs": [
+   "Tendre les coudes",
+   "Descendre trop bas"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Decline_Dumbbell_Flyes/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Decline_Dumbbell_Flyes/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Decline_Dumbbell_Flyes",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "elevation-et-pull-over-allonge-barre",
+  "nom": "Élévation et pull-over allongé (barre)",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "grand dorsal",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "barre",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le banc, barre légère posée sur les cuisses, bras tendus.",
+   "Monte la barre bras tendus au-dessus de la poitrine.",
+   "Continue derrière la tête jusqu'à sentir l'étirement.",
+   "Reviens par le même chemin jusqu'aux cuisses."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Plier les coudes"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "developpe-couche-barre",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Front_Raise_And_Pullover/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Front_Raise_And_Pullover/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Front_Raise_And_Pullover",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "essuie-glace-en-position-de-pompe",
+  "nom": "Essuie-glace en position de pompe",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "abdominaux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Position de pompe, mains un peu plus larges que les épaules.",
+   "Porte ton poids d'un côté en pliant ce bras.",
+   "L'autre bras reste tendu.",
+   "Repasse au centre puis va de l'autre côté."
+  ],
+  "erreurs": [
+   "Hanches qui tombent",
+   "Aller trop vite"
+  ],
+  "sollicite": [
+   "poignets"
+  ],
+  "alternativeDouce": "pression-des-paumes",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Isometric_Wipers/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Isometric_Wipers/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Isometric_Wipers",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "pompe-sur-un-bras",
+  "nom": "Pompe sur un bras",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 3,
+  "categorie": "renforcement",
+  "consignes": [
+   "Position de pompe sur un bras, pieds très écartés.",
+   "Main sous l'épaule, l'autre main dans le dos.",
+   "Descends en gardant le corps droit.",
+   "Pousse pour remonter."
+  ],
+  "erreurs": [
+   "Tourner le buste",
+   "Hanches qui tombent"
+  ],
+  "sollicite": [
+   "poignets"
+  ],
+  "alternativeDouce": "pression-des-paumes",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Single-Arm_Push-Up/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Single-Arm_Push-Up/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Single-Arm_Push-Up",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "pompe-sautee",
+  "nom": "Pompe sautée",
+  "zones": [
+   "corps-entier",
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "pliometrie",
+  "consignes": [
+   "Position de pompe, corps droit.",
+   "Descends la poitrine vers le sol.",
+   "Pousse fort pour décoller les mains.",
+   "Amortis en pliant les coudes et enchaîne."
+  ],
+  "erreurs": [
+   "Atterrir bras tendus",
+   "Hanches qui tombent"
+  ],
+  "sollicite": [
+   "genoux",
+   "poignets"
+  ],
+  "alternativeDouce": "pompes",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Plyo_Push-up/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Plyo_Push-up/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Plyo_Push-up",
+   "licence": "Unlicense (domaine public)"
+  }
  }
 ]

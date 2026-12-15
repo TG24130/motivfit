@@ -2896,5 +2896,313 @@
    "id": "Peroneals-SMR",
    "licence": "Unlicense (domaine public)"
   }
+ },
+ {
+  "id": "rouleau-sur-le-bras-brachial",
+  "nom": "Rouleau sur le bras (brachial)",
+  "zones": [
+   "mobilite",
+   "bras"
+  ],
+  "muscles": [
+   "biceps"
+  ],
+  "materiel": [
+   "rouleau"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Allongé sur le côté, haut du bras posé sur le rouleau.",
+   "Appui sur la main libre et les pieds.",
+   "Roule du coude à l'épaule.",
+   "Insiste 10 à 30 secondes sur les points tendus."
+  ],
+  "erreurs": [
+   "Appuyer trop fort",
+   "Rouler sur l'os du coude"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Brachialis-SMR/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Brachialis-SMR/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Brachialis-SMR",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "croix-de-fer-allonge-sur-le-ventre",
+  "nom": "Croix de fer allongé sur le ventre",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps"
+  ],
+  "materiel": [
+   "poids-corps",
+   "tapis-sol"
+  ],
+  "niveau": 2,
+  "categorie": "etirement",
+  "consignes": [
+   "Allongé sur le ventre, bras écartés en croix.",
+   "Plie un genou et passe cette jambe derrière toi.",
+   "Pied vers la main opposée, sans forcer.",
+   "Reviens et change de côté."
+  ],
+  "erreurs": [
+   "Décoller les épaules",
+   "Forcer en bout de course"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": "etirement-des-quadriceps-a-quatre-pattes",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Iron_Crosses_stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Iron_Crosses_stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Iron_Crosses_stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "ouverture-vers-le-plafond-a-genoux",
+  "nom": "Ouverture vers le plafond à genoux",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps"
+  ],
+  "materiel": [
+   "poids-corps",
+   "tapis-sol"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "À genoux, mains sur les talons.",
+   "Pousse le bassin vers l'avant.",
+   "Regarde le plafond, dos en arc.",
+   "Tiens puis reviens doucement."
+  ],
+  "erreurs": [
+   "Forcer sur le bas du dos",
+   "Bloquer la respiration"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": "etirement-des-quadriceps-a-quatre-pattes",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Looking_At_Ceiling/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Looking_At_Ceiling/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Looking_At_Ceiling",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-des-peroniers-a-la-sangle",
+  "nom": "Étirement des péroniers à la sangle",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "mollets"
+  ],
+  "materiel": [
+   "elastiques",
+   "tapis-sol"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Assis, jambe tendue, élastique autour du pied.",
+   "Talon décollé du sol.",
+   "Tire pour tourner la plante du pied vers l'intérieur.",
+   "Tiens 20 à 30 secondes, puis change de pied."
+  ],
+  "erreurs": [
+   "Tirer d'un coup",
+   "Plier la jambe"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Peroneals_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Peroneals_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Peroneals_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-du-jambier-posterieur-a-la-sangle",
+  "nom": "Étirement du jambier postérieur à la sangle",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "mollets"
+  ],
+  "materiel": [
+   "elastiques",
+   "tapis-sol"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Assis, jambe tendue, élastique autour du pied.",
+   "Talon décollé du sol.",
+   "Tire pour tourner la plante du pied vers l'extérieur.",
+   "Tiens 20 à 30 secondes, puis change de pied."
+  ],
+  "erreurs": [
+   "Tirer d'un coup",
+   "Plier la jambe"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Posterior_Tibialis_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Posterior_Tibialis_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Posterior_Tibialis_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rouleau-sur-l-avant-du-tibia",
+  "nom": "Rouleau sur l'avant du tibia",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "mollets"
+  ],
+  "materiel": [
+   "rouleau"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Assis, genoux pliés, pieds au sol.",
+   "Passe le rouleau sur l'extérieur du tibia.",
+   "Va du dessous du genou jusqu'à la cheville.",
+   "Pause 10 à 30 secondes sur les points tendus."
+  ],
+  "erreurs": [
+   "Rouler sur l'os",
+   "Appuyer trop fort"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Anterior_Tibialis-SMR/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Anterior_Tibialis-SMR/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Anterior_Tibialis-SMR",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-ischios-et-adducteurs-a-la-sangle",
+  "nom": "Étirement ischios et adducteurs à la sangle",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "elastiques",
+   "tapis-sol"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Allongé sur le dos, élastique autour d'un pied.",
+   "Jambe tendue, emmène-la sur le côté.",
+   "Tire doucement sur l'élastique.",
+   "Tiens 20 à 30 secondes, puis change de jambe."
+  ],
+  "erreurs": [
+   "Décoller le bassin",
+   "Forcer l'écart"
+  ],
+  "sollicite": [
+   "ischios"
+  ],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Intermediate_Groin_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Intermediate_Groin_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Intermediate_Groin_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "etirement-lateral-assis-en-papillon",
+  "nom": "Étirement latéral assis en papillon",
+  "zones": [
+   "mobilite",
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps",
+   "tapis-sol"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Assis, plantes des pieds l'une contre l'autre.",
+   "Une main au sol, l'autre derrière la tête.",
+   "Penche le buste sur le côté, coude vers le plafond.",
+   "Tiens puis change de côté."
+  ],
+  "erreurs": [
+   "Pencher vers l'avant",
+   "Forcer"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Overhead_Stretch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Overhead_Stretch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Seated_Overhead_Stretch",
+   "licence": "Unlicense (domaine public)"
+  }
  }
 ]

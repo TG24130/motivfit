@@ -1284,7 +1284,7 @@
   "sollicite": [
    "dos"
   ],
-  "alternativeDouce": "lanceur-de-sorts-halteres",
+  "alternativeDouce": "flexion-laterale-barre-sur-les-epaules",
   "images": [
    "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Side_Bend/0.jpg",
    "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Side_Bend/1.jpg"
@@ -1891,6 +1891,165 @@
   "source": {
    "nom": "free-exercise-db",
    "id": "Kneeling_Cable_Crunch_With_Alternating_Oblique_Twists",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "flexion-laterale-barre-sur-les-epaules",
+  "nom": "Flexion latérale (barre sur les épaules)",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "bas du dos"
+  ],
+  "materiel": [
+   "barre",
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, barre posée derrière la nuque sur le haut du dos.",
+   "Pieds écartés largeur d'épaules.",
+   "Penche le buste sur le côté, sans tourner.",
+   "Remonte puis change de côté."
+  ],
+  "erreurs": [
+   "Pencher vers l'avant",
+   "Aller trop vite"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Side_Bend/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Side_Bend/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Barbell_Side_Bend",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "traction-et-releve-de-genoux-crunch-gorille",
+  "nom": "Traction et relevé de genoux (crunch gorille)",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "biceps",
+   "grand dorsal"
+  ],
+  "materiel": [
+   "espalier"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Suspendu à la barre, paumes vers toi.",
+   "Genoux pliés à 90°.",
+   "Monte en traction et ramène les genoux vers la poitrine.",
+   "Redescends lentement bras tendus."
+  ],
+  "erreurs": [
+   "Se balancer",
+   "Lâcher en bas sans contrôle"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "bucheron-a-la-poulie-haute",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Gorilla_Chin_Crunch/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Gorilla_Chin_Crunch/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Gorilla_Chin_Crunch",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rotation-du-buste-assis-barre-sur-les-epaules",
+  "nom": "Rotation du buste assis, barre sur les épaules",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux"
+  ],
+  "materiel": [
+   "barre",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis au bout du banc, pieds à plat.",
+   "Barre légère posée derrière la nuque, mains écartées.",
+   "Tourne le buste d'un côté puis de l'autre.",
+   "Garde le bassin fixe et le dos droit."
+  ],
+  "erreurs": [
+   "Tourner trop vite",
+   "Charger trop lourd"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": "bucheron-a-la-poulie-haute",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Barbell_Twist/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Barbell_Twist/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Seated_Barbell_Twist",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rotation-landmine-barre-calee-dans-un-coin",
+  "nom": "Rotation landmine (barre calée dans un coin)",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "fessiers",
+   "bas du dos",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "barre",
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Un bout de la barre calé dans un coin, l'autre bout chargé.",
+   "Debout, pieds écartés, barre tenue bras tendus devant toi.",
+   "Fais pivoter la barre vers une hanche.",
+   "Repasse par le centre puis va de l'autre côté."
+  ],
+  "erreurs": [
+   "Plier les bras",
+   "Tourner seulement les bras, pas le buste"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": "lanceur-de-sorts-halteres",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Landmine_180s/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Landmine_180s/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Landmine_180s",
    "licence": "Unlicense (domaine public)"
   }
  }

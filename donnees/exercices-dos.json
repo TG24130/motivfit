@@ -601,7 +601,7 @@
   "sollicite": [
    "dos"
   ],
-  "alternativeDouce": "rowing-poitrine-sur-banc-incline-halteres",
+  "alternativeDouce": "rowing-landmine-a-un-bras",
   "images": [
    "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent_Over_Two-Dumbbell_Row_With_Palms_In/0.jpg",
    "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent_Over_Two-Dumbbell_Row_With_Palms_In/1.jpg"
@@ -1222,7 +1222,7 @@
   "sollicite": [
    "poignets"
   ],
-  "alternativeDouce": "rowing-poitrine-sur-banc-incline-halteres",
+  "alternativeDouce": "rowing-landmine-a-un-bras",
   "images": [
    "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Alternating_Renegade_Row/0.jpg",
    "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Alternating_Renegade_Row/1.jpg"
@@ -1230,6 +1230,171 @@
   "source": {
    "nom": "free-exercise-db",
    "id": "Alternating_Renegade_Row",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rowing-landmine-a-un-bras",
+  "nom": "Rowing landmine à un bras",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "milieu du dos",
+   "biceps",
+   "grand dorsal"
+  ],
+  "materiel": [
+   "barre",
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Un bout de la barre calé dans un coin, l'autre bout chargé.",
+   "À côté de la barre, buste penché, dos plat.",
+   "Tire le bout de la barre vers la hanche.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Arrondir le dos",
+   "Tourner le buste"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Long_Bar_Row/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Long_Bar_Row/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "One-Arm_Long_Bar_Row",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "rowing-t-a-deux-mains-barre-calee",
+  "nom": "Rowing T à deux mains (barre calée)",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "milieu du dos",
+   "biceps",
+   "grand dorsal"
+  ],
+  "materiel": [
+   "barre",
+   "disques"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Un bout de la barre calé dans un coin, debout au-dessus de la barre.",
+   "Mains sous les disques, buste penché, dos plat.",
+   "Tire la barre vers la poitrine.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Arrondir le dos",
+   "Se redresser pour tirer"
+  ],
+  "sollicite": [
+   "dos"
+  ],
+  "alternativeDouce": "rowing-landmine-a-un-bras",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent_Over_Two-Arm_Long_Bar_Row/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent_Over_Two-Arm_Long_Bar_Row/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Bent_Over_Two-Arm_Long_Bar_Row",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "traction-d-un-cote-a-l-autre",
+  "nom": "Traction d'un côté à l'autre",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "grand dorsal",
+   "biceps",
+   "avant-bras",
+   "milieu du dos",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "espalier"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Suspendu à la barre, prise large, paumes vers l'avant.",
+   "Monte en traction vers la main droite.",
+   "Redescends au centre bras tendus.",
+   "Monte ensuite vers la main gauche."
+  ],
+  "erreurs": [
+   "Se balancer",
+   "Ne pas redescendre bras tendus"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "rowing-poitrine-sur-banc-incline-halteres",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_To_Side_Chins/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_To_Side_Chins/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Side_To_Side_Chins",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "bonjour-a-la-barre",
+  "nom": "Bonjour à la barre",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "abdominaux",
+   "fessiers",
+   "bas du dos"
+  ],
+  "materiel": [
+   "barre",
+   "disques"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Barre posée sur le haut du dos, genoux un peu pliés.",
+   "Dos plat, regard devant.",
+   "Penche le buste en poussant les fesses en arrière.",
+   "Remonte en serrant les fesses."
+  ],
+  "erreurs": [
+   "Arrondir le dos",
+   "Charger trop lourd"
+  ],
+  "sollicite": [
+   "ischios",
+   "dos"
+  ],
+  "alternativeDouce": "pont-fessier-a-la-barre",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Good_Morning/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Good_Morning/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Good_Morning",
    "licence": "Unlicense (domaine public)"
   }
  }

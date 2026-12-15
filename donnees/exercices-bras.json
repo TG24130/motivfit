@@ -1958,5 +1958,353 @@
    "id": "Reverse_Plate_Curls",
    "licence": "Unlicense (domaine public)"
   }
+ },
+ {
+  "id": "curl-en-pronation-au-pupitre-barre",
+  "nom": "Curl en pronation au pupitre (barre)",
+  "zones": [
+   "bras"
+  ],
+  "muscles": [
+   "biceps",
+   "avant-bras"
+  ],
+  "materiel": [
+   "barre",
+   "banc"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Assis au pupitre, arrière des bras sur le coussin.",
+   "Barre tenue paumes vers le bas, largeur d'épaules.",
+   "Monte la barre en pliant les coudes.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Casser les poignets",
+   "Décoller les coudes"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Reverse_Barbell_Preacher_Curls/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Reverse_Barbell_Preacher_Curls/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Reverse_Barbell_Preacher_Curls",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "extension-triceps-au-poids-du-corps-barreau",
+  "nom": "Extension triceps au poids du corps (barreau)",
+  "zones": [
+   "bras"
+  ],
+  "muscles": [
+   "triceps"
+  ],
+  "materiel": [
+   "poids-corps",
+   "espalier"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Face à l'espalier, mains sur un barreau à hauteur de poitrine.",
+   "Recule les pieds, corps droit et penché vers l'avant.",
+   "Plie les coudes pour amener le front vers le barreau.",
+   "Tends les bras pour revenir."
+  ],
+  "erreurs": [
+   "Écarter les coudes",
+   "Casser au niveau des hanches"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Body_Tricep_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Body_Tricep_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Body_Tricep_Press",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "gainage-des-avant-bras-aux-mains",
+  "nom": "Gainage : des avant-bras aux mains",
+  "zones": [
+   "bras"
+  ],
+  "muscles": [
+   "triceps",
+   "abdominaux",
+   "avant-bras"
+  ],
+  "materiel": [
+   "poids-corps",
+   "tapis-sol"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "En gainage sur les avant-bras, corps droit.",
+   "Pousse fort dans les paumes.",
+   "Tends les coudes pour soulever les avant-bras.",
+   "Redescends doucement sur les avant-bras."
+  ],
+  "erreurs": [
+   "Hanches qui tombent",
+   "Hanches trop hautes"
+  ],
+  "sollicite": [
+   "poignets"
+  ],
+  "alternativeDouce": "barre-au-front",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Body-Up/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Body-Up/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Body-Up",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "developpe-jm-barre",
+  "nom": "Développé JM (barre)",
+  "zones": [
+   "bras"
+  ],
+  "muscles": [
+   "triceps",
+   "pectoraux",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "barre",
+   "disques",
+   "banc"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le banc, barre au-dessus de toi, prise serrée.",
+   "Coudes près du corps.",
+   "Descends la barre vers le haut de la poitrine en avançant les coudes.",
+   "Pousse avec les triceps pour tendre les bras."
+  ],
+  "erreurs": [
+   "Écarter les coudes",
+   "Charger trop lourd"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "developpe-au-sol-barre",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/JM_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/JM_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "JM_Press",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "developpe-couche-prise-inversee-barre",
+  "nom": "Développé couché prise inversée (barre)",
+  "zones": [
+   "bras"
+  ],
+  "muscles": [
+   "triceps",
+   "pectoraux",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "barre",
+   "disques",
+   "banc"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le banc, barre tenue paumes vers toi, largeur d'épaules.",
+   "Bras tendus au-dessus de la poitrine.",
+   "Descends la barre vers le bas de la poitrine.",
+   "Pousse pour tendre les bras.",
+   "Commence léger : cette prise est moins sûre."
+  ],
+  "erreurs": [
+   "Rebondir sur la poitrine",
+   "Cambrer le dos"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Reverse_Triceps_Bench_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Reverse_Triceps_Bench_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Reverse_Triceps_Bench_Press",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "pronation-de-l-avant-bras-allonge-haltere",
+  "nom": "Pronation de l'avant-bras allongé (haltère)",
+  "zones": [
+   "bras"
+  ],
+  "muscles": [
+   "avant-bras"
+  ],
+  "materiel": [
+   "halteres",
+   "banc"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le ventre sur le banc, un haltère en main.",
+   "Coude plié à 90°, avant-bras pendant à côté du banc.",
+   "Tourne la main paume vers le bas.",
+   "Reviens lentement."
+  ],
+  "erreurs": [
+   "Bouger le coude",
+   "Aller trop vite"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Lying_Pronation/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Lying_Pronation/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Dumbbell_Lying_Pronation",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "supination-de-l-avant-bras-allonge-haltere",
+  "nom": "Supination de l'avant-bras allongé (haltère)",
+  "zones": [
+   "bras"
+  ],
+  "muscles": [
+   "avant-bras"
+  ],
+  "materiel": [
+   "halteres",
+   "banc"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé sur le côté sur le banc, haltère dans la main du dessus.",
+   "Coude plié à 90°, collé au corps.",
+   "Tourne la main paume vers le haut.",
+   "Reviens lentement."
+  ],
+  "erreurs": [
+   "Décoller le coude",
+   "Prendre trop lourd"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Lying_Supination/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Lying_Supination/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Dumbbell_Lying_Supination",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "flexion-des-poignets-barre-derriere-le-dos",
+  "nom": "Flexion des poignets, barre derrière le dos",
+  "zones": [
+   "bras"
+  ],
+  "muscles": [
+   "avant-bras"
+  ],
+  "materiel": [
+   "barre",
+   "disques"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, barre tenue derrière les fesses, bras tendus.",
+   "Paumes tournées vers l'arrière.",
+   "Enroule les poignets pour monter la barre.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Plier les coudes",
+   "Balancer le corps"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Palms-Up_Barbell_Behind_The_Back_Wrist_Curl/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Palms-Up_Barbell_Behind_The_Back_Wrist_Curl/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Standing_Palms-Up_Barbell_Behind_The_Back_Wrist_Curl",
+   "licence": "Unlicense (domaine public)"
+  }
+ },
+ {
+  "id": "epaule-kettlebell-fond-vers-le-haut",
+  "nom": "Épaulé kettlebell fond vers le haut",
+  "zones": [
+   "bras"
+  ],
+  "muscles": [
+   "avant-bras",
+   "biceps",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "kettlebell"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout, kettlebell dans une main.",
+   "Lance-la entre les jambes puis vers l'avant.",
+   "Serre fort la poignée et arrête-la à l'épaule, fond vers le haut.",
+   "Tiens-la droite, puis redescends."
+  ],
+  "erreurs": [
+   "Prise trop molle",
+   "Laisser tomber la cloche"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bottoms-Up_Clean_From_The_Hang_Position/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bottoms-Up_Clean_From_The_Hang_Position/1.jpg"
+  ],
+  "source": {
+   "nom": "free-exercise-db",
+   "id": "Bottoms-Up_Clean_From_The_Hang_Position",
+   "licence": "Unlicense (domaine public)"
+  }
  }
 ]
