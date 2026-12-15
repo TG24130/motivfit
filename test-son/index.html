@@ -85,7 +85,7 @@
 <section>
   <h2>2 · Nos MP3 dans l'app</h2>
   <p>Choisir plusieurs MP3 (dans Fichiers). Ils sont gardés sur le téléphone, même après fermeture.</p>
-  <input type="file" id="files" accept="audio/*" multiple style="font-size:15px;margin:6px 0">
+  <input type="file" id="files" multiple style="font-size:15px;margin:6px 0">
   <p id="lib">—</p>
   <div class="row">
     <button id="play">Lire la playlist</button>
@@ -280,6 +280,7 @@
   $('files').onchange = async (ev) => {
     if (navigator.storage && navigator.storage.persist) { const ok = await navigator.storage.persist(); log('stockage protégé demandé : ' + ok); }
     for (const f of ev.target.files) {
+      if (!/\.(mp3|m4a|aac|wav|aiff?)$/i.test(f.name) && !(f.type || '').startsWith('audio/')) { log('ignoré (pas un son) : ' + f.name); continue; }
       await new Promise((res) => { const t = db.transaction('mp3', 'readwrite'); t.objectStore('mp3').put({ name: f.name, blob: f }); t.oncomplete = res; t.onerror = () => { log('échec stockage ' + f.name + ' : ' + t.error); res(); }; });
     }
     log(ev.target.files.length + ' fichier(s) ajouté(s)'); refresh();
