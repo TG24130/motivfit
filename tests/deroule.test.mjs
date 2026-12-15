@@ -103,7 +103,8 @@ test('fait, passer, précédent, progression et historique', () => {
   m = { ...m, ecoule: 4.6 * 60000 };
   const h = entreeHistorique(s, f, m, new Date('2026-12-15T10:00:00Z'));
   assert.deepEqual(h, { date: '2026-12-15T10:00:00.000Z', seanceId: s.id, seance: 'Lundi', minutes: 5, secondes: 276,
-    exercices: ['x', 'y', 'z'], efforts: 3, complete: true });
+    exercices: ['x', 'y', 'z'], efforts: 3, complete: true,
+    perfs: ['x', 'y', 'z'].map((i) => ({ id: i, series: 1, reps: 10, kg: 0, duree: 0 })) });
 });
 
 test('séance sans rien à faire : file vide, terminée tout de suite', () => {

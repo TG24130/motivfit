@@ -8,6 +8,7 @@
 // Rien d'autre (ni « Repos », ni « Plus que 5 », ni annonce vocale du nom).
 
 import { TRANSITION, etiquettes } from './seance.js';
+import { chargeKg } from './progres.js';
 
 export const PREPARATION = 10; // secondes avant le premier effort (le premier exercice s'affiche en grand)
 export const DECOMPTE = 5;     // bips 5-4-3-2-1
@@ -163,10 +164,23 @@ export function entreeHistorique(seance, file, m, date = new Date()) {
   const ids = [];
   for (const k of m.faits) { const id = file[k].exId; if (id && !ids.includes(id)) ids.push(id); }
   const nbEfforts = file.filter((e) => e.type === 'effort').length;
+  // Performances par exercice fait (pour les records) : séries faites, répétitions, charge en kg, durée d'effort.
+  const perfs = new Map();
+  for (const k of m.faits) {
+    const e = file[k];
+    if (!e.exId) continue;
+    const f = perfs.get(e.exId) || { id: e.exId, series: 0, reps: 0, kg: 0, duree: 0 };
+    f.series++;
+    f.reps = Math.max(f.reps, e.reps || 0);
+    f.kg = Math.max(f.kg, chargeKg(e.charge), chargeKg(e.detail));
+    f.duree = Math.max(f.duree, e.duree || 0);
+    perfs.set(e.exId, f);
+  }
   return {
     date: date.toISOString(), seanceId: seance.id, seance: seance.nom,
     minutes: Math.max(0, Math.round(m.ecoule / 60000)), secondes: Math.round(m.ecoule / 1000),
-    exercices: ids, efforts: m.faits.length, complete: m.faits.length >= nbEfforts
+    exercices: ids, efforts: m.faits.length, complete: m.faits.length >= nbEfforts,
+    perfs: [...perfs.values()]
   };
 }
 

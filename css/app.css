@@ -252,3 +252,31 @@ body.en-seance nav.onglets, body.en-seance #app { display: none; }
 .live-fin .live-seance { margin: 0; font-size: 18px; font-weight: 600; }
 .live-fin .gros-titre { color: var(--acc); }
 @media (max-height: 700px) { .live-photos { height: 120px; } .live-anneau { width: 150px; height: 150px; } .live-anneau b { font-size: 56px; } }
+
+/* ---------- Progrès (étape 8) ---------- */
+.pr-chiffre { padding: 12px; gap: 2px; }
+.pr-chiffre .gros-titre { color: var(--acc); font-size: 22px; white-space: nowrap; }
+.pr-graphe { position: relative; height: 140px; display: flex; align-items: stretch; gap: 8px; padding-bottom: 18px; }
+.pr-objectif { position: absolute; left: 0; right: 0; border-top: 1px dashed #4A4E57; pointer-events: none; }
+.pr-col { flex: 1 1 0; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 3px; position: relative; }
+.pr-barre { width: 100%; min-height: 3px; border-radius: 6px; background: #3A3D45; }
+.pr-barre.ok { background: var(--acc); }
+.pr-barre.encours:not(.ok) { background: repeating-linear-gradient(135deg, #3A3D45 0 6px, #2E3138 6px 12px); }
+.pr-val { font-size: 10px; color: var(--doux); }
+.pr-sem { position: absolute; bottom: -18px; font-size: 10px; color: var(--tres-doux); }
+.pr-record { flex-direction: row; align-items: center; gap: 10px; padding: 12px 14px; }
+.pr-record span:first-child { flex: 1; font-weight: 600; font-size: 14px; }
+.pr-record b { font-family: var(--titre); font-size: 16px; }
+.pr-delta { font-size: 12px; font-weight: 700; color: var(--sur-acc); background: var(--acc); border-radius: 8px; padding: 3px 7px; }
+.pr-trophees { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.pr-trophee { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 4px; border-radius: 16px;
+  background: var(--carte); border: 2px dashed #3A3D45; color: var(--tres-doux); font-size: 11px; text-align: center; line-height: 1.2; }
+.pr-trophee svg { stroke: #4A4E57; }
+.pr-trophee.ok { background: var(--carte2); border: 2px solid var(--acc); color: var(--texte); }
+.pr-trophee.ok svg { stroke: var(--acc); }
+.pr-histo { gap: 0; padding: 4px 16px; }
+.pr-ligne { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--trait); }
+.pr-ligne:last-child { border-bottom: none; }
+.pr-ligne p { font-size: 13px; }
+.pr-etat { font-size: 12px; font-weight: 600; color: var(--doux); border: 1px solid var(--trait); border-radius: 10px; padding: 3px 8px; white-space: nowrap; }
+.pr-etat.ok { color: var(--sur-acc); background: var(--acc); border-color: var(--acc); }

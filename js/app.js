@@ -10,9 +10,10 @@ import { construireFile } from './deroule.js';
 import { lancer } from './seance-en-cours.js';
 import { prechargerMusique, changerOrdre } from './sons.js';
 import { morceauxDe, ajouter, supprimer, place } from './musique-db.js';
+import { totaux, semaines, regularite, serieSemaines, records, trophees, texteMesure, texteDuree } from './progres.js';
 import { trierImports, titreMorceau, taille, ordreValide, ORDRES, MAX_MORCEAUX } from './musique.js';
 
-export const VERSION_APP = '0.5.2';
+export const VERSION_APP = '0.6.0';
 
 let etat = null;
 const app = document.getElementById('app');
@@ -123,16 +124,59 @@ const ecranVide = (titre, etape, texte) => `<div class="ecran">
   <div class="carte vide"><div class="etape">${etape}</div><p>${texte}</p></div>
 </div>`;
 
-function ecranProgres(p) {
-  const total = p.historique.length, minutes = p.historique.reduce((a, s) => a + (s.minutes || 0), 0);
-  return `<div class="ecran">
-    <h1>Progrès de ${esc(p.prenom)}</h1>
+let progresDe = null, historiqueTout = false;
+const TROPHEE = 'M8 4h8v5a4 4 0 01-8 0zM12 13v4M8 20h8M4 5h4M16 5h4';
+
+function objectifMinutes(p) {
+  const s = p.seances.find((x) => x.id === p.seanceDuJour);
+  const parSeance = s ? Math.round(dureeSeance(s) / 60) : 0;
+  return p.seancesParSemaine * (parSeance >= 10 ? parSeance : 30);
+}
+
+function ecranProgres(moi) {
+  const p = etat.profils[progresDe] || moi;
+  const h = p.historique, obj = p.seancesParSemaine, now = new Date();
+  const t = totaux(h), reg = regularite(h, obj, now), serie = serieSemaines(h, obj, now);
+  const choix = Object.values(etat.profils).map((x) => `<button class="puce" data-action="progres-de" data-id="${esc(x.id)}" aria-pressed="${x.id === p.id}"
+    style="${x.id === p.id ? `background:${COULEURS[x.couleur].accent};border-color:${COULEURS[x.couleur].accent}` : ''}">${esc(x.prenom)}</button>`).join('');
+  const acc = COULEURS[p.couleur].accent;
+  const tete = `<div class="entete"><h1>Progrès</h1><div class="puces">${choix}</div></div>`;
+  if (!h.length) return `<div class="ecran" style="--acc:${acc}">${tete}
+    <div class="carte vide"><div class="etape">PAS ENCORE DE SÉANCE</div><p>${p.id === moi.id ? 'Lance ta première séance : tes minutes, ta régularité, tes records et tes trophées apparaîtront ici.' : esc(p.prenom) + ' n’a pas encore fait de séance sur ce téléphone.'}</p></div></div>`;
+  if (!bib) chargerBibliotheque().then(() => bib && routeCourante() === 'progres' && rendre(true));
+  const sem = semaines(h, 8, now), objMin = objectifMinutes(p);
+  const haut = Math.max(objMin, ...sem.map((w) => w.minutes)) * 1.25 || 1;
+  const barres = sem.map((w, i) => {
+    const d = new Date(w.debut);
+    return `<div class="pr-col"><span class="pr-val">${w.minutes || ''}</span><div class="pr-barre${w.minutes >= objMin ? ' ok' : ''}${i === sem.length - 1 ? ' encours' : ''}" style="height:${Math.round(w.minutes / haut * 100)}%"></div>
+      <span class="pr-sem">${d.getDate()}/${d.getMonth() + 1}</span></div>`;
+  }).join('');
+  const recs = records(h).slice(0, 6);
+  const tro = trophees(h, obj, now), gagnes = tro.filter((x) => x.obtenu).length;
+  const liste = [...h].sort((x, y) => new Date(y.date) - new Date(x.date));
+  const vus = historiqueTout ? liste : liste.slice(0, 8);
+  const quand = (d) => new Date(d).toLocaleDateString('fr-FR', { weekday: 'short', day: 'numeric', month: 'short' });
+  return `<div class="ecran" style="--acc:${acc}">${tete}
     <div class="grille3">
-      <div class="carte"><div class="gros-titre" style="color:var(--acc)">${total}</div><p>séances</p></div>
-      <div class="carte"><div class="gros-titre" style="color:var(--acc)">${Math.round(minutes / 60 * 10) / 10} h</div><p>d'effort</p></div>
-      <div class="carte"><div class="gros-titre" style="color:var(--acc)">${Object.keys(p.records).length}</div><p>records</p></div>
+      <div class="carte pr-chiffre"><div class="gros-titre">${t.seances}</div><p>séance${t.seances > 1 ? 's' : ''}</p></div>
+      <div class="carte pr-chiffre"><div class="gros-titre">${t.minutes >= 60 ? Math.floor(t.minutes / 60) + ' h' + (t.minutes % 60 ? ' ' + String(t.minutes % 60).padStart(2, '0') : '') : t.minutes + ' min'}</div><p>d'effort</p></div>
+      <div class="carte pr-chiffre"><div class="gros-titre">${reg} %</div><p>régularité</p></div>
     </div>
-    <div class="carte vide"><div class="etape">ÉTAPE 8</div><p>Courbes, records personnels et trophées arriveront ici dès vos premières séances.</p></div>
+    <div class="carte">
+      <div class="entete"><b>Minutes par semaine</b><span class="date">objectif ${objMin} min</span></div>
+      <div class="pr-graphe"><div class="pr-objectif" style="bottom:${18 + Math.round(objMin / haut * 122)}px"></div>${barres}</div>
+      <p>Objectif : ${obj} séance${obj > 1 ? 's' : ''} par semaine. ${serie.actuelle ? `<b style="color:var(--acc)">${serie.actuelle} semaine${serie.actuelle > 1 ? 's' : ''} d'affilée</b> à l'objectif.` : 'Pas de semaine à l’objectif en cours.'}${serie.meilleure > serie.actuelle ? ` Meilleure série : ${serie.meilleure}.` : ''}</p>
+    </div>
+    <h2>Records personnels</h2>
+    ${recs.length ? recs.map((r) => `<div class="carte pr-record"><span>${esc(nomEx(r.id))}</span><b>${texteMesure(r.mesure, r.val)}</b>${r.delta > 0 ? `<span class="pr-delta">${texteMesure(r.mesure, r.delta, true)}</span>` : ''}</div>`).join('')
+      : '<p>Les records arrivent avec les prochaines séances (répétitions, charges en kg, durées tenues).</p>'}
+    <div class="entete"><h2>Trophées</h2><span class="date">${gagnes} / ${tro.length}</span></div>
+    <div class="pr-trophees">${tro.map((x) => `<div class="pr-trophee${x.obtenu ? ' ok' : ''}" title="${esc(x.texte)}">
+      ${ic(x.obtenu ? TROPHEE : 'M7 11V8a5 5 0 0110 0v3M5 11h14v9H5z', 22)}<span>${esc(x.nom)}</span></div>`).join('')}</div>
+    <h2>Historique</h2>
+    <div class="carte pr-histo">${vus.map((x) => `<div class="pr-ligne"><div><b>${esc(x.seance || 'Séance')}</b><p>${quand(x.date)} · ${texteDuree(x.secondes ?? (x.minutes || 0) * 60)}</p></div>
+      <span class="pr-etat${x.complete ? ' ok' : ''}">${x.complete ? 'complète' : 'arrêtée'}</span></div>`).join('')}</div>
+    ${liste.length > vus.length ? `<button class="bouton secondaire" data-action="historique-tout">Voir les ${liste.length} séances</button>` : ''}
   </div>`;
 }
 
@@ -566,6 +610,8 @@ document.addEventListener('click', (e) => {
       p.zonesSensibles = p.zonesSensibles.includes(id) ? p.zonesSensibles.filter((z) => z !== id) : [...p.zonesSensibles, id];
       sauver(); b.setAttribute('aria-pressed', p.zonesSensibles.includes(id)); break;
     case 'exporter': exporterSauvegarde(); break;
+    case 'progres-de': progresDe = id; historiqueTout = false; rendre(true); break;
+    case 'historique-tout': historiqueTout = true; rendre(true); break;
     case 'musique-ordre':
       p.musique = { ...p.musique, ordre: ordreValide(id) }; changerOrdre(id); sauver();
       document.querySelectorAll('[data-action="musique-ordre"]').forEach((x) => x.setAttribute('aria-pressed', x.dataset.id === id)); break;
