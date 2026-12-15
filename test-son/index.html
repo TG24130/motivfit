@@ -275,6 +275,7 @@
       const p = navigator.storage.persisted ? await navigator.storage.persisted() : false;
       $('quota').textContent = (e.usage / 1048576).toFixed(0) + ' Mo utilisés sur ' + (e.quota / 1048576).toFixed(0) + ' Mo autorisés · protégé : ' + (p ? 'oui' : 'non');
     }
+    queue = list;
     return list;
   };
   $('files').onchange = async (ev) => {
@@ -293,9 +294,13 @@
     player.play().then(() => log('lecture : ' + queue[qi].name)).catch((e) => log('lecture refusée : ' + e.message));
   };
   player.onended = () => playAt(qi + 1);
-  $('play').onclick = async () => { applyMode(); await ensureCtx(); await loadClips();
-    if (!duck) { try { duck = ctx.createGain(); ctx.createMediaElementSource(player).connect(duck).connect(ctx.destination); log('MP3 reliés au mixage'); } catch (e) { duck = null; log('mixage MP3 impossible : ' + e.message); } }
-    queue = await all(); if (!queue.length) { log('aucun MP3'); return; } playAt(qi); };
+  // iPhone : la lecture doit démarrer tout de suite dans le geste (aucune attente avant play()),
+  // sinon iOS la refuse. Pas de branchement Web Audio sur le lecteur (risque de musique muette).
+  $('play').onclick = () => {
+    if (!queue.length) { log('aucun MP3 (attendre la fin du chargement)'); return; }
+    playAt(qi);
+    applyMode(); ensureCtx().then(loadClips).then(loadCoachs);
+  };
   $('pause').onclick = () => player.pause();
   $('next').onclick = () => playAt(qi + 1);
   $('clear').onclick = async () => { if (!confirm('Effacer tous les MP3 de cette page de test ?')) return; player.pause();
