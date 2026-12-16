@@ -7,6 +7,7 @@ const ic = (d, w = 22, plein = false) => `<svg width="${w}" height="${w}" viewBo
 const I = {
   croix: 'M6 6l12 12M18 6L6 18', pause: 'M6 5h4v14H6zM14 5h4v14h-4z', lecture: 'M7 4l13 8-13 8z',
   precedent: 'M18 6L9 12l9 6zM6 6v12', suivant: 'M6 6l9 6-9 6zM18 6v12', coche: 'M5 12l5 5 9-10',
+  stop: 'M6 6h12v12H6z',
   musique: 'M9 18V5l11-2v13M6 21a3 3 0 100-6 3 3 0 000 6zM17 19a3 3 0 100-6 3 3 0 000 6z'
 };
 const PARTIES = { '1': 'Échauf.', '2': 'Calme' };
@@ -106,14 +107,19 @@ function dessiner() {
       <button class="rond enorme" data-a="pause" aria-label="${m.pause ? 'Reprendre' : 'Pause'}">${ic(m.pause ? I.lecture : I.pause, 30, true)}</button>
       <button class="rond grand" data-a="passer" aria-label="Passer">${ic(I.suivant)}</button>
     </div>
+    <button class="live-arreter" data-a="arreter">${ic(I.stop, 16, true)} Arrêter</button>
     <p class="live-musique">${texteMusique()}</p>
     ${m.pause ? '<div class="live-voile">EN PAUSE</div>' : ''}
     ${en.confirmer ? `<div class="live-confirmer" role="alertdialog" aria-label="Arrêter la séance ?"><div>
-      <h2>Arrêter la séance ?</h2><p>Ce qui est déjà fait sera enregistré dans vos progrès.</p>
-      <button class="bouton" data-a="continuer">Continuer la séance</button>
-      <button class="bouton sombre" data-a="stop">Arrêter</button></div></div>` : ''}`;
+      <h2>Arrêter la séance ?</h2>
+      ${dejaFait() ? `<p>${dejaFait()} effort${dejaFait() > 1 ? 's' : ''} déjà fait${dejaFait() > 1 ? 's' : ''}.</p>
+      <button class="bouton" data-a="stop">Arrêter et enregistrer</button>` : '<p>Aucun effort terminé pour l\'instant.</p>'}
+      <button class="bouton sombre" data-a="annuler">Arrêter sans enregistrer</button>
+      <button class="bouton secondaire" data-a="continuer">Continuer la séance</button></div></div>` : ''}`;
   majTemps();
 }
+
+const dejaFait = () => entreeHistorique(en.seance, en.file, en.m).efforts;
 
 const NOMS_SOURCE = { spotify: 'Spotify', deezer: 'Deezer' };
 function texteMusique() {
@@ -158,17 +164,20 @@ function clic(ev) {
     case 'arreter': en.confirmer = true; dessiner(); break;
     case 'continuer': en.confirmer = false; en.dernier = Date.now(); dessiner(); break;
     case 'stop': en.confirmer = false; terminer(false); break;
+    case 'annuler': en.confirmer = false; terminer(false, false); break;
     case 'fermer': fermer(); break;
   }
 }
 
-function terminer(complete) {
+// `garder` : false quand on arrête sans enregistrer (l'activité est annulée).
+function terminer(complete, garder = true) {
   clearInterval(en.boucle);
   son.arreterMusique();
   son.relacherEcran();
   const entree = entreeHistorique(en.seance, en.file, en.m);
-  en.fin = entree.efforts > 0 ? entree : null;
+  en.fin = garder && entree.efforts > 0 ? entree : null;
   if (en.fin) en.enregistrer(en.fin);
+  if (!garder) { fermer(); return; }
   const s = entree.secondes;
   en.el.innerHTML = `<div class="live-fin">
     <span class="live-phase">${complete ? 'SÉANCE TERMINÉE' : 'SÉANCE ARRÊTÉE'}</span>
