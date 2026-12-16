@@ -1,5 +1,6 @@
 import { normaliserSeance } from './seance.js';
 import { normaliserPlanning } from './planning.js';
+import { sourceValide, lienValide } from './musique.js';
 
 // Modèle de données de MotivFit : profils, matériel, état complet de l'app.
 // Aucune donnée personnelle n'est écrite ici : âges, zones sensibles, etc. sont saisis
@@ -79,7 +80,7 @@ export function nouveauProfil(id, prenom, couleur) {
     seanceDuJour: null,
     historique: [],
     records: {},
-    musique: { ordre: 'aleatoire' },
+    musique: { ordre: 'aleatoire', source: 'mp3', spotify: '', deezer: '' }, // source choisie au lancement, liens de playlist
     seancesGardees: [],
     planning: null, // planning de la semaine (js/planning.js), réglé après le choix du profil
     creeLe: new Date().toISOString()
@@ -118,7 +119,9 @@ export function completer(etat) {
     const seancesGardees = (Array.isArray(p.seancesGardees) ? p.seancesGardees : []).map((g) => ({ ...normaliserSeance(g), gardeLe: g.gardeLe || null }));
     const planning = normaliserPlanning(p.planning, seances.map((x) => x.id));
     const seancesParSemaine = Math.min(7, Math.max(1, Number(p.seancesParSemaine) || def.seancesParSemaine));
-    out.profils[id] = { ...def, ...p, materiel, seances, seanceDuJour, seancesGardees, planning, seancesParSemaine };
+    const m = p.musique || {};
+    const musique = { ...def.musique, ...m, source: sourceValide(m.source), spotify: lienValide('spotify', m.spotify), deezer: lienValide('deezer', m.deezer) };
+    out.profils[id] = { ...def, ...p, materiel, seances, seanceDuJour, seancesGardees, planning, seancesParSemaine, musique };
   }
   if (out.profilActif && !out.profils[out.profilActif]) out.profilActif = null;
   out.version = VERSION_DONNEES;

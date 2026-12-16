@@ -16,16 +16,17 @@ const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart
 let en = null; // séance en cours : { seance, file, m, ex, enregistrer, quandFerme, el, boucle, dernier, i, pause, confirmer }
 
 // À appeler directement dans le toucher « Lancer » (son et musique doivent démarrer dans le geste).
-export function lancer({ seance, profil, ex, enregistrer, quandFerme }) {
+export function lancer({ seance, profil, ex, enregistrer, quandFerme, source = 'mp3' }) {
   if (en) return;
   const file = construireFile(seance);
   son.activerSon(son.coachDuProfil(profil));
-  const musique = son.demarrerMusique();
+  // Nos MP3 seulement si choisis : avec Spotify ou Deezer, leur app joue déjà la musique.
+  const musique = source === 'mp3' ? son.demarrerMusique() : false;
   const el = document.createElement('div');
   el.className = 'live'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'Séance en cours');
   document.body.appendChild(el);
   document.body.classList.add('en-seance');
-  en = { seance, file, m: demarrer(file), ex, enregistrer, quandFerme, el, dernier: Date.now(), i: -1, pause: null, confirmer: false, musique, fin: null };
+  en = { seance, file, m: demarrer(file), ex, enregistrer, quandFerme, source, el, dernier: Date.now(), i: -1, pause: null, confirmer: false, musique, fin: null };
   son.garderEcranAllume();
   el.addEventListener('click', clic);
   en.boucle = setInterval(battement, 200);
@@ -83,7 +84,7 @@ function dessiner() {
     <div class="live-haut">
       <button class="rond" data-a="arreter" aria-label="Arrêter la séance">${ic(I.croix, 18)}</button>
       <div class="live-repere">${esc(repere(effort ? e : cible || e))}</div>
-      <div class="live-sono">
+      <div class="live-sono"${en.source === 'mp3' ? '' : ' hidden'}>
         <button class="rond${en.musique && son.musiqueEnCours() ? ' actif' : ''}" data-a="musique" aria-label="Musique : lecture ou pause"${son.nbMorceaux() ? '' : ' disabled'}>${ic(I.musique, 18)}</button>
         ${son.nbMorceaux() > 1 ? `<button class="rond" data-a="morceau" aria-label="Morceau suivant">${ic(I.suivant, 16)}</button>` : ''}
       </div>
@@ -114,7 +115,10 @@ function dessiner() {
   majTemps();
 }
 
+const NOMS_SOURCE = { spotify: 'Spotify', deezer: 'Deezer' };
 function texteMusique() {
+  if (en?.source === 'aucune') return 'Séance sans musique.';
+  if (NOMS_SOURCE[en?.source]) return `Musique : ${NOMS_SOURCE[en.source]}, les bips passent par-dessus. Si elle se coupe, relancez-la depuis le Centre de contrôle.`;
   const n = son.nbMorceaux();
   if (!n) return 'Pas de MP3 pour ce profil (onglet Moi) : lancez Spotify ou Deezer avant la séance, les bips passent par-dessus. Sur iPhone, la musique peut se couper : à vérifier chez vous.';
   const t = son.morceauCourant();
@@ -142,7 +146,7 @@ function clic(ev) {
   switch (b.dataset.a) {
     case 'pause':
       en.m = basculerPause(en.m);
-      if (en.musique) { if (en.m.pause) son.pauseMusique(); else son.demarrerMusique(); }
+      if (en.musique && en.source === 'mp3') { if (en.m.pause) son.pauseMusique(); else son.demarrerMusique(); }
       dessiner(); break;
     case 'fait': appliquer(fait(file, en.m)); break;
     case 'passer': appliquer(passer(file, en.m)); break;

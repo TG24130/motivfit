@@ -54,3 +54,39 @@ export function taille(octets) {
   if (octets >= 1e6) return Math.round(octets / 1e6) + ' Mo';
   return Math.max(1, Math.round(octets / 1e3)) + ' ko';
 }
+
+// ---------- source de la musique choisie au lancement de la séance ----------
+// MotivFit ne pilote pas Spotify ni Deezer (impossible depuis une app web sur iPhone) et ne garde aucun mot de passe :
+// on ouvre leur app (déjà connectée sur le téléphone), sur la playlist dont le lien a été collé une fois.
+export const SOURCES = [
+  { id: 'mp3', nom: 'Mes MP3' },
+  { id: 'spotify', nom: 'Spotify' },
+  { id: 'deezer', nom: 'Deezer' },
+  { id: 'aucune', nom: 'Sans musique' }
+];
+export const sourceValide = (s) => (SOURCES.some((x) => x.id === s) ? s : 'mp3');
+
+// Lien de playlist collé par l'utilisateur : gardé seulement s'il vient bien du service (sinon chaîne vide).
+export function lienValide(source, lien) {
+  const t = String(lien || '').trim();
+  if (!t) return '';
+  try {
+    const u = new URL(t);
+    const ok = source === 'spotify' ? /(^|\.)spotify\.(com|link)$/.test(u.hostname) : source === 'deezer' ? /(^|\.)deezer\.(com|page\.link)$|^dzr\.page\.link$|^link\.deezer\.com$/.test(u.hostname) : false;
+    return ok && u.protocol === 'https:' ? u.href : '';
+  } catch { return ''; }
+}
+
+// Adresse qui ouvre l'app sur le téléphone : sur la playlist si on la connaît, sinon l'app à son accueil.
+export function lienApp(source, lien = '') {
+  const l = lienValide(source, lien);
+  if (source === 'spotify') {
+    const m = l.match(/open\.spotify\.com\/(?:intl-[a-z-]+\/)?(playlist|album|artist|track)\/([A-Za-z0-9]+)/);
+    return m ? `spotify:${m[1]}:${m[2]}` : l || 'spotify:';
+  }
+  if (source === 'deezer') {
+    const m = l.match(/deezer\.com\/(?:[a-z]{2}\/)?(playlist|album|artist|track)\/(\d+)/);
+    return m ? `deezer://www.deezer.com/${m[1]}/${m[2]}` : l || 'deezer://';
+  }
+  return '';
+}

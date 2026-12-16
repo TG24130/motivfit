@@ -10,12 +10,12 @@ import { nouvelleSeance, nouvelleSerie, changerFormat, dupliquer, garderSeance, 
 import { charger, enregistrer, protegerStockage } from './db.js';
 import { construireFile } from './deroule.js';
 import { lancer } from './seance-en-cours.js';
-import { prechargerMusique, changerOrdre } from './sons.js';
+import { prechargerMusique, changerOrdre, nbMorceaux } from './sons.js';
 import { morceauxDe, ajouter, supprimer, place } from './musique-db.js';
 import { totaux, semaines, regularite, serieSemaines, records, trophees, texteMesure, texteDuree } from './progres.js';
-import { trierImports, titreMorceau, taille, ordreValide, ORDRES, MAX_MORCEAUX } from './musique.js';
+import { trierImports, titreMorceau, taille, ordreValide, ORDRES, MAX_MORCEAUX, SOURCES, sourceValide, lienValide, lienApp } from './musique.js';
 
-export const VERSION_APP = '0.7.0';
+export const VERSION_APP = '0.7.1';
 
 let etat = null;
 const app = document.getElementById('app');
@@ -265,7 +265,8 @@ function ecranMoi(p) {
       <div id="musique-liste"><p class="note">Chargement…</p></div>
       <p class="note">Les MP3 ne sont <b>pas</b> dans la sauvegarde exportée (trop gros) : gardez vos fichiers d'origine.
         Sur iPhone, la musique ne baisse pas pendant la voix du coach (Safari ne le permet pas).
-        Sans MP3 : lancez Spotify ou Deezer avant la séance, les bips passent par-dessus ; sur iPhone, la musique peut se couper (à vérifier chez vous).</p>
+        Au lancement d'une séance, vous choisissez : vos MP3, Spotify, Deezer ou sans musique (choix gardé pour la fois suivante).
+        Spotify et Deezer s'ouvrent dans leur app, déjà connectée sur le téléphone : MotivFit ne demande aucun compte. Sur iPhone, leur musique peut se couper (à vérifier chez vous).</p>
     </div>
 
     <div class="carte">
@@ -886,9 +887,51 @@ function lancerSeance(p, sid) {
   if (!s) return;
   if (!construireFile(s).length) { message('Ajoutez des exercices à cette séance avant de la lancer.'); return; }
   if (!bib) chargerBibliotheque();
-  lancer({ seance: s, profil: p, ex: (id) => bib?.parId.get(id),
-    enregistrer: (entree) => { p.historique.push(entree); sauver(); },
-    quandFerme: () => { location.hash = '#/aujourdhui'; rendre(); } });
+  choisirMusique(p, s);
+}
+
+// Avant la séance : d'où vient la musique (nos MP3, Spotify, Deezer ou rien). Le choix est gardé dans le profil.
+// Spotify et Deezer : on ouvre leur app (déjà connectée sur le téléphone), sur la playlist dont le lien a été collé une fois.
+function choisirMusique(p, s) {
+  document.querySelector('.choix-musique')?.remove();
+  const el = document.createElement('div');
+  el.className = 'live-confirmer choix-musique'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'Musique de la séance');
+  const dessiner = () => {
+    const src = sourceValide(p.musique.source), nom = SOURCES.find((x) => x.id === src).nom, n = nbMorceaux();
+    const app = src === 'spotify' || src === 'deezer';
+    el.innerHTML = `<div>
+      <h2>Musique</h2><p>${esc(s.nom)}</p>
+      <div class="puces">${SOURCES.map((x) => `<button class="puce" data-m="source" data-id="${x.id}" aria-pressed="${x.id === src}">${x.nom}</button>`).join('')}</div>
+      ${src === 'mp3' ? `<p class="note">${n ? `${n} morceau${n > 1 ? 'x' : ''} importé${n > 1 ? 's' : ''} pour ${esc(p.prenom)}.` : 'Aucun MP3 pour ce profil : importez-les dans l\'onglet Moi.'}</p>` : ''}
+      ${app ? `<label class="champ">Lien de votre playlist ${nom} <small>facultatif, gardé sur ce téléphone</small>
+          <input data-m="lien" value="${esc(p.musique[src])}" inputmode="url" autocomplete="off" placeholder="Coller le lien ici"></label>
+        <p class="note">Dans ${nom} : playlist › « … » › Partager › Copier le lien. Pas de compte à saisir ici : l'app ${nom} du téléphone reste connectée.</p>
+        <a class="bouton secondaire" href="${esc(lienApp(src, p.musique[src]))}">1. Ouvrir ${nom}${p.musique[src] ? ' sur ma playlist' : ''}</a>
+        <p class="note">2. Lancez la musique, revenez dans MotivFit, puis :</p>` : ''}
+      <button class="bouton" data-m="lancer">${ic(ICONES.lecture, 18)} ${app ? '3. ' : ''}Lancer la séance</button>
+      <button class="bouton sombre" data-m="annuler">Annuler</button></div>`;
+  };
+  el.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-m]');
+    if (!b || b.tagName === 'INPUT') return;
+    if (b.dataset.m === 'source') { p.musique.source = sourceValide(b.dataset.id); sauver(); dessiner(); }
+    else if (b.dataset.m === 'annuler') el.remove();
+    else if (b.dataset.m === 'lancer') {
+      el.remove();
+      // Directement dans le toucher : sur iPhone, son et musique ne démarrent que dans le geste.
+      lancer({ seance: s, profil: p, ex: (id) => bib?.parId.get(id), source: sourceValide(p.musique.source),
+        enregistrer: (entree) => { p.historique.push(entree); sauver(); },
+        quandFerme: () => { location.hash = '#/aujourdhui'; rendre(); } });
+    }
+  });
+  el.addEventListener('change', (e) => {
+    if (e.target.dataset.m !== 'lien') return;
+    const src = p.musique.source, l = lienValide(src, e.target.value);
+    if (e.target.value.trim() && !l) message(`Ce lien n'est pas un lien ${SOURCES.find((x) => x.id === src).nom}.`);
+    p.musique[src] = l; sauver(); dessiner();
+  });
+  dessiner();
+  document.body.appendChild(el);
 }
 
 function modifie(s, redessiner = true) { s.majLe = new Date().toISOString(); sauver(); if (redessiner) rendre(true); }

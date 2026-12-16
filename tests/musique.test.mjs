@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { estMorceau, titreMorceau, trierImports, ordreLecture, suivant, taille, ordreValide, MAX_MORCEAUX } from '../js/musique.js';
+import { estMorceau, titreMorceau, trierImports, ordreLecture, suivant, taille, ordreValide, MAX_MORCEAUX,
+  sourceValide, lienValide, lienApp } from '../js/musique.js';
 
 const f = (...noms) => noms.map((name) => ({ name }));
 const hasardFixe = (...v) => { let i = 0; return () => v[i++ % v.length]; };
@@ -51,4 +52,17 @@ test('taille lisible', () => {
   assert.equal(taille(1_500_000_000), '1,5 Go');
   assert.equal(taille(800), '1 ko');
   assert.equal(taille(undefined), '?');
+});
+test('source de musique : Spotify ou Deezer ouverts sur la playlist collée une fois', () => {
+  assert.equal(sourceValide('deezer'), 'deezer');
+  assert.equal(sourceValide('youtube'), 'mp3');
+  assert.equal(lienApp('spotify', 'https://open.spotify.com/playlist/37i9dQZF1DX76Wlfdnj7AP?si=abc'), 'spotify:playlist:37i9dQZF1DX76Wlfdnj7AP');
+  assert.equal(lienApp('spotify', 'https://open.spotify.com/intl-fr/album/4aawyAB9vmqN3uQ7FjRGTy'), 'spotify:album:4aawyAB9vmqN3uQ7FjRGTy');
+  assert.equal(lienApp('deezer', 'https://www.deezer.com/fr/playlist/1479458365'), 'deezer://www.deezer.com/playlist/1479458365');
+  assert.equal(lienApp('deezer', 'https://link.deezer.com/s/30abcXYZ'), 'https://link.deezer.com/s/30abcXYZ');
+  assert.equal(lienApp('spotify', ''), 'spotify:');
+  assert.equal(lienApp('deezer', 'pas un lien'), 'deezer://');
+  assert.equal(lienValide('spotify', 'https://exemple.com/open.spotify.com/playlist/x'), '');
+  assert.equal(lienValide('deezer', 'javascript:alert(1)'), '');
+  assert.equal(lienApp('mp3'), '');
 });
