@@ -15,7 +15,7 @@ import { morceauxDe, ajouter, supprimer, place } from './musique-db.js';
 import { totaux, semaines, regularite, serieSemaines, records, trophees, texteMesure, texteDuree } from './progres.js';
 import { trierImports, titreMorceau, taille, ordreValide, ORDRES, MAX_MORCEAUX, SOURCES, sourceValide, lienValide, lienApp } from './musique.js';
 
-export const VERSION_APP = '0.7.1';
+export const VERSION_APP = '0.7.2';
 
 let etat = null;
 const app = document.getElementById('app');
@@ -334,6 +334,8 @@ const parties = () => location.hash.replace('#/', '').split('/').map(decodeURICo
 let serieOuverte = null;   // série dépliée dans l'éditeur
 let cible = null;          // { sid, serieId } : où vont les exercices ajoutés depuis la fiche
 let depuisChoix = false;   // fiche ouverte depuis le sélecteur d'exercices
+let retourFiche = null;    // { hash, y, nom } : écran d'où l'on a ouvert une fiche (séance proposée, éditeur…), pour y revenir
+let scrollARendre = null;  // position à retrouver en revenant sur cet écran
 
 function carteSeanceDuJour(p, impose = null, titre = 'Ma séance du jour') {
   const s = impose || seanceDuJour(p);
@@ -561,9 +563,10 @@ function ecranFiche(p, id) {
   const v = variantes(bib, ex, { materiel: p.materiel.filter((m) => m.actif).map((m) => m.id) });
   const manque = ex.materiel.filter((m) => !p.materiel.find((x) => x.id === m)?.actif);
   const c = serieCible(p);
-  const retour = depuisChoix && c ? `#/seances/${encodeURIComponent(c.s.id)}/ajouter/${encodeURIComponent(c.x.id)}` : '#/exercices';
+  const [retour, nomRetour] = depuisChoix && c ? [`#/seances/${encodeURIComponent(c.s.id)}/ajouter/${encodeURIComponent(c.x.id)}`, 'Ajouter des exercices']
+    : retourFiche ? [retourFiche.hash, retourFiche.nom] : ['#/exercices', 'Exercices'];
   return `<div class="ecran fiche">
-    <a class="retour" href="${retour}">${ic(ICONES.retour, 20)} ${depuisChoix && c ? 'Ajouter des exercices' : 'Exercices'}</a>
+    <a class="retour" href="${esc(retour)}" data-action="retour-fiche">${ic(ICONES.retour, 20)} ${esc(nomRetour)}</a>
     ${ex.images.length ? `<div class="photos${ex.images.length > 1 ? ' anime' : ''}" role="img" aria-label="Photos de l'exercice, position de départ et d'arrivée">
       ${ex.images.map((u) => `<img src="${esc(u)}" alt="" decoding="async">`).join('')}</div>`
     : `<div class="photos vide-photo">${ic(ICONES.exercices, 64)}<p>Pas encore de photo pour cet exercice.</p></div>`}
@@ -719,7 +722,8 @@ const idFiche = () => decodeURIComponent(location.hash.split('/')[2] || '');
 
 function rendre(garderScroll = false) {
   const p = profilActif(etat);
-  if (!(r0() === 'exercices' && idFiche())) depuisChoix = false;
+  const surFiche = r0() === 'exercices' && idFiche();
+  if (!surFiche) { depuisChoix = false; retourFiche = null; }
   appliquerTheme(p);
   if (!p) { app.innerHTML = ecranChoixProfil(); document.querySelector('nav.onglets')?.remove(); return; }
   const r = routeCourante();
@@ -732,7 +736,7 @@ function rendre(garderScroll = false) {
     semaine: () => ecranSemaine(p),
     proposer: () => ecranProposer(p, parties()[1])
   };
-  if (r !== 'proposer') prop.pour = null;
+  if (r !== 'proposer' && !surFiche) prop.pour = null; // on garde la proposition le temps de consulter une fiche
   app.innerHTML = ecrans[r]();
   let nav = document.querySelector('nav.onglets');
   if (!nav) { nav = document.createElement('nav'); nav.className = 'onglets'; nav.setAttribute('aria-label', 'Navigation'); document.body.appendChild(nav); }
@@ -740,7 +744,9 @@ function rendre(garderScroll = false) {
   if (r === 'semaine') nav.querySelector('a')?.setAttribute('aria-current', 'page');
   if (r === 'exercices' && !idFiche()) { majCatalogue(p); window.scrollTo(0, cat.scroll || 0); }
   else if (r === 'seances' && parties()[2] === 'ajouter' && document.getElementById('liste-ex')) { majCatalogue(p); if (!garderScroll) window.scrollTo(0, 0); }
+  else if (scrollARendre && scrollARendre.hash === location.hash) window.scrollTo(0, scrollARendre.y);
   else if (!garderScroll) window.scrollTo(0, 0);
+  scrollARendre = null;
   if (r === 'moi') majMusique(p);
 }
 
@@ -1096,6 +1102,18 @@ document.addEventListener('keydown', (e) => {
   const cible2 = [...document.querySelectorAll('[data-poignee]')].find((x) => x.getAttribute('aria-label') === label);
   cible2?.focus(); message(`Position ${nouvelIndex + 1}`);
 });
+
+// Fiche ouverte depuis un autre écran (séance proposée, éditeur, progrès…) : la flèche de retour y ramène.
+const NOMS_RETOUR = { proposer: () => (parties()[1] ? `Séance du ${JOURS[Number(parties()[1])]?.toLowerCase()}` : 'Séance proposée'),
+  seances: () => 'Ma séance', aujourdhui: () => "Aujourd'hui", progres: () => 'Progrès', semaine: () => 'Ma semaine' };
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a[href^="#/exercices/"]');
+  const r = r0();
+  if (a && r !== 'exercices' && !(r === 'seances' && parties()[2] === 'ajouter')) {
+    retourFiche = { hash: location.hash, y: window.scrollY, nom: (NOMS_RETOUR[r] || (() => 'Retour'))() };
+  }
+  if (e.target.closest('[data-action="retour-fiche"]') && retourFiche) scrollARendre = { hash: retourFiche.hash, y: retourFiche.y };
+}, true);
 
 // Mémorise la position dans la liste pour y revenir après la fiche.
 document.addEventListener('click', (e) => {
