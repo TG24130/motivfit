@@ -1,7 +1,9 @@
 // MotivFit — socle de l'application : profils, onglets, réglages, sauvegarde.
 import { etatInitial, completer, profilActif, COULEURS, ZONES_SENSIBLES, NIVEAUX, MATERIEL, ZONES, CATEGORIES } from './modele.js';
 import { preparer, filtrer, alternativeDouce, variantes, zonesTouchees, GROUPES, groupesDe } from './catalogue.js';
-import { silhouette, schemaComplet } from './corps.js';
+import { silhouette, schemaComplet, schemaCliquable } from './corps.js';
+import { proposerSeance, hasard, DUREES } from './proposer.js';
+import { JOURS, semaineVisee, lundiDe, ajouterJours, dateCle, lireDate, basculerJour, prevuLe, minutesPrevues, fichierIcs, indexJour } from './planning.js';
 import { exporter, lire, nomFichier } from './sauvegarde.js';
 import { nouvelleSeance, nouvelleSerie, changerFormat, dupliquer, garderSeance, reprendreSeance, dureeSerie, dureeSeance, formaterDuree,
   etiquettes, resumeSerie, verifier, FORMATS, FORMATS_PAR_ROLE, REGLAGES } from './seance.js';
@@ -13,7 +15,7 @@ import { morceauxDe, ajouter, supprimer, place } from './musique-db.js';
 import { totaux, semaines, regularite, serieSemaines, records, trophees, texteMesure, texteDuree } from './progres.js';
 import { trierImports, titreMorceau, taille, ordreValide, ORDRES, MAX_MORCEAUX } from './musique.js';
 
-export const VERSION_APP = '0.6.2';
+export const VERSION_APP = '0.7.0';
 
 let etat = null;
 const app = document.getElementById('app');
@@ -108,7 +110,8 @@ function ecranAujourdhui(p) {
       <div><div class="gros-titre" style="font-size:17px">${fait} / ${obj} séances cette semaine</div>
         <p>${fait >= obj ? 'Objectif atteint, bravo !' : 'Objectif : ' + obj + ' séances par semaine.'}</p></div>
     </div>
-    ${carteSeanceDuJour(p)}
+    ${carteSemaine(p)}
+    ${cartePrevue(p)}
     <div class="grille3">
       <a class="tuile" href="#/seances">${ic(ICONES.plus, 24)}Composer</a>
       <a class="tuile" href="#/exercices">${ic(ICONES.exercices, 24)}Exercices</a>
@@ -117,6 +120,40 @@ function ecranAujourdhui(p) {
     <a class="carte" href="suivi/" style="text-decoration:none;color:inherit">
       <h2>Construction de l'app</h2><p>Voir où en est le projet et ce qu'il reste à faire →</p></a>
   </div>`;
+}
+
+// Les 7 jours de la semaine : prévus (cerclés), faits (pleins), aujourd'hui souligné.
+function carteSemaine(p) {
+  const l = lundiDe(new Date()), auj = indexJour(new Date());
+  const faits = new Set(p.historique.filter((h) => new Date(h.date) >= l).map((h) => indexJour(h.date)));
+  const actif = p.planning && lireDate(p.planning.debut) <= l;
+  const prevus = new Set(actif ? p.planning.jours.map((x) => x.j) : []);
+  const suite = p.planning && !actif ? `<p class="note">Planning à partir du ${esc(dateCourte(lireDate(p.planning.debut)))}.</p>` : '';
+  return `<a class="carte lien-carte" href="#/semaine">
+    <div class="entete"><h2>Ma semaine</h2><span class="date">${p.planning?.jours.length ? 'Modifier' : 'Régler'} →</span></div>
+    <div class="jours-semaine">${JOURS.map((j, i) => `<span class="${[prevus.has(i) ? 'prevu' : '', faits.has(i) ? 'fait' : '', i === auj ? 'auj' : ''].join(' ')}"
+      aria-label="${j}${prevus.has(i) ? ', séance prévue' : ''}${faits.has(i) ? ', séance faite' : ''}">${j[0]}</span>`).join('')}</div>
+    ${p.planning?.jours.length ? suite : '<p class="note">Choisissez vos jours de séance et recevez un rappel la veille à 18 h.</p>'}</a>`;
+}
+
+// Ce qui est prévu aujourd'hui : une de mes séances, ou une séance proposée par l'app.
+function cartePrevue(p) {
+  const x = prevuLe(p.planning);
+  const s = x?.seance && p.seances.find((y) => y.id === x.seance);
+  if (!x) {
+    const prochain = p.planning?.jours.find((y) => y.j > indexJour(new Date())) || p.planning?.jours[0];
+    return `${p.planning?.jours.length && prochain ? `<p class="note centre">Pas de séance prévue aujourd'hui. Prochaine : ${JOURS[prochain.j].toLowerCase()}.</p>` : ''}${carteSeanceDuJour(p)}`;
+  }
+  if (s) return carteSeanceDuJour(p, s, "Prévu aujourd'hui");
+  const auto = seanceAuto(p, x);
+  if (!auto) { chargerBibliotheque().then(() => bib && routeCourante() === 'aujourdhui' && rendre(true)); return '<div class="carte accent"><p>Préparation de la séance…</p></div>'; }
+  const lettres = etiquettes(auto);
+  return `<div class="carte accent">
+    <h2 style="color:inherit">Prévu aujourd'hui · proposé par l'app</h2>
+    <div class="gros-titre">${esc(auto.nom)}</div>
+    <p>${formaterDuree(dureeSeance(auto))} · ${auto.series.map((y, i) => `${lettres[i]}. ${esc(y.nom)}`).join(' → ')}</p>
+    <button class="bouton sombre" data-action="auto-lancer">${ic(ICONES.lecture, 18)} Lancer</button>
+    <button class="lien-sombre" data-action="auto-garder" style="background:none;border:none">Voir, modifier et garder dans mes séances</button></div>`;
 }
 
 const ecranVide = (titre, etape, texte) => `<div class="ecran">
@@ -128,6 +165,10 @@ let progresDe = null, historiqueTout = false;
 const TROPHEE = 'M8 4h8v5a4 4 0 01-8 0zM12 13v4M8 20h8M4 5h4M16 5h4';
 
 function objectifMinutes(p) {
+  if (p.planning?.jours.length) {
+    const m = minutesPrevues(p.planning, (id) => { const x = p.seances.find((y) => y.id === id); return x ? Math.round(dureeSeance(x) / 60) : 30; });
+    if (m >= 10) return m;
+  }
   const s = p.seances.find((x) => x.id === p.seanceDuJour);
   const parSeance = s ? Math.round(dureeSeance(s) / 60) : 0;
   return p.seancesParSemaine * (parSeance >= 10 ? parSeance : 30);
@@ -190,7 +231,8 @@ function ecranMoi(p) {
       <label class="champ">Prénom<input data-champ="prenom" value="${esc(p.prenom)}" maxlength="30" autocomplete="off"></label>
       <label class="champ">Année de naissance<input data-champ="anneeNaissance" inputmode="numeric" maxlength="4" value="${esc(p.anneeNaissance || '')}" placeholder="ex. 1971"></label>
       <label class="champ">Niveau<select data-champ="niveau">${NIVEAUX.map((n) => `<option value="${n.id}"${n.id === p.niveau ? ' selected' : ''}>${n.nom}</option>`).join('')}</select></label>
-      <label class="champ">Séances par semaine<select data-champ="seancesParSemaine">${[2, 3, 4, 5].map((n) => `<option${n === p.seancesParSemaine ? ' selected' : ''}>${n}</option>`).join('')}</select></label>
+      <a class="bouton secondaire" href="#/semaine">Ma semaine : jours et séances prévues</a>
+      <label class="champ">Séances par semaine<select data-champ="seancesParSemaine">${[1, 2, 3, 4, 5, 6].map((n) => `<option${n === p.seancesParSemaine ? ' selected' : ''}>${n}</option>`).join('')}</select></label>
       <div class="champ">Couleur<div class="puces">${Object.entries(COULEURS).map(([id, c]) =>
         `<button class="puce" data-action="couleur" data-id="${id}" aria-pressed="${p.couleur === id}">${c.nom}</button>`).join('')}</div></div>
     </div>
@@ -292,8 +334,8 @@ let serieOuverte = null;   // série dépliée dans l'éditeur
 let cible = null;          // { sid, serieId } : où vont les exercices ajoutés depuis la fiche
 let depuisChoix = false;   // fiche ouverte depuis le sélecteur d'exercices
 
-function carteSeanceDuJour(p) {
-  const s = seanceDuJour(p);
+function carteSeanceDuJour(p, impose = null, titre = 'Ma séance du jour') {
+  const s = impose || seanceDuJour(p);
   if (!s) return `<div class="carte accent">
     <h2 style="color:inherit">Ma séance du jour</h2>
     <div class="gros-titre">Aucune séance</div>
@@ -301,7 +343,7 @@ function carteSeanceDuJour(p) {
     <button class="bouton sombre" data-action="seance-nouvelle">${ic(ICONES.plus, 18)} Composer ma séance</button></div>`;
   const lettres = etiquettes(s), av = verifier(s).filter((a) => a.type === 'echauffement');
   return `<div class="carte accent">
-    <h2 style="color:inherit">Ma séance du jour</h2>
+    <h2 style="color:inherit">${titre}</h2>
     <div class="gros-titre">${esc(s.nom)}</div>
     <p>${s.series.length} série${s.series.length > 1 ? 's' : ''} enchaînée${s.series.length > 1 ? 's' : ''} · ${formaterDuree(dureeSeance(s))}</p>
     <p>${s.series.map((x, i) => `${lettres[i]}. ${esc(x.nom)}`).join(' → ')}</p>
@@ -323,6 +365,7 @@ function ecranSeances(p) {
       <button class="bouton-lancer" data-action="lancer" data-id="${esc(s.id)}" aria-label="Lancer « ${esc(s.nom)} »">${ic(ICONES.lecture, 20)}</button></div></div>`).join('')
     : `<div class="carte vide"><p>Aucune séance pour l'instant. Une séance enchaîne des séries : échauffement, circuit, séries × répétitions, Tabata, retour au calme.</p></div>`}
     <button class="ajout-serie" data-action="seance-nouvelle">+ Nouvelle séance</button>
+    <a class="ajout-serie" href="#/proposer">Laisser l'app proposer une séance</a>
     ${p.seances.length ? '<p class="note centre">Appui long sur une séance : la garder de côté. Tirer vers la gauche : la supprimer.</p>' : ''}
     ${p.seancesGardees.length ? `<h2 class="titre-partie">Séances gardées</h2>
     ${p.seancesGardees.map((g) => `<div class="carte gardee">
@@ -544,10 +587,131 @@ function ecranFiche(p, id) {
   </div>`;
 }
 
+// ---------- ma semaine (planning) ----------
+const dateCourte = (d) => d.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
+const nomsGroupes = (ids) => (ids.length ? GROUPES.filter((g) => ids.includes(g.id)).map((g) => g.nom.split(' /')[0]).join(', ') : 'corps entier');
+const debutPlanning = (p) => (p.planning ? lireDate(p.planning.debut) : semaineVisee());
+
+function ecranSemaine(p) {
+  const pl = p.planning || { debut: dateCle(semaineVisee()), jours: [] };
+  const debut = lireDate(pl.debut), cetteSemaine = lundiDe(new Date()), prochaine = ajouterJours(cetteSemaine, 7);
+  const coches = pl.jours.map((x) => x.j), nb = p.seancesParSemaine;
+  const jourCarte = (x) => {
+    const s = x.seance && p.seances.find((y) => y.id === x.seance);
+    return `<div class="carte">
+      <h2>${JOURS[x.j]}</h2>
+      <label class="champ">Séance prévue<select data-sem-seance="${x.j}">
+        <option value=""${s ? '' : ' selected'}>Laisser l'app proposer</option>
+        ${p.seances.map((y) => `<option value="${esc(y.id)}"${s === y ? ' selected' : ''}>${esc(y.nom)} · ${formaterDuree(dureeSeance(y))}</option>`).join('')}
+      </select></label>
+      ${s ? '' : `<p>${esc(nomsGroupes(x.groupes))} · ${x.duree} min</p>
+        <a class="bouton secondaire" href="#/proposer/${x.j}">Choisir les zones et la durée</a>`}
+    </div>`;
+  };
+  return `<div class="ecran">
+    <a class="retour" href="#/aujourdhui">${ic(ICONES.retour, 20)} Aujourd'hui</a>
+    <div><h1>Ma semaine</h1><span class="date">Séances de ${esc(p.prenom)}, chaque semaine à partir du ${esc(dateCourte(debut))}</span></div>
+    <div class="carte"><h2>Quelle semaine ?</h2><div class="puces">
+      ${puce('sem-debut', dateCle(cetteSemaine), pl.debut === dateCle(cetteSemaine), 'Cette semaine')}
+      ${puce('sem-debut', dateCle(prochaine), pl.debut === dateCle(prochaine), 'Semaine prochaine')}</div>
+      <p class="note">À partir du vendredi, l'app propose la semaine suivante.</p></div>
+    <div class="carte"><h2>Combien de séances ?</h2><div class="puces">
+      ${[1, 2, 3, 4, 5, 6].map((n) => puce('sem-nombre', n, n === nb, String(n))).join('')}</div></div>
+    <div class="carte"><h2>Quels jours ?</h2><div class="puces jours">
+      ${JOURS.map((j, i) => puce('sem-jour', i, coches.includes(i), j.slice(0, 3))).join('')}</div>
+      ${coches.length && coches.length !== nb ? `<p class="note">${coches.length} jour${coches.length > 1 ? 's' : ''} coché${coches.length > 1 ? 's' : ''} pour ${nb} séance${nb > 1 ? 's' : ''} souhaitée${nb > 1 ? 's' : ''}.</p>` : ''}</div>
+    ${pl.jours.map(jourCarte).join('')}
+    ${pl.jours.length ? `<div class="carte"><h2>Rappel la veille à 18 h</h2>
+      <p>Ajoutez vos séances au Calendrier de l'iPhone : il vous préviendra à l'écran la veille à 18 h.</p>
+      <button class="bouton" data-action="sem-calendrier">Ajouter à mon calendrier</button>
+      <button class="bouton secondaire" data-action="sem-partager">Envoyer le fichier (mail, Fichiers…)</button>
+      <p class="note">Le calendrier reçoit la semaine à venir (jours déjà passés exclus). Refaites-le chaque semaine ou après un changement.</p></div>` : ''}
+    <a class="bouton" href="#/aujourdhui">Terminé</a>
+  </div>`;
+}
+
+// Séance proposée par l'app pour un jour du planning : la même toute la journée (graine = date + profil + critères).
+let cacheAuto = null;
+function seanceAuto(p, x, date = new Date()) {
+  if (!bib) return null;
+  const cle = `${p.id}|${dateCle(date)}|${x.groupes.join()}|${x.duree}|${p.niveau}|${p.zonesSensibles.join()}`;
+  if (cacheAuto?.cle !== cle) cacheAuto = { cle, s: proposerSeance(bib, critereProfil(p, { groupes: x.groupes, duree: x.duree, rnd: hasard(cle) })) };
+  return cacheAuto.s;
+}
+const critereProfil = (p, o) => ({ ...o, materiel: p.materiel.filter((m) => m.actif).map((m) => m.id), niveau: p.niveau, zonesSensibles: p.zonesSensibles });
+
+function texteCalendrier(p) {
+  const pl = p.planning, maintenant = new Date();
+  const lundi = new Date(Math.max(lireDate(pl.debut), semaineVisee(maintenant)));
+  const jours = pl.jours.map((x) => {
+    const s = x.seance && p.seances.find((y) => y.id === x.seance);
+    return { j: x.j, titre: s ? `${s.nom} (${formaterDuree(dureeSeance(s))})` : `Séance proposée, ${x.duree} min (${nomsGroupes(x.groupes)})`,
+      description: `Séance de ${p.prenom}. Ouvrez MotivFit pour la lancer.` };
+  });
+  return fichierIcs({ profil: p, lundi, jours, maintenant });
+}
+
+async function envoyerCalendrier(p, partager) {
+  const { texte, nombre } = texteCalendrier(p);
+  if (!nombre) { message('Aucune séance à venir cette semaine.'); return; }
+  const fichier = new File([texte], `motivfit-${p.id}-semaine.ics`, { type: 'text/calendar' });
+  if (partager && navigator.canShare?.({ files: [fichier] })) {
+    try { await navigator.share({ files: [fichier], title: 'Séances MotivFit' }); return; } catch (e) { if (e.name === 'AbortError') return; }
+  }
+  // Ouvrir le fichier : Safari sur iPhone propose « Ajouter tout » au Calendrier.
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(fichier);
+  if (partager) a.download = fichier.name;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+  message(`${nombre} séance${nombre > 1 ? 's' : ''} envoyée${nombre > 1 ? 's' : ''} au calendrier.`);
+}
+
+// ---------- séance proposée par l'app ----------
+const prop = { pour: null, groupes: [], duree: 40, graine: 1, seance: null };
+
+function ecranProposer(p, jourTexte) {
+  const j = jourTexte === undefined || jourTexte === '' ? null : Number(jourTexte);
+  const x = j !== null ? p.planning?.jours.find((y) => y.j === j) : null;
+  if (j !== null && !x) return ecranSemaine(p);
+  const pour = `${p.id}/${j ?? 'libre'}`;
+  if (prop.pour !== pour) Object.assign(prop, { pour, groupes: x ? [...x.groupes] : [], duree: x ? x.duree : 40, graine: 1 });
+  if (!bib) { chargerBibliotheque().then(() => bib && rendre(true)); return `<div class="ecran"><p>Chargement…</p></div>`; }
+  const s = prop.seance = proposerSeance(bib, critereProfil(p, { groupes: prop.groupes, duree: prop.duree, rnd: hasard(`${pour}|${prop.groupes.join()}|${prop.duree}|${prop.graine}`) }));
+  const lettres = etiquettes(s);
+  return `<div class="ecran">
+    <a class="retour" href="${j !== null ? '#/semaine' : '#/seances'}">${ic(ICONES.retour, 20)} ${j !== null ? 'Ma semaine' : 'Séances'}</a>
+    <div><h1>${j !== null ? `Séance du ${JOURS[j].toLowerCase()}` : 'Séance proposée'}</h1><span class="date">L'app compose une séance équilibrée pour ${esc(p.prenom)}</span></div>
+    <div class="carte"><h2>1. Zones à travailler</h2>
+      <p>Touchez les muscles sur le schéma (face à gauche, dos à droite).</p>
+      <div class="centre-schema">${schemaCliquable(prop.groupes)}</div>
+      <div class="puces">${GROUPES.map((g) => puce('prop-groupe', g.id, prop.groupes.includes(g.id), g.nom.split(' /')[0])).join('')}</div>
+      <p class="note">${prop.groupes.length ? `${prop.groupes.length} zone${prop.groupes.length > 1 ? 's' : ''} choisie${prop.groupes.length > 1 ? 's' : ''}.` : 'Aucune zone : séance corps entier.'}</p></div>
+    <div class="carte"><h2>2. Durée</h2><div class="puces">${DUREES.map((d) => puce('prop-duree', d, prop.duree === d, `${d} min`)).join('')}</div></div>
+    <div class="carte"><h2>3. ${j !== null ? 'Exemple de séance' : 'Ma séance'} · ${formaterDuree(dureeSeance(s))}</h2>
+      ${s.series.map((y, i) => `<div><b>${lettres[i]}. ${esc(y.nom)}</b> <span class="meta-ex">${esc(resumeSerie(y))}</span>
+        <p>${y.exercices.map((e) => `<a href="#/exercices/${encodeURIComponent(e.id)}">${esc(nomEx(e.id))}</a>`).join(' · ')}</p></div>`).join('')}
+      <button class="bouton secondaire" data-action="prop-autre">Autre proposition</button></div>
+    ${j !== null ? `<button class="bouton" data-action="prop-valider">Laisser l'app proposer le ${JOURS[j].toLowerCase()}</button>
+      <p class="note">Le jour venu, Aujourd'hui affiche une séance neuve avec ces zones et cette durée.</p>
+      <button class="bouton secondaire" data-action="prop-garder-jour">Garder cette séance-ci pour le ${JOURS[j].toLowerCase()}</button>`
+    : `<button class="bouton" data-action="prop-lancer">${ic(ICONES.lecture, 18)} Lancer maintenant</button>
+      <button class="bouton secondaire" data-action="prop-enregistrer">Enregistrer dans mes séances et modifier</button>`}
+  </div>`;
+}
+
+// Ajoute la séance proposée à « Mes séances » (nouvelle copie modifiable dans l'éditeur).
+function garderProposee(p, s) {
+  const copie = dupliquer(s); copie.nom = s.nom; delete copie.proposee;
+  p.seances.push(copie); if (!p.seanceDuJour) p.seanceDuJour = copie.id;
+  return copie;
+}
+
 // ---------- rendu ----------
+const ROUTES_HORS_ONGLETS = ['semaine', 'proposer'];
 function routeCourante() {
   const r = location.hash.replace('#/', '').split('/')[0];
-  return ONGLETS.some((o) => o.id === r) ? r : 'aujourdhui';
+  return ONGLETS.some((o) => o.id === r) || ROUTES_HORS_ONGLETS.includes(r) ? r : 'aujourdhui';
 }
 const r0 = () => location.hash.replace('#/', '').split('/')[0];
 const idFiche = () => decodeURIComponent(location.hash.split('/')[2] || '');
@@ -563,12 +727,16 @@ function rendre(garderScroll = false) {
     seances: () => { const [, sid, mode, serieId] = parties(); return !sid ? ecranSeances(p) : mode === 'ajouter' ? ecranChoix(p, sid, serieId) : ecranComposer(p, sid); },
     exercices: () => (idFiche() ? ecranFiche(p, idFiche()) : ecranExercices(p)),
     progres: () => ecranProgres(p),
-    moi: () => ecranMoi(p)
+    moi: () => ecranMoi(p),
+    semaine: () => ecranSemaine(p),
+    proposer: () => ecranProposer(p, parties()[1])
   };
+  if (r !== 'proposer') prop.pour = null;
   app.innerHTML = ecrans[r]();
   let nav = document.querySelector('nav.onglets');
   if (!nav) { nav = document.createElement('nav'); nav.className = 'onglets'; nav.setAttribute('aria-label', 'Navigation'); document.body.appendChild(nav); }
   nav.innerHTML = ONGLETS.map((o) => `<a href="#/${o.id}"${o.id === r ? ' aria-current="page"' : ''}>${ic(ICONES[o.id])}${o.nom}</a>`).join('');
+  if (r === 'semaine') nav.querySelector('a')?.setAttribute('aria-current', 'page');
   if (r === 'exercices' && !idFiche()) { majCatalogue(p); window.scrollTo(0, cat.scroll || 0); }
   else if (r === 'seances' && parties()[2] === 'ajouter' && document.getElementById('liste-ex')) { majCatalogue(p); if (!garderScroll) window.scrollTo(0, 0); }
   else if (!garderScroll) window.scrollTo(0, 0);
@@ -604,7 +772,42 @@ document.addEventListener('click', (e) => {
   const p = profilActif(etat), id = b.dataset.id;
   switch (b.dataset.action) {
     case 'choisir-profil':
-      etat.profilActif = id; sauver(); protegerStockage(); prechargerMusique(profilActif(etat)); location.hash = '#/aujourdhui'; rendre(); break;
+      etat.profilActif = id; sauver(); protegerStockage(); prechargerMusique(profilActif(etat));
+      // Étape suivante du choix du profil : régler sa semaine.
+      if (location.hash === '#/semaine') rendre(); else location.hash = '#/semaine';
+      break;
+    case 'sem-debut': p.planning = { ...(p.planning || { jours: [] }), debut: id }; sauver(); rendre(true); break;
+    case 'sem-nombre': p.seancesParSemaine = Number(id); sauver(); rendre(true); break;
+    case 'sem-jour':
+      p.planning = basculerJour(p.planning, Number(id), p.planning?.debut || dateCle(semaineVisee()));
+      if (p.planning.jours.length > p.seancesParSemaine) p.seancesParSemaine = p.planning.jours.length;
+      sauver(); rendre(true); break;
+    case 'sem-calendrier': envoyerCalendrier(p, false); break;
+    case 'sem-partager': envoyerCalendrier(p, true); break;
+    case 'prop-groupe':
+      prop.groupes = prop.groupes.includes(id) ? prop.groupes.filter((g) => g !== id) : [...prop.groupes, id]; prop.graine = 1; rendre(true); break;
+    case 'prop-duree': prop.duree = Number(id); prop.graine = 1; rendre(true); break;
+    case 'prop-autre': prop.graine++; rendre(true); break;
+    case 'prop-lancer': if (prop.seance) lancerSeance(p, prop.seance); break;
+    case 'prop-enregistrer': {
+      if (!prop.seance) break;
+      const c = garderProposee(p, prop.seance); sauver(); message('Séance enregistrée dans « Mes séances ».');
+      serieOuverte = null; location.hash = `#/seances/${encodeURIComponent(c.id)}`; break;
+    }
+    case 'prop-valider': case 'prop-garder-jour': {
+      const x = p.planning?.jours.find((y) => y.j === Number(parties()[1]));
+      if (!x) break;
+      if (b.dataset.action === 'prop-valider') Object.assign(x, { seance: null, groupes: [...prop.groupes], duree: prop.duree });
+      else { x.seance = garderProposee(p, prop.seance).id; message('Séance ajoutée à « Mes séances » et prévue ce jour-là.'); }
+      sauver(); location.hash = '#/semaine'; break;
+    }
+    case 'auto-lancer': { const x = prevuLe(p.planning), s = x && seanceAuto(p, x); if (s) lancerSeance(p, s); break; }
+    case 'auto-garder': {
+      const x = prevuLe(p.planning), s = x && seanceAuto(p, x);
+      if (!s) break;
+      const c = garderProposee(p, s); p.seanceDuJour = c.id; sauver();
+      message('Séance enregistrée dans « Mes séances ».'); location.hash = `#/seances/${encodeURIComponent(c.id)}`; break;
+    }
     case 'couleur': p.couleur = id; sauver(); rendre(); break;
     case 'zone':
       p.zonesSensibles = p.zonesSensibles.includes(id) ? p.zonesSensibles.filter((z) => z !== id) : [...p.zonesSensibles, id];
@@ -679,7 +882,7 @@ document.addEventListener('click', (e) => {
 // Enregistre une modification de séance et rafraîchit l'écran sans perdre la position.
 // Lance une séance : appelé directement dans le toucher (son et musique démarrent dans le geste sur iPhone).
 function lancerSeance(p, sid) {
-  const s = p.seances.find((x) => x.id === sid);
+  const s = typeof sid === 'object' ? sid : p.seances.find((x) => x.id === sid);
   if (!s) return;
   if (!construireFile(s).length) { message('Ajoutez des exercices à cette séance avant de la lancer.'); return; }
   if (!bib) chargerBibliotheque();
@@ -866,6 +1069,11 @@ document.addEventListener('change', (e) => {
   if (!p) return;
   if (t.id === 'fichier-import' && t.files[0]) { importerSauvegarde(t.files[0]); t.value = ''; return; }
   if (t.id === 'fichier-musique' && t.files.length) { const f = [...t.files]; t.value = ''; importerMusique(p, f); return; }
+  if (t.dataset.semSeance !== undefined) {
+    const x = p.planning?.jours.find((y) => y.j === Number(t.dataset.semSeance));
+    if (x) { x.seance = t.value || null; sauver(); rendre(true); }
+    return;
+  }
   if (t.dataset.action === 'materiel') { p.materiel.find((m) => m.id === t.dataset.id).actif = t.checked; sauver(); return; }
   if (t.dataset.action === 'charges') {
     const vals = t.value.split(/[;,\s]+/).map((x) => parseFloat(x.replace(',', '.'))).filter((x) => x > 0 && x < 500);

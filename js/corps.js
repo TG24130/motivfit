@@ -30,9 +30,9 @@ const DOS = [
   ['mollets', '<ellipse cx="38.5" cy="180" rx="6" ry="15"/><ellipse cx="61.5" cy="180" rx="6" ry="15"/>']
 ];
 
-function figure(vue, actifs, dx = 0) {
+function figure(vue, actifs, dx = 0, action = '') {
   const muscles = (vue === 'dos' ? DOS : FACE).map(([g, f]) =>
-    `<g fill="${actifs.includes(g) ? 'var(--acc)' : '#3A3D45'}">${f}</g>`).join('');
+    `<g fill="${actifs.includes(g) ? 'var(--acc)' : '#3A3D45'}"${action ? ` data-action="${action}" data-id="${g}"` : ''}>${f}</g>`).join('');
   return `<g transform="translate(${dx} 0)"><g fill="#24272E" stroke="#24272E">${BASE}</g>${muscles}</g>`;
 }
 
@@ -49,3 +49,7 @@ export function silhouette(vue, actifs = [], taille = 64) {
 // Face + dos côte à côte : résumé de ce que travaille une séance.
 export const schemaComplet = (actifs = [], hauteur = 160) =>
   `<svg width="${hauteur * 200 / 220}" height="${hauteur}" viewBox="0 0 200 220" role="img" aria-label="Schéma du corps : muscles travaillés en couleur">${figure('face', actifs)}${figure('dos', actifs, 100)}</svg>`;
+
+// Face + dos qu'on touche pour choisir les groupes : chaque muscle porte data-action / data-id.
+export const schemaCliquable = (actifs = [], action = 'prop-groupe', hauteur = 260) =>
+  `<svg class="schema-clic" width="${Math.round(hauteur * 200 / 220)}" height="${hauteur}" viewBox="0 0 200 220" role="img" aria-label="Schéma du corps à toucher : face à gauche, dos à droite">${figure('face', actifs, 0, action)}${figure('dos', actifs, 100, action)}</svg>`;

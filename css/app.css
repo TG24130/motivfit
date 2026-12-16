@@ -280,3 +280,16 @@ body.en-seance nav.onglets, body.en-seance #app { display: none; }
 .pr-ligne p { font-size: 13px; }
 .pr-etat { font-size: 12px; font-weight: 600; color: var(--doux); border: 1px solid var(--trait); border-radius: 10px; padding: 3px 8px; white-space: nowrap; }
 .pr-etat.ok { color: var(--sur-acc); background: var(--acc); border-color: var(--acc); }
+
+/* Ma semaine (étape 9 bis) */
+.jours-semaine { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
+.jours-semaine span { height: 36px; border-radius: 18px; display: flex; align-items: center; justify-content: center; font-weight: 700;
+  font-size: 14px; color: var(--doux); background: var(--carte2); border: 1.5px solid transparent; }
+.jours-semaine .prevu { border-color: var(--acc); color: var(--texte); }
+.jours-semaine .fait { background: var(--acc); color: var(--sur-acc); }
+.jours-semaine .auj { text-decoration: underline; text-underline-offset: 4px; }
+.puces.jours .puce { min-width: 52px; justify-content: center; }
+.centre-schema { display: flex; justify-content: center; }
+.schema-clic g[data-action] { cursor: pointer; }
+.schema-clic g[data-action]:hover { opacity: .85; }
+a.ajout-serie { text-decoration: none; display: flex; align-items: center; justify-content: center; }

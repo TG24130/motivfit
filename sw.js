@@ -1,9 +1,9 @@
 // Service worker de MotivFit : l'app s'ouvre même sans réseau.
 // Incrémenter CACHE_NAME à chaque livraison.
-const CACHE_NAME = 'motivfit-v14';
+const CACHE_NAME = 'motivfit-v15';
 const FICHIERS = ['./', './index.html', './manifest.webmanifest', './css/app.css',
   './js/app.js', './js/modele.js', './js/catalogue.js', './js/seance.js', './js/corps.js', './js/sauvegarde.js', './js/db.js',
-  './js/deroule.js', './js/sons.js', './js/seance-en-cours.js', './js/musique.js', './js/musique-db.js', './js/progres.js', './sons/coach-thierry.mp3', './sons/coach-severine.mp3',
+  './js/deroule.js', './js/sons.js', './js/seance-en-cours.js', './js/musique.js', './js/musique-db.js', './js/progres.js', './js/planning.js', './js/proposer.js', './sons/coach-thierry.mp3', './sons/coach-severine.mp3',
   './icones/icone-192.png', './icones/apple-touch-icon.png',
   // Bibliothèque d'exercices (les photos restent distantes).
   './donnees/index.json', ...['abdos', 'bras', 'complements', 'corps-entier', 'dos', 'epaules', 'espalier', 'jambes', 'mobilite', 'poitrine']

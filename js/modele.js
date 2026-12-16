@@ -1,4 +1,5 @@
 import { normaliserSeance } from './seance.js';
+import { normaliserPlanning } from './planning.js';
 
 // Modèle de données de MotivFit : profils, matériel, état complet de l'app.
 // Aucune donnée personnelle n'est écrite ici : âges, zones sensibles, etc. sont saisis
@@ -80,6 +81,7 @@ export function nouveauProfil(id, prenom, couleur) {
     records: {},
     musique: { ordre: 'aleatoire' },
     seancesGardees: [],
+    planning: null, // planning de la semaine (js/planning.js), réglé après le choix du profil
     creeLe: new Date().toISOString()
   };
 }
@@ -114,7 +116,9 @@ export function completer(etat) {
     const seances = (Array.isArray(p.seances) ? p.seances : []).map(normaliserSeance);
     const seanceDuJour = seances.some((s) => s.id === p.seanceDuJour) ? p.seanceDuJour : null;
     const seancesGardees = (Array.isArray(p.seancesGardees) ? p.seancesGardees : []).map((g) => ({ ...normaliserSeance(g), gardeLe: g.gardeLe || null }));
-    out.profils[id] = { ...def, ...p, materiel, seances, seanceDuJour, seancesGardees };
+    const planning = normaliserPlanning(p.planning, seances.map((x) => x.id));
+    const seancesParSemaine = Math.min(7, Math.max(1, Number(p.seancesParSemaine) || def.seancesParSemaine));
+    out.profils[id] = { ...def, ...p, materiel, seances, seanceDuJour, seancesGardees, planning, seancesParSemaine };
   }
   if (out.profilActif && !out.profils[out.profilActif]) out.profilActif = null;
   out.version = VERSION_DONNEES;
