@@ -71,11 +71,13 @@ export function reglerCircuit(cible, niveau = 1) {
 /**
  * Propose une séance.
  * @param bib bibliothèque préparée (catalogue.preparer)
- * @param o { groupes: [], duree: 20|40|60, materiel: [ids], niveau, zonesSensibles: [], rnd, nom, nouvelId }
+ * @param o { groupes: [], duree: 20|40|60 (ou 15 à 90), materiel: [ids], niveau, zonesSensibles: [], rnd, nom, nouvelId,
+ *            categories: catégories du corps de séance (['renforcement'] par défaut) }
  * Renvoie la séance (même forme qu'une séance composée à la main).
  */
 export function proposerSeance(bib, o = {}) {
-  const duree = DUREES.includes(Number(o.duree)) ? Number(o.duree) : 40;
+  // 20, 40, 60 dans l'écran ; les programmes demandent une durée libre (15 à 90 min).
+  const duree = Number(o.duree) >= 15 && Number(o.duree) <= 90 ? Math.round(Number(o.duree)) : 40;
   const niveau = Math.min(3, Math.max(1, Number(o.niveau) || 1));
   const materiel = (o.materiel || ['poids-corps']).filter((m) => !HORS_CIRCUIT.includes(m));
   const sens = o.zonesSensibles || [];
@@ -132,7 +134,8 @@ export function proposerSeance(bib, o = {}) {
   const k = reste <= 960 ? 1 : reste <= 1800 ? 2 : 3;
   const parCircuit = (reste - (k - 1) * TRANSITION) / k;
   const reglage = reglerCircuit(parCircuit, niveau);
-  const renfo = pool((e) => e.categorie === 'renforcement');
+  const cats = o.categories?.length ? o.categories : ['renforcement'];
+  const renfo = pool((e) => cats.includes(e.categorie));
   const parGroupe = new Map([...cibles, ...ajouts].map((g) => [g, melanger(renfo.filter((e) => principal(e) === g), rnd)]));
   // Exercices de secours : travaillent le groupe sans en être le muscle principal.
   const secours = new Map([...cibles, ...ajouts].map((g) => [g, melanger(renfo.filter((e) => principal(e) !== g && groupesDe(e).includes(g)), rnd)]));

@@ -295,3 +295,12 @@ body.en-seance nav.onglets, body.en-seance #app { display: none; }
 .schema-clic g[data-action] { cursor: pointer; }
 .schema-clic g[data-action]:hover { opacity: .85; }
 a.ajout-serie { text-decoration: none; display: flex; align-items: center; justify-content: center; }
+
+/* Programmes 50+ */
+.programme { padding: 12px 0; border-top: 1px solid rgba(255,255,255,.08); }
+.programme p { margin: 6px 0; }
+.semaines-prog { display: flex; gap: 4px; margin: 10px 0; }
+.semaines-prog span { flex: 1; text-align: center; padding: 6px 0; border-radius: 10px; background: rgba(0,0,0,.15); font-weight: 600; font-size: 14px; }
+.semaines-prog small { display: block; font-size: 10px; font-weight: 400; opacity: .7; }
+.semaines-prog .allegee { opacity: .6; }
+.semaines-prog .actuelle { background: var(--sur-acc); color: var(--acc); opacity: 1; }
