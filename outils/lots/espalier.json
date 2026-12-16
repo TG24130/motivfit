@@ -36,7 +36,7 @@
  "consignes": ["Allongé sur le dos, talons posés sur un barreau bas, genoux pliés à 90°.", "Monte le bassin en poussant dans les talons.", "Aligne genoux, hanches et épaules.", "Redescends lentement."],
  "erreurs": ["Cambrer en haut", "Pousser avec les orteils"]},
 "espalier-equilibre": {"manuel": true, "nom": "Équilibre sur une jambe à l'espalier", "zones": ["jambes", "mobilite"], "muscles": ["mollets", "fessiers", "abdominaux"],
- "materiel": ["espalier"], "niveau": 1, "categorie": "mobilite", "sollicite": [],
+ "materiel": ["espalier"], "niveau": 1, "categorie": "equilibre", "sollicite": [],
  "consignes": ["Debout près de l'espalier, un doigt posé sur un barreau.", "Lève un pied et tiens l'équilibre 20 à 30 secondes.", "Lâche le barreau quand tu es stable.", "Change de jambe ; ferme les yeux pour corser."],
  "erreurs": ["Bloquer le genou d'appui", "Regarder ses pieds"]},
 "espalier-etirement-ischios": {"manuel": true, "nom": "Étirement des ischios pied sur un barreau", "zones": ["mobilite", "jambes"], "muscles": ["ischio-jambiers", "mollets"],

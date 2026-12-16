@@ -100,7 +100,7 @@ test('groupes musculaires et parties de séance', () => {
   const fess = filtrer(b, { groupes: ['fessiers'] }).map((r) => r.ex);
   assert.ok(fess.length > 20 && fess.every((e) => groupesDe(e).includes('fessiers')));
   const ech = filtrer(b, { partie: 'echauffement' }).map((r) => r.ex);
-  assert.ok(ech.length >= 20 && ech.every((e) => e.niveau === 1 && ['mobilite', 'cardio'].includes(e.categorie)));
+  assert.ok(ech.length >= 20 && ech.every((e) => e.niveau === 1 && ['mobilite', 'cardio', 'equilibre'].includes(e.categorie)));
   const ret = filtrer(b, { partie: 'retour' }).map((r) => r.ex);
   assert.ok(ret.length >= 40 && ret.every((e) => pourPartie(e, 'retour')));
   assert.ok(!ret.some((e) => e.categorie === 'cardio' && !e.materiel.includes('rouleau')));

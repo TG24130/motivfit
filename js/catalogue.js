@@ -25,7 +25,12 @@ export const ALIAS = {
   'montee-croisee-au-step': 'crossover step up', 'pas-de-base-au-step-cardio': 'basic step aerobic', 'pas-en-v-au-step': 'v step aerobic',
   'touches-de-pointe-sur-le-step': 'toe taps step', 'saut-sur-le-step': 'box jump', 'hip-thrust-au-poids-du-corps-epaules-sur-le-step': 'hip thrust glute bridge',
   'pedalage-doux-d-echauffement-home-trainer': 'velo bike warm up cycling', 'endurance-a-allure-reguliere-home-trainer': 'velo bike endurance cycling',
-  'fractionne-30-30-home-trainer': 'velo bike interval cycling', 'pedalage-en-danseuse-home-trainer': 'velo bike standing cycling'
+  'fractionne-30-30-home-trainer': 'velo bike interval cycling', 'pedalage-en-danseuse-home-trainer': 'velo bike standing cycling',
+  'equilibre-sur-une-jambe-yeux-fermes': 'balance single leg eyes closed', 'marche-talon-pointe-en-ligne': 'equilibre balance tandem walk heel toe',
+  'flamant-avec-atteintes-etoile': 'equilibre balance star excursion reach', 'equilibre-pieds-l-un-devant-l-autre-sur-le-step': 'balance tandem stance',
+  'pallof-press-sur-une-jambe-elastique': 'equilibre balance single leg pallof', 'kettlebell-autour-de-la-taille-sur-une-jambe': 'equilibre balance single leg around the world',
+  'marche-sur-la-pointe-des-pieds': 'equilibre balance toe walk', 'equilibre-en-t-planche-debout': 'balance t single leg',
+  'avion-de-hanche-tenu-a-l-espalier': 'equilibre balance hip airplane'
 };
 
 // Groupes musculaires pour un tri fin (plus précis que les 8 zones). `vue` : face ou dos du schéma du corps.
@@ -51,7 +56,7 @@ export const groupesDe = (ex) => [...new Set(ex.muscles.map((m) => GROUPE_DU_MUS
 
 // Exercices proposés selon la partie de la séance.
 export function pourPartie(ex, partie) {
-  if (partie === 'echauffement') return (ex.categorie === 'mobilite' || ex.categorie === 'cardio') && ex.niveau === 1;
+  if (partie === 'echauffement') return ['mobilite', 'cardio', 'equilibre'].includes(ex.categorie) && ex.niveau === 1;
   if (partie === 'retour') return ex.categorie === 'etirement' || ex.categorie === 'mobilite' || ex.materiel.includes('rouleau');
   return true;
 }

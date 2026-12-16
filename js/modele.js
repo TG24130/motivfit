@@ -37,7 +37,8 @@ export const CATEGORIES = [
   { id: 'etirement', nom: 'Étirement' },
   { id: 'mobilite', nom: 'Mobilité' },
   { id: 'cardio', nom: 'Cardio' },
-  { id: 'pliometrie', nom: 'Pliométrie (sauts)' }
+  { id: 'pliometrie', nom: 'Pliométrie (sauts)' },
+  { id: 'equilibre', nom: 'Équilibre' }
 ];
 
 export const NIVEAUX = [

@@ -821,7 +821,7 @@
    "espalier"
   ],
   "niveau": 2,
-  "categorie": "renforcement",
+  "categorie": "equilibre",
   "consignes": [
    "Debout sur une jambe, une main sur l'espalier.",
    "Penche le buste, l'autre jambe tendue en arrière.",
@@ -1442,6 +1442,283 @@
   ],
   "sollicite": [],
   "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "equilibre-sur-une-jambe-yeux-fermes",
+  "nom": "Équilibre sur une jambe, yeux fermés",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "mollets",
+   "abducteurs (moyen fessier)",
+   "abdominaux"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 2,
+  "categorie": "equilibre",
+  "consignes": [
+   "Près d'un mur ou de l'espalier, pour te rattraper.",
+   "Debout sur une jambe, genou d'appui souple.",
+   "Trouve ton équilibre yeux ouverts, puis ferme les yeux.",
+   "Tiens 15 à 30 secondes, puis change de jambe."
+  ],
+  "erreurs": [
+   "Genou d'appui verrouillé",
+   "Bloquer la respiration"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "marche-talon-pointe-en-ligne",
+  "nom": "Marche talon-pointe en ligne",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "mollets",
+   "abducteurs (moyen fessier)"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "equilibre",
+  "consignes": [
+   "Le long d'un mur, regard droit devant.",
+   "Pose le talon juste devant la pointe de l'autre pied.",
+   "Avance lentement sur une ligne droite, 10 à 15 pas.",
+   "Reviens en marche arrière de la même façon."
+  ],
+  "erreurs": [
+   "Regarder ses pieds",
+   "Écarter les pieds pour se rattraper"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "flamant-avec-atteintes-etoile",
+  "nom": "Flamant avec atteintes (étoile)",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "fessiers",
+   "abducteurs (moyen fessier)",
+   "quadriceps"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 2,
+  "categorie": "equilibre",
+  "consignes": [
+   "Debout sur une jambe, genou un peu plié.",
+   "Va toucher le sol du bout de l'autre pied devant toi, sans t'y appuyer.",
+   "Reviens, puis touche sur le côté, puis derrière.",
+   "Fais 3 tours, puis change de jambe."
+  ],
+  "erreurs": [
+   "Genou d'appui qui rentre",
+   "Poser le pied pour se rattraper"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "marche-talon-pointe-en-ligne",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "equilibre-pieds-l-un-devant-l-autre-sur-le-step",
+  "nom": "Équilibre pieds l'un devant l'autre sur le step",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "mollets",
+   "abducteurs (moyen fessier)",
+   "abdominaux"
+  ],
+  "materiel": [
+   "step"
+  ],
+  "niveau": 1,
+  "categorie": "equilibre",
+  "consignes": [
+   "Step réglé au plus bas, près d'un mur.",
+   "Monte et place les pieds l'un devant l'autre dans la longueur.",
+   "Bras le long du corps, regard au loin.",
+   "Tiens 20 à 30 secondes, puis inverse les pieds."
+  ],
+  "erreurs": [
+   "Regarder ses pieds",
+   "Monter le step trop haut"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "pallof-press-sur-une-jambe-elastique",
+  "nom": "Pallof press sur une jambe (élastique)",
+  "zones": [
+   "abdos",
+   "jambes"
+  ],
+  "muscles": [
+   "abdominaux",
+   "fessiers",
+   "abducteurs (moyen fessier)"
+  ],
+  "materiel": [
+   "elastiques",
+   "espalier"
+  ],
+  "niveau": 2,
+  "categorie": "equilibre",
+  "consignes": [
+   "Élastique accroché à l'espalier à hauteur de poitrine, de côté.",
+   "Mains contre la poitrine, debout sur la jambe la plus proche.",
+   "Tends les bras devant toi sans tourner le buste.",
+   "Ramène lentement, fais 8 à 10 fois, puis change de côté."
+  ],
+  "erreurs": [
+   "Buste qui tourne vers l'espalier",
+   "Bassin qui penche"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "kettlebell-autour-de-la-taille-sur-une-jambe",
+  "nom": "Kettlebell autour de la taille sur une jambe",
+  "zones": [
+   "abdos",
+   "jambes"
+  ],
+  "muscles": [
+   "abdominaux",
+   "mollets",
+   "abducteurs (moyen fessier)"
+  ],
+  "materiel": [
+   "kettlebell"
+  ],
+  "niveau": 2,
+  "categorie": "equilibre",
+  "consignes": [
+   "Debout sur une jambe, kettlebell légère en main.",
+   "Passe-la d'une main à l'autre autour de la taille.",
+   "Garde le bassin immobile.",
+   "5 tours dans chaque sens, puis change de jambe."
+  ],
+  "erreurs": [
+   "Aller trop vite",
+   "Pencher le buste"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "marche-sur-la-pointe-des-pieds",
+  "nom": "Marche sur la pointe des pieds",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "mollets"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 1,
+  "categorie": "equilibre",
+  "consignes": [
+   "Monte sur la pointe des pieds, talons hauts.",
+   "Grandis-toi, ventre serré.",
+   "Marche à petits pas 20 à 30 secondes.",
+   "Redescends doucement les talons."
+  ],
+  "erreurs": [
+   "Talons qui retombent",
+   "Buste penché en avant"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "equilibre-en-t-planche-debout",
+  "nom": "Équilibre en T (planche debout)",
+  "zones": [
+   "jambes",
+   "dos"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "fessiers",
+   "bas du dos"
+  ],
+  "materiel": [
+   "poids-corps"
+  ],
+  "niveau": 2,
+  "categorie": "equilibre",
+  "consignes": [
+   "Debout sur une jambe, genou souple.",
+   "Penche le buste en avant, l'autre jambe tendue en arrière.",
+   "Bras écartés : le corps forme un T.",
+   "Tiens 10 à 20 secondes, puis change de jambe."
+  ],
+  "erreurs": [
+   "Dos rond",
+   "Bassin qui s'ouvre sur le côté"
+  ],
+  "sollicite": [
+   "ischios"
+  ],
+  "alternativeDouce": "equilibre-sur-une-jambe-yeux-fermes",
   "images": [],
   "source": {
    "nom": "MotivFit",
