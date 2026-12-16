@@ -17,7 +17,15 @@ export const ALIAS = {
   'squat-tenu-a-l-espalier': 'assisted squat', 'fente-tenue-a-l-espalier': 'assisted lunge', 'pont-fessier-pieds-sur-un-barreau': 'glute bridge',
   'equilibre-sur-une-jambe-a-l-espalier': 'single leg balance', 'etirement-des-ischios-pied-sur-un-barreau': 'hamstring stretch',
   'etirement-des-pectoraux-au-montant-de-l-espalier': 'chest stretch', 'etirement-du-flanc-tenu-a-l-espalier': 'side stretch',
-  'rotation-du-buste-tenu-a-l-espalier': 'torso rotation twist', 'grimpeur-en-appui-sur-l-espalier': 'mountain climber'
+  'rotation-du-buste-tenu-a-l-espalier': 'torso rotation twist', 'grimpeur-en-appui-sur-l-espalier': 'mountain climber',
+  'marche-de-l-ours': 'bear crawl', 'marche-du-fermier-halteres': 'farmer walk carry', 'position-creuse-gainage-sur-le-dos': 'hollow body hold',
+  'gainage-de-copenhague-genou-sur-le-banc': 'copenhagen plank', 'squat-cosaque': 'cossack squat', 'pompes-en-v-fesses-hautes': 'pike push up pushup',
+  'releve-des-orteils-dos-au-mur': 'tibialis raise', 'rowing-assis-a-l-elastique': 'seated band row', 'tirage-vertical-a-l-elastique-espalier': 'band lat pulldown',
+  'step-up-au-step': 'step up montee sur marche', 'step-down-au-step': 'step down descente', 'montee-laterale-au-step': 'lateral step up',
+  'montee-croisee-au-step': 'crossover step up', 'pas-de-base-au-step-cardio': 'basic step aerobic', 'pas-en-v-au-step': 'v step aerobic',
+  'touches-de-pointe-sur-le-step': 'toe taps step', 'saut-sur-le-step': 'box jump', 'hip-thrust-au-poids-du-corps-epaules-sur-le-step': 'hip thrust glute bridge',
+  'pedalage-doux-d-echauffement-home-trainer': 'velo bike warm up cycling', 'endurance-a-allure-reguliere-home-trainer': 'velo bike endurance cycling',
+  'fractionne-30-30-home-trainer': 'velo bike interval cycling', 'pedalage-en-danseuse-home-trainer': 'velo bike standing cycling'
 };
 
 // Groupes musculaires pour un tri fin (plus précis que les 8 zones). `vue` : face ou dos du schéma du corps.

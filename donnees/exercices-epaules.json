@@ -346,7 +346,7 @@
  },
  {
   "id": "haussement-d-epaules-barre",
-  "nom": "Haussement d'épaules (barre)",
+  "nom": "Shrugs (barre)",
   "zones": [
    "epaules"
   ],
@@ -1183,7 +1183,7 @@
  },
  {
   "id": "haussement-d-epaules-halteres",
-  "nom": "Haussement d'épaules (haltères)",
+  "nom": "Shrugs (haltères)",
   "zones": [
    "epaules"
   ],
@@ -1417,7 +1417,7 @@
  },
  {
   "id": "tirage-vers-le-visage-poulie-haute",
-  "nom": "Tirage vers le visage (poulie haute)",
+  "nom": "Face pull (poulie haute)",
   "zones": [
    "epaules"
   ],
@@ -1638,7 +1638,7 @@
  },
  {
   "id": "haussement-d-epaules-a-la-poulie-basse",
-  "nom": "Haussement d'épaules à la poulie basse",
+  "nom": "Shrugs à la poulie basse",
   "zones": [
    "epaules"
   ],
@@ -1713,7 +1713,7 @@
  },
  {
   "id": "butterfly-inverse-banc",
-  "nom": "Butterfly inversé (banc)",
+  "nom": "Papillon inversé (banc)",
   "zones": [
    "epaules"
   ],
@@ -2135,7 +2135,7 @@
  },
  {
   "id": "poussee-landmine-a-un-bras",
-  "nom": "Poussée landmine à un bras",
+  "nom": "Poussée un bras, barre calée dans un coin",
   "zones": [
    "epaules"
   ],

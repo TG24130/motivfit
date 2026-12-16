@@ -881,7 +881,7 @@
  },
  {
   "id": "pull-over-bras-tendus-haltere",
-  "nom": "Pull-over bras tendus (haltère)",
+  "nom": "Passage derrière la tête bras tendus (haltère)",
   "zones": [
    "poitrine"
   ],
@@ -1000,7 +1000,7 @@
  },
  {
   "id": "butterfly-banc",
-  "nom": "Butterfly (banc)",
+  "nom": "Écarté au papillon (banc)",
   "zones": [
    "poitrine"
   ],
@@ -1424,7 +1424,7 @@
  },
  {
   "id": "elevation-et-pull-over-allonge-barre",
-  "nom": "Élévation et pull-over allongé (barre)",
+  "nom": "Élévation et passage derrière la tête (barre)",
   "zones": [
    "poitrine"
   ],

@@ -102,7 +102,7 @@ function construire() {
       let fiche;
       if (t.manuel) {
         fiche = {
-          id: slug(t.nom), nom: t.nom, zones: t.zones, muscles: t.muscles, materiel: t.materiel, niveau: t.niveau,
+          id: t.id || slug(t.nom), nom: t.nom, zones: t.zones, muscles: t.muscles, materiel: t.materiel, niveau: t.niveau,
           categorie: t.categorie, consignes: t.consignes, erreurs: t.erreurs, sollicite: t.sollicite || [],
           alternativeDouce: t.alternative || null, images: [], source: { nom: 'MotivFit', licence: 'domaine public' }
         };
@@ -123,7 +123,7 @@ function construire() {
         }
         if (!materiel.length) materiel = ['poids-corps'];
         fiche = {
-          id: slug(t.nom), nom: t.nom, zones: t.zones || zones, muscles, materiel,
+          id: t.id || slug(t.nom), nom: t.nom, zones: t.zones || zones, muscles, materiel,
           niveau: t.niveau || NIVEAU[e.level], categorie: cat, consignes: t.consignes, erreurs: t.erreurs,
           sollicite: t.sollicite || sollicitationsDe(e, cat), alternativeDouce: t.alternative || null,
           images: e.images.map((p) => URL_BASE + 'exercises/' + p),

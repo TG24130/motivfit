@@ -108,7 +108,7 @@
  },
  {
   "id": "chien-d-arret-bras-et-jambe-opposes",
-  "nom": "Chien d'arrêt (bras et jambe opposés)",
+  "nom": "Bird dog (bras et jambe opposés)",
   "zones": [
    "abdos",
    "dos"
@@ -144,7 +144,7 @@
  },
  {
   "id": "coquillage",
-  "nom": "Coquillage",
+  "nom": "Clamshell",
   "zones": [
    "jambes"
   ],
@@ -178,7 +178,7 @@
  },
  {
   "id": "coquillage-a-l-elastique",
-  "nom": "Coquillage à l'élastique",
+  "nom": "Clamshell à l'élastique",
   "zones": [
    "jambes"
   ],
@@ -212,7 +212,7 @@
  },
  {
   "id": "ouverture-de-hanche-a-quatre-pattes",
-  "nom": "Ouverture de hanche à quatre pattes",
+  "nom": "Fire hydrant",
   "zones": [
    "jambes"
   ],
@@ -314,7 +314,7 @@
  },
  {
   "id": "swing-a-deux-mains-au-kettlebell",
-  "nom": "Swing à deux mains au kettlebell",
+  "nom": "Kettlebell swing à deux mains",
   "zones": [
    "corps-entier",
    "jambes"
@@ -452,7 +452,7 @@
  },
  {
   "id": "marche-du-fermier-halteres",
-  "nom": "Marche du fermier (haltères)",
+  "nom": "Farmer walk (haltères)",
   "zones": [
    "bras",
    "abdos"
@@ -562,7 +562,7 @@
  },
  {
   "id": "gainage-de-copenhague-genou-sur-le-banc",
-  "nom": "Gainage de Copenhague (genou sur le banc)",
+  "nom": "Copenhagen plank (genou sur le banc)",
   "zones": [
    "jambes",
    "abdos"
@@ -597,7 +597,7 @@
  },
  {
   "id": "position-creuse-gainage-sur-le-dos",
-  "nom": "Position creuse (gainage sur le dos)",
+  "nom": "Hollow body hold",
   "zones": [
    "abdos"
   ],
@@ -775,7 +775,7 @@
  },
  {
   "id": "releve-des-orteils-dos-au-mur",
-  "nom": "Relevé des orteils dos au mur",
+  "nom": "Tibialis raise dos au mur",
   "zones": [
    "jambes"
   ],
@@ -978,6 +978,467 @@
   "erreurs": [
    "Se pencher en arrière",
    "Hausser les épaules"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "step-up-au-step",
+  "nom": "Step-up au step",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "step"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Face au step réglé bas, un pied posé dessus en entier.",
+   "Pousse dans ce talon pour monter, sans t'aider de l'autre jambe.",
+   "Redescends lentement le même pied en premier.",
+   "Fais toutes les répétitions d'une jambe, puis change."
+  ],
+  "erreurs": [
+   "Genou qui rentre vers l'intérieur",
+   "Pousser avec la jambe du bas"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "hip-thrust-au-poids-du-corps-epaules-sur-le-step",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "step-down-au-step",
+  "nom": "Step-down au step",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "fessiers"
+  ],
+  "materiel": [
+   "step"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout sur le step, un pied au bord.",
+   "L'autre pied dans le vide, devant ou sur le côté.",
+   "Plie lentement la jambe d'appui jusqu'à effleurer le sol du talon.",
+   "Remonte sans poser le pied."
+  ],
+  "erreurs": [
+   "Se laisser tomber",
+   "Genou qui part vers l'intérieur"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "step-up-au-step",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "montee-laterale-au-step",
+  "nom": "Montée latérale au step",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "fessiers",
+   "abducteurs (moyen fessier)",
+   "quadriceps"
+  ],
+  "materiel": [
+   "step"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "De côté contre le step, pied le plus proche posé dessus.",
+   "Monte en poussant dans ce pied.",
+   "Ramène l'autre pied à côté, puis redescends par le même côté.",
+   "Fais une série, puis change de côté."
+  ],
+  "erreurs": [
+   "Pencher le buste",
+   "Genou qui rentre"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "coquillage",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "montee-croisee-au-step",
+  "nom": "Montée croisée au step",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "fessiers",
+   "adducteurs",
+   "quadriceps"
+  ],
+  "materiel": [
+   "step"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "De côté contre le step.",
+   "Le pied le plus éloigné passe devant l'autre et se pose sur le step.",
+   "Monte en poussant dans ce pied, buste droit.",
+   "Redescends doucement et recommence, puis change de côté."
+  ],
+  "erreurs": [
+   "Tourner les hanches",
+   "Step trop haut"
+  ],
+  "sollicite": [
+   "genoux",
+   "tfl"
+  ],
+  "alternativeDouce": "montee-laterale-au-step",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "pas-de-base-au-step-cardio",
+  "nom": "Pas de base au step (cardio)",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "fessiers"
+  ],
+  "materiel": [
+   "step"
+  ],
+  "niveau": 1,
+  "categorie": "cardio",
+  "consignes": [
+   "Face au step, réglé au plus bas.",
+   "Monte pied droit, pied gauche, redescends pied droit, pied gauche.",
+   "Garde un rythme régulier, bras qui accompagnent.",
+   "Change de pied de départ toutes les 30 secondes."
+  ],
+  "erreurs": [
+   "Talon dans le vide sur le step",
+   "Regarder ses pieds en permanence"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "pas-en-v-au-step",
+  "nom": "Pas en V au step",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "abducteurs (moyen fessier)",
+   "mollets"
+  ],
+  "materiel": [
+   "step"
+  ],
+  "niveau": 1,
+  "categorie": "cardio",
+  "consignes": [
+   "Face au step, pieds joints.",
+   "Monte pied droit à droite du step, puis pied gauche à gauche : les pieds font un V.",
+   "Redescends pied droit puis pied gauche au centre.",
+   "Enchaîne en rythme."
+  ],
+  "erreurs": [
+   "Pieds trop au bord du step",
+   "Buste penché en avant"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "touches-de-pointe-sur-le-step",
+  "nom": "Touches de pointe sur le step",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets"
+  ],
+  "materiel": [
+   "step"
+  ],
+  "niveau": 1,
+  "categorie": "cardio",
+  "consignes": [
+   "Face au step, debout.",
+   "Pose la pointe d'un pied sur le step, puis reviens.",
+   "Alterne les pieds en rythme, comme en trottinant.",
+   "Accélère quand tu es échauffé."
+  ],
+  "erreurs": [
+   "Taper fort avec le pied",
+   "Dos rond"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "saut-sur-le-step",
+  "nom": "Saut sur le step",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "fessiers",
+   "mollets"
+  ],
+  "materiel": [
+   "step"
+  ],
+  "niveau": 2,
+  "categorie": "pliometrie",
+  "consignes": [
+   "Face au step réglé bas, pieds largeur de hanches.",
+   "Plie les jambes et lance les bras.",
+   "Saute et atterris sur le step, genoux pliés, sans bruit.",
+   "Redescends en marchant, pas en sautant."
+  ],
+  "erreurs": [
+   "Atterrir jambes tendues",
+   "Redescendre en sautant"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "pas-de-base-au-step-cardio",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "hip-thrust-au-poids-du-corps-epaules-sur-le-step",
+  "nom": "Hip thrust au poids du corps (épaules sur le step)",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "step",
+   "tapis-sol"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Haut du dos appuyé contre le step, pieds au sol, genoux pliés.",
+   "Pousse dans les talons pour monter le bassin.",
+   "En haut, corps droit des épaules aux genoux, fesses serrées.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Cambrer le bas du dos",
+   "Pieds trop loin"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "pedalage-doux-d-echauffement-home-trainer",
+  "nom": "Pédalage doux d'échauffement (home trainer)",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "mollets",
+   "fessiers"
+  ],
+  "materiel": [
+   "home-trainer"
+  ],
+  "niveau": 1,
+  "categorie": "cardio",
+  "consignes": [
+   "Selle à bonne hauteur : jambe presque tendue en bas.",
+   "Petit braquet, résistance faible.",
+   "Pédale souplement 5 à 10 minutes.",
+   "Tu dois pouvoir parler sans être essoufflé."
+  ],
+  "erreurs": [
+   "Partir trop fort",
+   "Selle trop basse"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "endurance-a-allure-reguliere-home-trainer",
+  "nom": "Endurance à allure régulière (home trainer)",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "ischio-jambiers",
+   "fessiers",
+   "mollets"
+  ],
+  "materiel": [
+   "home-trainer"
+  ],
+  "niveau": 1,
+  "categorie": "cardio",
+  "consignes": [
+   "Après l'échauffement, choisis une résistance moyenne.",
+   "Garde une cadence régulière, environ 80 à 90 tours par minute.",
+   "Tiens 15 à 30 minutes, souffle encore maîtrisé.",
+   "Bois régulièrement."
+  ],
+  "erreurs": [
+   "Mouliner sans résistance",
+   "Accélérer et ralentir sans arrêt"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "fractionne-30-30-home-trainer",
+  "nom": "Fractionné 30/30 (home trainer)",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "fessiers",
+   "mollets"
+  ],
+  "materiel": [
+   "home-trainer"
+  ],
+  "niveau": 2,
+  "categorie": "cardio",
+  "consignes": [
+   "Après 10 minutes d'échauffement.",
+   "30 secondes vite et plus dur, 30 secondes très facile.",
+   "Fais 6 à 10 répétitions.",
+   "Finis par 5 minutes de pédalage doux."
+  ],
+  "erreurs": [
+   "Commencer sans échauffement",
+   "Partir trop vite sur les premières"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "pedalage-en-danseuse-home-trainer",
+  "nom": "Pédalage en danseuse (home trainer)",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "fessiers",
+   "mollets",
+   "abdominaux"
+  ],
+  "materiel": [
+   "home-trainer"
+  ],
+  "niveau": 2,
+  "categorie": "cardio",
+  "consignes": [
+   "Augmente la résistance, comme dans une côte.",
+   "Lève-toi de la selle, mains sur les cocottes.",
+   "Balance légèrement le vélo, pas le buste.",
+   "Tiens 30 à 60 secondes, puis rassieds-toi."
+  ],
+  "erreurs": [
+   "Peser sur le guidon",
+   "Résistance trop faible : les jambes s'emballent"
   ],
   "sollicite": [],
   "alternativeDouce": null,

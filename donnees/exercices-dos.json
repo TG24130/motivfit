@@ -489,7 +489,7 @@
  },
  {
   "id": "pull-over-bras-flechis-barre",
-  "nom": "Pull-over bras fléchis (barre)",
+  "nom": "Passage derrière la tête bras fléchis (barre)",
   "zones": [
    "dos"
   ],
@@ -1191,7 +1191,7 @@
  },
  {
   "id": "rowing-en-planche-halteres",
-  "nom": "Rowing en planche (haltères)",
+  "nom": "Renegade row (haltères)",
   "zones": [
    "dos"
   ],
@@ -1235,7 +1235,7 @@
  },
  {
   "id": "rowing-landmine-a-un-bras",
-  "nom": "Rowing landmine à un bras",
+  "nom": "Rowing un bras, barre calée dans un coin",
   "zones": [
    "dos"
   ],
@@ -1357,7 +1357,7 @@
  },
  {
   "id": "bonjour-a-la-barre",
-  "nom": "Bonjour à la barre",
+  "nom": "Good morning (barre)",
   "zones": [
    "jambes"
   ],

@@ -37,7 +37,7 @@
  },
  {
   "id": "releve-de-buste-aux-trois-quarts",
-  "nom": "Relevé de buste aux trois quarts",
+  "nom": "Sit-up aux trois quarts",
   "zones": [
    "abdos"
   ],
@@ -75,7 +75,7 @@
  },
  {
   "id": "releve-de-buste",
-  "nom": "Relevé de buste",
+  "nom": "Sit-up",
   "zones": [
    "abdos"
   ],
@@ -404,7 +404,7 @@
  },
  {
   "id": "insecte-mort",
-  "nom": "Insecte mort",
+  "nom": "Dead bug",
   "zones": [
    "abdos"
   ],
@@ -917,7 +917,7 @@
  },
  {
   "id": "rotation-russe",
-  "nom": "Rotation russe",
+  "nom": "Russian twist",
   "zones": [
    "abdos"
   ],
@@ -1108,7 +1108,7 @@
  },
  {
   "id": "rentrer-le-ventre-vacuum",
-  "nom": "Rentrer le ventre (vacuum)",
+  "nom": "Rentrer le ventre",
   "zones": [
    "abdos"
   ],
@@ -1490,7 +1490,7 @@
  },
  {
   "id": "presse-anti-rotation-poulie",
-  "nom": "Presse anti-rotation (poulie)",
+  "nom": "Pallof press (poulie)",
   "zones": [
    "abdos"
   ],
@@ -1529,7 +1529,7 @@
  },
  {
   "id": "presse-anti-rotation-avec-rotation-poulie",
-  "nom": "Presse anti-rotation avec rotation (poulie)",
+  "nom": "Pallof press avec rotation (poulie)",
   "zones": [
    "abdos"
   ],
@@ -1568,7 +1568,7 @@
  },
  {
   "id": "bucheron-a-la-poulie-haute",
-  "nom": "Bûcheron à la poulie haute",
+  "nom": "Wood chop à la poulie haute",
   "zones": [
    "abdos"
   ],
@@ -1605,7 +1605,7 @@
  },
  {
   "id": "bucheron-inverse-a-la-poulie-basse",
-  "nom": "Bûcheron inversé à la poulie basse",
+  "nom": "Wood chop inversé à la poulie basse",
   "zones": [
    "abdos"
   ],
@@ -1642,7 +1642,7 @@
  },
  {
   "id": "rotation-du-buste-a-la-poulie",
-  "nom": "Rotation du buste à la poulie",
+  "nom": "Russian twist à la poulie",
   "zones": [
    "abdos"
   ],
@@ -1934,7 +1934,7 @@
  },
  {
   "id": "traction-et-releve-de-genoux-crunch-gorille",
-  "nom": "Traction et relevé de genoux (crunch gorille)",
+  "nom": "Traction et relevé de genoux",
   "zones": [
    "abdos"
   ],
@@ -2013,7 +2013,7 @@
  },
  {
   "id": "rotation-landmine-barre-calee-dans-un-coin",
-  "nom": "Rotation landmine (barre calée dans un coin)",
+  "nom": "Rotation de la barre calée dans un coin",
   "zones": [
    "abdos"
   ],

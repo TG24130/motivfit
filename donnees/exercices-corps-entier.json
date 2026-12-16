@@ -39,7 +39,7 @@
  },
  {
   "id": "burpees",
-  "nom": "Burpees",
+  "nom": "Burpee",
   "zones": [
    "corps-entier",
    "jambes"
@@ -81,7 +81,7 @@
  },
  {
   "id": "grimpeur",
-  "nom": "Grimpeur",
+  "nom": "Mountain climber",
   "zones": [
    "corps-entier",
    "jambes"
@@ -201,7 +201,7 @@
  },
  {
   "id": "footing-sur-tapis-de-course",
-  "nom": "Footing sur tapis de course",
+  "nom": "Course lente sur tapis",
   "zones": [
    "corps-entier",
    "jambes"
@@ -576,7 +576,7 @@
    "genoux",
    "ischios"
   ],
-  "alternativeDouce": "marche-sur-tapis-de-course",
+  "alternativeDouce": "endurance-a-allure-reguliere-home-trainer",
   "images": [
    "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Knee_Tuck_Jump/0.jpg",
    "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Knee_Tuck_Jump/1.jpg"
@@ -663,7 +663,7 @@
    "genoux",
    "tfl"
   ],
-  "alternativeDouce": "marche-sur-tapis-de-course",
+  "alternativeDouce": "endurance-a-allure-reguliere-home-trainer",
   "images": [
    "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lateral_Bound/0.jpg",
    "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lateral_Bound/1.jpg"
@@ -676,7 +676,7 @@
  },
  {
   "id": "pas-croises-rapides-carioca",
-  "nom": "Pas croisés rapides (carioca)",
+  "nom": "Pas croisés rapides",
   "zones": [
    "corps-entier",
    "jambes"
@@ -709,7 +709,7 @@
    "genoux",
    "tfl"
   ],
-  "alternativeDouce": "marche-sur-tapis-de-course",
+  "alternativeDouce": "endurance-a-allure-reguliere-home-trainer",
   "images": [
    "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Carioca_Quick_Step/0.jpg",
    "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Carioca_Quick_Step/1.jpg"
@@ -801,7 +801,7 @@
  },
  {
   "id": "swing-un-bras-au-kettlebell",
-  "nom": "Swing un bras au kettlebell",
+  "nom": "Kettlebell swing à un bras",
   "zones": [
    "corps-entier",
    "jambes"
@@ -935,7 +935,7 @@
  },
  {
   "id": "squat-et-developpe-au-kettlebell",
-  "nom": "Squat et développé au kettlebell",
+  "nom": "Thruster au kettlebell",
   "zones": [
    "corps-entier",
    "jambes",
@@ -977,7 +977,7 @@
  },
  {
   "id": "releve-turc-au-kettlebell",
-  "nom": "Relevé turc au kettlebell",
+  "nom": "Turkish get-up au kettlebell",
   "zones": [
    "corps-entier",
    "epaules",
@@ -1235,7 +1235,7 @@
    "genoux",
    "ischios"
   ],
-  "alternativeDouce": "marche-sur-tapis-de-course",
+  "alternativeDouce": "endurance-a-allure-reguliere-home-trainer",
   "images": [
    "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Linear_Acceleration_Wall_Drill/0.jpg",
    "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Linear_Acceleration_Wall_Drill/1.jpg"
@@ -1292,7 +1292,7 @@
  },
  {
   "id": "sauts-pieds-vers-les-mains-groiners",
-  "nom": "Sauts pieds vers les mains (groiners)",
+  "nom": "Sauts pieds vers les mains",
   "zones": [
    "corps-entier",
    "jambes"

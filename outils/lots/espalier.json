@@ -55,7 +55,7 @@
  "materiel": ["espalier"], "niveau": 1, "categorie": "mobilite", "sollicite": [],
  "consignes": ["Dos à l'espalier, à un pas.", "Tourne le buste pour attraper un barreau à hauteur de taille à deux mains.", "Respire et tourne un peu plus à l'expiration.", "Reviens et change de côté."],
  "erreurs": ["Tourner les genoux", "Forcer la rotation"]},
-"espalier-montees-genoux-appui": {"manuel": true, "nom": "Grimpeur en appui sur l'espalier", "zones": ["corps-entier", "abdos"], "muscles": ["abdominaux", "quadriceps", "épaules (deltoïdes)"],
+"espalier-montees-genoux-appui": {"manuel": true, "id": "grimpeur-en-appui-sur-l-espalier", "nom": "Mountain climber en appui sur l'espalier", "zones": ["corps-entier", "abdos"], "muscles": ["abdominaux", "quadriceps", "épaules (deltoïdes)"],
  "materiel": ["espalier"], "niveau": 1, "categorie": "cardio", "sollicite": [],
  "consignes": ["Mains sur un barreau à hauteur de poitrine, corps incliné.", "Ramène un genou vers la poitrine.", "Alterne rapidement les jambes.", "Garde le corps droit."],
  "erreurs": ["Fesses en arrière", "Regarder ses pieds"]}

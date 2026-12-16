@@ -58,7 +58,9 @@ export const MATERIEL = [
   { id: 'disques', nom: 'Disques', charges: [1.25, 1.25, 1.25, 1.25, 2.5, 2.5, 2.5, 2.5, 5, 5, 5, 5, 10, 10] },
   { id: 'tapis-sol', nom: 'Tapis de sol' },
   { id: 'rouleau', nom: 'Rouleau de massage' },
-  { id: 'tapis-course', nom: 'Tapis de course connecté' }
+  { id: 'tapis-course', nom: 'Tapis de course connecté' },
+  { id: 'step', nom: 'Step (hauteur réglable)' },
+  { id: 'home-trainer', nom: 'Vélo sur home trainer' }
 ];
 
 export function nouveauProfil(id, prenom, couleur) {

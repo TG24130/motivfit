@@ -1,6 +1,6 @@
 // Service worker de MotivFit : l'app s'ouvre même sans réseau.
 // Incrémenter CACHE_NAME à chaque livraison.
-const CACHE_NAME = 'motivfit-v13';
+const CACHE_NAME = 'motivfit-v14';
 const FICHIERS = ['./', './index.html', './manifest.webmanifest', './css/app.css',
   './js/app.js', './js/modele.js', './js/catalogue.js', './js/seance.js', './js/corps.js', './js/sauvegarde.js', './js/db.js',
   './js/deroule.js', './js/sons.js', './js/seance-en-cours.js', './js/musique.js', './js/musique-db.js', './js/progres.js', './sons/coach-thierry.mp3', './sons/coach-severine.mp3',

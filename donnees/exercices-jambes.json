@@ -159,7 +159,7 @@
  },
  {
   "id": "ruade-arriere-a-quatre-pattes",
-  "nom": "Ruade arrière à quatre pattes",
+  "nom": "Donkey kick",
   "zones": [
    "jambes"
   ],
@@ -269,7 +269,7 @@
  },
  {
   "id": "flexion-de-jambe-debout",
-  "nom": "Flexion de jambe debout",
+  "nom": "Leg curl debout au poids du corps",
   "zones": [
    "jambes"
   ],
@@ -393,7 +393,7 @@
  },
  {
   "id": "flexion-nordique-des-ischios",
-  "nom": "Flexion nordique des ischios",
+  "nom": "Nordic curl",
   "zones": [
    "jambes"
   ],
@@ -435,7 +435,7 @@
  },
  {
   "id": "montee-sur-banc-avec-genou-leve",
-  "nom": "Montée sur banc avec genou levé",
+  "nom": "Step-up sur le banc avec genou levé",
   "zones": [
    "jambes"
   ],
@@ -476,7 +476,7 @@
  },
  {
   "id": "bonjour-a-l-elastique",
-  "nom": "Bonjour à l'élastique",
+  "nom": "Good morning à l'élastique",
   "zones": [
    "jambes"
   ],
@@ -741,7 +741,7 @@
  },
  {
   "id": "marche-laterale-a-l-elastique",
-  "nom": "Marche latérale à l'élastique",
+  "nom": "Monster walk à l'élastique",
   "zones": [
    "jambes"
   ],
@@ -861,7 +861,7 @@
  },
  {
   "id": "releve-de-bassin-dos-au-banc-barre",
-  "nom": "Relevé de bassin dos au banc (barre)",
+  "nom": "Hip thrust (barre)",
   "zones": [
    "jambes"
   ],
@@ -1074,7 +1074,7 @@
  },
  {
   "id": "montee-sur-banc-a-la-barre",
-  "nom": "Montée sur banc à la barre",
+  "nom": "Step-up sur le banc (barre)",
   "zones": [
    "jambes"
   ],
@@ -1499,7 +1499,7 @@
  },
  {
   "id": "montee-sur-banc-aux-halteres",
-  "nom": "Montée sur banc aux haltères",
+  "nom": "Step-up sur le banc (haltères)",
   "zones": [
    "jambes"
   ],
@@ -1586,7 +1586,7 @@
  },
  {
   "id": "fente-bulgare-aux-halteres",
-  "nom": "Fente bulgare aux haltères",
+  "nom": "Squat bulgare aux haltères",
   "zones": [
    "jambes"
   ],
@@ -1872,7 +1872,7 @@
  },
  {
   "id": "extension-de-jambes-banc",
-  "nom": "Extension de jambes (banc)",
+  "nom": "Leg extension (banc)",
   "zones": [
    "jambes"
   ],
@@ -1910,7 +1910,7 @@
  },
  {
   "id": "extension-d-une-jambe-banc",
-  "nom": "Extension d'une jambe (banc)",
+  "nom": "Leg extension une jambe (banc)",
   "zones": [
    "jambes"
   ],
@@ -1949,7 +1949,7 @@
  },
  {
   "id": "flexion-de-jambes-allonge-banc",
-  "nom": "Flexion de jambes allongé (banc)",
+  "nom": "Leg curl allongé (banc)",
   "zones": [
    "jambes"
   ],
@@ -1987,7 +1987,7 @@
  },
  {
   "id": "flexion-d-une-jambe-debout-banc",
-  "nom": "Flexion d'une jambe debout (banc)",
+  "nom": "Leg curl debout une jambe (banc)",
   "zones": [
    "jambes"
   ],
@@ -2181,7 +2181,7 @@
  },
  {
   "id": "flexion-de-jambes-assis-a-l-elastique",
-  "nom": "Flexion de jambes assis à l'élastique",
+  "nom": "Leg curl assis à l'élastique",
   "zones": [
    "jambes"
   ],
@@ -2220,7 +2220,7 @@
  },
  {
   "id": "hack-squat-barre-derriere-les-jambes",
-  "nom": "Hack squat (barre derrière les jambes)",
+  "nom": "Squat barre derrière les jambes",
   "zones": [
    "jambes"
   ],
@@ -2306,7 +2306,7 @@
  },
  {
   "id": "squat-pistol-kettlebell",
-  "nom": "Squat pistol (kettlebell)",
+  "nom": "Squat sur une jambe (kettlebell)",
   "zones": [
    "jambes"
   ],

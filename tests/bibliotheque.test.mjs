@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { MATERIEL, ZONES_SENSIBLES, ZONES, CATEGORIES } from '../js/modele.js';
-import { groupesDe, normaliser } from '../js/catalogue.js';
+import { groupesDe, normaliser, ALIAS } from '../js/catalogue.js';
 
 const DOSSIER = new URL('../donnees/', import.meta.url);
 const index = JSON.parse(readFileSync(new URL('index.json', DOSSIER), 'utf8'));
@@ -87,5 +87,16 @@ test('textes en français (pas de reste de la source anglaise)', () => {
   const anglais = /\b(the|with|your|and|this|starting position|repeat|then)\b/i;
   for (const e of exercices) {
     for (const t of [e.nom, ...e.consignes, ...e.erreurs]) assert.doesNotMatch(t, anglais, `${e.id} : « ${t} »`);
+  }
+});
+
+test('alias de recherche : chaque clé désigne un exercice existant', () => {
+  for (const id of Object.keys(ALIAS)) assert.ok(parId.has(id), id);
+});
+
+test('step et home trainer : matériel connu, exercices présents', () => {
+  for (const m of ['step', 'home-trainer']) {
+    assert.ok(MAT.has(m), m);
+    assert.ok(exercices.some((e) => e.materiel.includes(m)), m);
   }
 });
