@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E0F12">
+<title>MotivFit — liste d'essai (étape 10)</title>
+<style>
+  :root { --bg:#0E0F12; --card:#1A1C21; --line:#2A2D34; --txt:#F4F5F7; --mut:#A3A7B0; --t:#D4FF3A; --s:#FF8A66; --ko:#FF6B6B; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt); font-family:-apple-system, system-ui, "Segoe UI", sans-serif; }
+  main { max-width:880px; margin:0 auto; padding:calc(env(safe-area-inset-top) + 24px) 16px 48px; }
+  h1 { font-size:28px; margin:0; }
+  .sub { color:var(--mut); margin:6px 0 18px; font-size:14px; line-height:1.45; }
+  .card { background:var(--card); border-radius:20px; padding:16px 18px; margin-bottom:16px; }
+  h2 { font-size:13px; letter-spacing:1px; color:var(--mut); margin:0 0 6px; text-transform:uppercase; }
+  .item { border-top:1px solid var(--line); padding:12px 0; }
+  .item:first-of-type { border-top:none; }
+  .q { font-weight:600; font-size:15px; line-height:1.35; }
+  .q small { display:block; font-weight:400; color:var(--mut); font-size:13px; margin-top:2px; }
+  .rep { display:flex; flex-wrap:wrap; gap:6px 14px; margin-top:8px; align-items:center; }
+  .qui { font-size:13px; font-weight:700; min-width:70px; }
+  .qui.t { color:var(--t); } .qui.s { color:var(--s); }
+  .choix { display:flex; gap:6px; }
+  .choix button { font:inherit; font-size:13px; padding:6px 12px; border-radius:999px; border:1.5px solid var(--line); background:none; color:var(--txt); cursor:pointer; }
+  .choix button[aria-pressed="true"].ok { background:var(--t); border-color:var(--t); color:#0E0F12; }
+  .choix button[aria-pressed="true"].ko { background:var(--ko); border-color:var(--ko); color:#0E0F12; }
+  .choix button[aria-pressed="true"].na { background:var(--mut); border-color:var(--mut); color:#0E0F12; }
+  .personne { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+  textarea { width:100%; margin-top:8px; background:#121318; color:var(--txt); border:1px solid var(--line); border-radius:12px;
+    padding:10px; font:inherit; font-size:14px; line-height:1.5; resize:vertical; min-height:44px; }
+  textarea.gros { min-height:320px; }
+  .bouton { display:block; width:100%; font:inherit; font-weight:700; font-size:16px; padding:14px; border-radius:14px; border:none;
+    background:var(--t); color:#0E0F12; cursor:pointer; margin-top:10px; }
+  .bouton.sec { background:none; color:var(--txt); border:1.5px solid var(--line); }
+  .note { color:var(--mut); font-size:13px; line-height:1.45; }
+  .compte { font-size:14px; color:var(--mut); }
+  .compte b { color:var(--txt); }
+  @media print {
+    :root { --bg:#fff; --card:#fff; --line:#bbb; --txt:#000; --mut:#444; }
+    body { font-size:12px; }
+    main { padding:0; max-width:none; }
+    .card { padding:8px 0; border-radius:0; margin:0 0 6px; break-inside:auto; }
+    .item { break-inside:avoid; padding:7px 0; }
+    .noprint { display:none !important; }
+    .choix button { border-color:#888; color:#000; padding:2px 8px; }
+    .choix button::before { content:"☐ "; }
+    .choix button[aria-pressed="true"]::before { content:"☒ "; }
+    .choix button[aria-pressed="true"].ok, .choix button[aria-pressed="true"].ko, .choix button[aria-pressed="true"].na { background:none; color:#000; border-color:#000; font-weight:700; }
+    .qui.t, .qui.s { color:#000; }
+    textarea { background:#fff; color:#000; border:1px solid #999; min-height:34px; resize:none;
+      background-image:repeating-linear-gradient(#fff 0 20px, #ccc 20px 21px); }
+    textarea.gros { min-height:520px; }
+    .saut { break-before:page; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>MotivFit · liste d'essai</h1>
+  <p class="sub">Étape 10 : deux semaines d'utilisation sur vos iPhone. Pour chaque point, cochez <b>OK</b>, <b>Pas OK</b> ou <b>Pas essayé</b>
+    pour chacun, et notez ce qui cloche (ce que vous avez fait, ce qui s'est passé, ce que vous attendiez).
+    Tout reste enregistré sur ce téléphone. À la fin : bouton <b>« Copier tout pour Claude »</b> en bas, puis coller dans la conversation.</p>
+
+  <div class="card noprint">
+    <p class="compte" id="compte"></p>
+    <button class="bouton sec" onclick="window.print()">Imprimer la liste</button>
+  </div>
+
+  <div id="liste"></div>
+
+  <section class="card saut">
+    <h2>Commentaires : à ajouter, à modifier, à retirer</h2>
+    <p class="note">Écrivez ici, en vrac, tout ce que vous voulez changer dans l'app, pour tout transmettre en une fois :
+      exercices à ajouter ou retirer, noms à corriger, durées, sons, couleurs, textes, écrans peu clairs, idées nouvelles,
+      matériel nouveau (avec son poids), bugs hors de la liste… Précisez qui parle (Thierry / Séverine) et l'écran concerné.
+      <b>Rien de médical ici</b> : la page est publique ; pour la santé, dites-le directement à Claude.</p>
+    <textarea class="gros" id="commentaires" placeholder="Ex. : Thierry · Séance en cours · les photos sont trop petites.&#10;Séverine · Exercices · ajouter le « pont une jambe » avec élastique.&#10;…"></textarea>
+  </section>
+
+  <section class="card noprint">
+    <button class="bouton" id="copier">Copier tout pour Claude</button>
+    <p class="note" id="copie-msg">Copie les réponses « Pas OK », les notes et les commentaires, prêts à coller dans la conversation.</p>
+    <button class="bouton sec" id="effacer">Tout effacer</button>
+  </section>
+</main>
+
+<script>
+// Points à essayer : ceux qui n'ont jamais été testés sur un vrai iPhone d'abord.
+const SECTIONS = [
+  ['Installation et mise à jour', [
+    ['inst-accueil', "L'app s'ouvre depuis son icône de l'écran d'accueil", "Pas depuis Safari."],
+    ['inst-version', 'La version affichée en bas de l\'onglet Moi est la 0.8.1 (ou plus)', "Sinon, fermer et rouvrir l'app une ou deux fois."],
+    ['inst-avion', "L'app s'ouvre et une séance se lance en mode avion", 'Les photos des exercices peuvent manquer, le reste doit marcher.']
+  ]],
+  ['Ma semaine et rappels', [
+    ['sem-reglage', 'Choisir ses jours et une séance par jour dans « Ma semaine »', ''],
+    ['sem-calendrier', '« Ajouter à mon calendrier » : le Calendrier propose « Ajouter tout »', ''],
+    ['sem-rappel', 'Le rappel arrive bien la veille à 18 h', ''],
+    ['sem-aujourdhui', "Aujourd'hui montre les jours prévus et faits, et la bonne séance du jour", '']
+  ]],
+  ['Programmes 50+', [
+    ['prog-choix', 'Commencer un programme : les jours se cochent, chaque jour a sa séance A ou B et sa durée', ''],
+    ['prog-duree', 'La durée annoncée correspond à la durée réelle de la séance', 'Noter l\'écart en minutes.'],
+    ['prog-niveau', 'Les séances sont à la bonne difficulté (ni trop dures, ni trop faciles)', ''],
+    ['prog-materiel', 'Les exercices utilisent bien le matériel coché dans Moi', ''],
+    ['prog-semaine', "La semaine suivante, Aujourd'hui affiche « semaine 2/… » et une séance plus longue", ''],
+    ['prog-arret', '« Arrêter le programme » remet les séances libres', '']
+  ]],
+  ['Séance proposée et composition', [
+    ['prop-zones', "Séance proposée : toucher les muscles sur le schéma, choisir la durée, « Autre proposition »", ''],
+    ['comp-creer', 'Composer une séance, ajouter des exercices, la renommer', ''],
+    ['comp-glisser', 'Appui long sur ≡ puis glisser au doigt pour changer l\'ordre des exercices', ''],
+    ['comp-supprimer', 'Liste Séances : tirer vers la gauche pour supprimer, puis « Annuler »', ''],
+    ['comp-garder', 'Liste Séances : appui long pour garder une copie dans « Séances gardées »', '']
+  ]],
+  ['Séance en cours', [
+    ['live-bips', 'Bips 5-4-3-2-1 à la fin de chaque effort et de chaque repos', ''],
+    ['live-voix', 'Voix du coach : « GO ! » au départ, « BRAVO ! » à la fin', ''],
+    ['live-ecran', "L'écran reste allumé pendant toute la séance", ''],
+    ['live-verrou', 'Écran verrouillé ou autre app ouverte : que se passe-t-il ? (bips, minuteur au retour)', 'Décrire ce qui se passe.'],
+    ['live-commandes', 'Pause, Fait, exercice précédent / suivant', ''],
+    ['live-arreter', 'Bouton « Arrêter » : « Arrêter et enregistrer » puis « Arrêter sans enregistrer »', 'Vérifier dans Progrès que seule la première compte.'],
+    ['live-photos', 'Photos des exercices lisibles pendant la séance', ''],
+    ['live-repos', "Pendant le repos, l'exercice suivant s'affiche en grand", '']
+  ]],
+  ['Musique', [
+    ['mus-import', 'Importer ses MP3 dans Moi → Musique (depuis Fichiers)', ''],
+    ['mus-seance', 'Les MP3 jouent pendant la séance, les bips passent par-dessus', ''],
+    ['mus-suivant', 'Bouton ♪ (pause / lecture) et morceau suivant', ''],
+    ['mus-spotify', 'Spotify : le bouton ouvre la playlist, la musique continue pendant la séance avec les bips', ''],
+    ['mus-deezer', 'Deezer : même essai', ''],
+    ['mus-sans', 'Séance « Sans musique »', '']
+  ]],
+  ['Exercices, progrès, sauvegarde', [
+    ['ex-recherche', 'Rechercher un exercice, filtres (muscles, matériel, niveau)', ''],
+    ['ex-fiche', "Fiche d'un exercice : photos, consignes ; la flèche ramène à l'écran d'avant", ''],
+    ['pro-fiche', 'Progrès : séances, minutes, régularité, records, trophées à jour après une séance', ''],
+    ['sauv-export', 'Moi → « Exporter une sauvegarde », puis la réimporter', 'À faire avant de supprimer l\'icône de l\'app.']
+  ]]
+];
+const PERSONNES = [['t', 'Thierry'], ['s', 'Séverine']];
+const REPONSES = [['ok', 'OK'], ['ko', 'Pas OK'], ['na', 'Pas essayé']];
+const CLE = 'motivfit-essai';
+
+let etat = {};
+try { etat = JSON.parse(localStorage.getItem(CLE)) || {}; } catch { etat = {}; }
+const sauver = () => { localStorage.setItem(CLE, JSON.stringify(etat)); compter(); };
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+document.getElementById('liste').innerHTML = SECTIONS.map(([titre, items]) => `<section class="card"><h2>${esc(titre)}</h2>
+  ${items.map(([id, q, aide]) => `<div class="item">
+    <div class="q">${esc(q)}${aide ? `<small>${esc(aide)}</small>` : ''}</div>
+    <div class="rep">${PERSONNES.map(([p, nom]) => `<div class="personne"><span class="qui ${p}">${nom}</span><span class="choix">
+      ${REPONSES.map(([r, txt]) => `<button type="button" class="${r}" data-id="${id}" data-p="${p}" data-r="${r}" aria-pressed="${etat[id]?.[p] === r}">${txt}</button>`).join('')}
+    </span></div>`).join('')}</div>
+    <textarea data-note="${id}" rows="1" placeholder="Ce qui cloche…">${esc(etat[id]?.note || '')}</textarea></div>`).join('')}
+  </section>`).join('');
+document.getElementById('commentaires').value = etat.commentaires || '';
+
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-r]');
+  if (!b) return;
+  const x = etat[b.dataset.id] ||= {};
+  x[b.dataset.p] = x[b.dataset.p] === b.dataset.r ? null : b.dataset.r;
+  b.parentElement.querySelectorAll('button').forEach((y) => y.setAttribute('aria-pressed', x[b.dataset.p] === y.dataset.r));
+  sauver();
+});
+document.addEventListener('input', (e) => {
+  const t = e.target;
+  if (t.dataset.note) { (etat[t.dataset.note] ||= {}).note = t.value; sauver(); }
+  if (t.id === 'commentaires') { etat.commentaires = t.value; sauver(); }
+});
+
+function compter() {
+  const tous = SECTIONS.flatMap(([, items]) => items.map(([id]) => id));
+  const n = (r) => tous.reduce((k, id) => k + PERSONNES.filter(([p]) => etat[id]?.[p] === r).length, 0);
+  document.getElementById('compte').innerHTML = `<b>${n('ok')}</b> OK · <b>${n('ko')}</b> pas OK · <b>${n('na')}</b> pas essayé ·
+    ${tous.length * 2 - n('ok') - n('ko') - n('na')} sans réponse (${tous.length} points × 2 personnes)`;
+}
+compter();
+
+// Rapport texte : ce qui ne va pas d'abord, puis les commentaires.
+function rapport() {
+  const lignes = ['MotivFit · résultats de l\'essai (étape 10)', ''];
+  const nom = Object.fromEntries(PERSONNES), txt = Object.fromEntries(REPONSES);
+  for (const [titre, items] of SECTIONS) {
+    const bloc = [];
+    for (const [id, q] of items) {
+      const x = etat[id] || {};
+      const reps = PERSONNES.map(([p]) => x[p] && `${nom[p]} : ${txt[x[p]]}`).filter(Boolean);
+      if (!reps.length && !x.note?.trim()) continue;
+      if (reps.every((r) => r.endsWith(': OK')) && !x.note?.trim()) continue; // tout va bien : on ne le recopie pas
+      bloc.push(`- ${q} → ${reps.join(' ; ') || 'sans réponse'}${x.note?.trim() ? `\n  Note : ${x.note.trim()}` : ''}`);
+    }
+    if (bloc.length) lignes.push(`## ${titre}`, ...bloc, '');
+  }
+  const ok = SECTIONS.flatMap(([, items]) => items).filter(([id]) => PERSONNES.every(([p]) => etat[id]?.[p] === 'ok')).map(([, q]) => q);
+  if (ok.length) lignes.push(`## OK pour les deux (${ok.length})`, ...ok.map((q) => `- ${q}`), '');
+  lignes.push('## Commentaires', (etat.commentaires || '').trim() || '(aucun)');
+  return lignes.join('\n');
+}
+document.getElementById('copier').addEventListener('click', async () => {
+  const t = rapport(), msg = document.getElementById('copie-msg');
+  try { await navigator.clipboard.writeText(t); msg.textContent = 'Copié ! Collez-le dans la conversation avec Claude.'; }
+  catch {
+    const a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select();
+    msg.textContent = document.execCommand('copy') ? 'Copié ! Collez-le dans la conversation avec Claude.' : 'Copie impossible : sélectionnez le texte à la main.';
+    a.remove();
+  }
+});
+document.getElementById('effacer').addEventListener('click', () => {
+  if (!confirm('Effacer toutes les réponses, notes et commentaires de ce téléphone ?')) return;
+  etat = {}; localStorage.removeItem(CLE); location.reload();
+});
+</script>
+</body>
+</html>
