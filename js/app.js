@@ -10,7 +10,7 @@ import { nouvelleSeance, nouvelleSerie, changerFormat, dupliquer, garderSeance, 
   etiquettes, resumeSerie, verifier, FORMATS, FORMATS_PAR_ROLE, REGLAGES } from './seance.js';
 import { charger, enregistrer, protegerStockage } from './db.js';
 import { construireFile, lireReprise, entreeHistorique } from './deroule.js';
-import { lancer, CLE_REPRISE } from './seance-en-cours.js';
+import { lancer, CLE_REPRISE, partagerFit } from './seance-en-cours.js';
 import { conseils, appliquer as appliquerConseils, nomRessenti } from './ressenti.js';
 import { CACHE_PHOTOS, photosDesSeances, toutesLesPhotos, moEstimes } from './photos.js';
 import { prechargerMusique, changerOrdre, nbMorceaux, ecouterCoach, coachDuProfil } from './sons.js';
@@ -18,7 +18,7 @@ import { morceauxDe, ajouter, supprimer, place } from './musique-db.js';
 import { totaux, semaines, regularite, serieSemaines, records, trophees, texteMesure, texteDuree } from './progres.js';
 import { trierImports, titreMorceau, taille, ordreValide, ORDRES, MAX_MORCEAUX, SOURCES, sourceValide, lienValide, lienApp } from './musique.js';
 
-export const VERSION_APP = '0.11.0';
+export const VERSION_APP = '0.12.0';
 
 let etat = null;
 const app = document.getElementById('app');
@@ -261,7 +261,9 @@ function ecranProgres(moi) {
       ${ic(x.obtenu ? TROPHEE : 'M7 11V8a5 5 0 0110 0v3M5 11h14v9H5z', 22)}<span>${esc(x.nom)}</span></div>`).join('')}</div>
     <h2>Historique</h2>
     <div class="carte pr-histo">${vus.map((x) => `<div class="pr-ligne"><div><b>${esc(x.seance || 'Séance')}</b><p>${quand(x.date)} · ${texteDuree(x.secondes ?? (x.minutes || 0) * 60)}${x.ressenti ? ' · ' + nomRessenti(x.ressenti).toLowerCase() : ''}</p></div>
-      <span class="pr-etat${x.complete ? ' ok' : ''}">${x.complete ? 'complète' : 'arrêtée'}</span></div>`).join('')}</div>
+      <span class="pr-etat${x.complete ? ' ok' : ''}">${x.complete ? 'complète' : 'arrêtée'}</span>
+      <button class="pr-fit" data-action="fit" data-id="${esc(x.date)}" aria-label="Exporter pour Garmin la séance du ${quand(x.date)}">.fit</button></div>`).join('')}</div>
+    <p class="note">« .fit » : la séance pour Garmin Connect (site web › Importer des données), par Mail, Fichiers ou AirDrop.</p>
     ${liste.length > vus.length ? `<button class="bouton secondaire" data-action="historique-tout">Voir les ${liste.length} séances</button>` : ''}
   </div>`;
 }
@@ -1000,6 +1002,7 @@ document.addEventListener('click', (e) => {
       sauver(); b.setAttribute('aria-pressed', p.zonesSensibles.includes(id)); break;
     case 'exporter': exporterSauvegarde(); break;
     case 'photos-toutes': garderToutesPhotos(); break;
+    case 'fit': { const x = etat.profils[progresDe]?.historique.find((y) => y.date === id) || p.historique.find((y) => y.date === id); if (x) partagerFit(x); break; }
     case 'rappel-plus-tard': etat.rappelPlusTard = new Date().toISOString(); sauver(); rendre(true); break;
     case 'ecouter-coach': ecouterCoach(coachDuProfil(p)); break;
     case 'reprise-lancer': {

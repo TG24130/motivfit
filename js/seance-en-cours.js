@@ -2,6 +2,7 @@
 import { construireFile, demarrer, tic, fait, passer, precedent, basculerPause, progression, entreeHistorique, repere } from './deroule.js';
 import * as son from './sons.js';
 import { RESSENTIS, ressentiValide } from './ressenti.js';
+import { fichierFit, nomFichierFit } from './fit.js';
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const ic = (d, w = 22, plein = false) => `<svg width="${w}" height="${w}" viewBox="0 0 24 24" ${plein ? 'fill="currentColor"' : 'fill="none" stroke="currentColor"'} stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
@@ -49,6 +50,21 @@ export function lancer({ seance, profil, ex, enregistrer, quandFerme, source = '
 }
 
 export const enCours = () => !!en;
+
+// Séance faite → fichier .fit (js/fit.js) : feuille de partage de l'iPhone (Mail, Fichiers, AirDrop),
+// sinon téléchargement. À appeler dans le toucher.
+export async function partagerFit(entree) {
+  const nom = nomFichierFit(entree);
+  const f = new File([fichierFit(entree)], nom, { type: 'application/octet-stream' });
+  if (navigator.canShare?.({ files: [f] })) {
+    try { await navigator.share({ files: [f], title: 'Séance MotivFit pour Garmin' }); return; }
+    catch (e) { if (e?.name === 'AbortError') return; }
+  }
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(f); a.download = nom;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+}
 
 function battement() {
   if (!en || en.fin) return;
@@ -181,6 +197,7 @@ function clic(ev) {
     case 'stop': en.confirmer = false; terminer(false); break;
     case 'annuler': en.confirmer = false; terminer(false, false); break;
     case 'fermer': fermer(); break;
+    case 'fit': if (en.fin) partagerFit(en.fin); break;
     case 'ressenti':
       if (!en.fin) break;
       en.fin.ressenti = ressentiValide(b.dataset.v);
@@ -213,7 +230,9 @@ function terminer(complete, garder = true) {
       <div class="carte"><div class="gros-titre">${entree.exercices.length}</div><p>exercice${entree.exercices.length > 1 ? 's' : ''}</p></div>
     </div>
     <p>${en.fin ? 'Séance enregistrée dans vos progrès.' : 'Aucun effort terminé : rien n\'est enregistré.'}</p>
-    ${en.fin ? '<div class="ressenti" id="live-ressenti"></div>' : ''}
+    ${en.fin ? `<div class="ressenti" id="live-ressenti"></div>
+      <button class="bouton secondaire" data-a="fit">Exporter pour Garmin (.fit)</button>
+      <p class="note">Puis connect.garmin.com › Importer des données. Inutile si la montre a déjà enregistré la séance (doublon).</p>` : ''}
     <button class="bouton" data-a="fermer">Terminer</button></div>`;
   if (en.fin) dessinerRessenti();
 }

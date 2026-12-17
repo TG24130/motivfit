@@ -312,3 +312,4 @@ a.ajout-serie { text-decoration: none; display: flex; align-items: center; justi
 .ressenti-titre { margin: 0; font-weight: 700; }
 .ressenti-choix { justify-content: center; }
 .ressenti-conseils { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 4px; }
+.pr-fit { flex: none; margin-left: 8px; min-width: 44px; min-height: 32px; font: 600 12px var(--corps); color: var(--acc); background: transparent; border: 1px solid var(--acc); border-radius: 10px; }

@@ -127,6 +127,7 @@ await cas('Séance jusqu\'au bout puis écran de fin', async () => {
   await cliquer('[data-a="fait"]');              // la seule série, seul effort de la séance
   await attendre(() => texte().includes('SÉANCE TERMINÉE'), 'écran de fin');
   await attendre(() => $('[data-a="ressenti"]'), 'choix du ressenti');
+  await attendre(() => $('[data-a="fit"]'), 'bouton Exporter pour Garmin');
 });
 await cas('Ressenti « Facile » : conseil 6 → 7 kg puis appliqué', async () => {
   await cliquer('[data-a="ressenti"][data-v="1"]');
@@ -145,6 +146,7 @@ await cas('Terminer : retour sur Aujourd\'hui', async () => {
   await attendre(() => !$('.live') && cadre.contentWindow.location.hash === '#/aujourdhui', 'retour');
 });
 await cas('Progrès : séance du jour notée « facile »', () => aller('#/progres', 'facile'));
+await cas('Progrès : bouton « .fit » sur chaque séance', () => attendre(() => doc().querySelectorAll('.pr-fit').length === 2, '2 boutons .fit'));
 
 document.getElementById('bilan').innerHTML = mauvais
   ? `<span class="ko">${mauvais} échec${mauvais > 1 ? 's' : ''}</span>, ${bons} réussi${bons > 1 ? 's' : ''}`
