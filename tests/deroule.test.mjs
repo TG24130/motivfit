@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { nouvelleSeance, nouvelleSerie, TRANSITION } from '../js/seance.js';
 import { construireFile, demarrer, tic, fait, passer, precedent, basculerPause, progression, entreeHistorique,
-  repere, dureeFile, PREPARATION } from '../js/deroule.js';
+  repere, dureeFile, PREPARATION, lireReprise } from '../js/deroule.js';
 
 let n = 0;
 const id = () => 'id' + ++n;
@@ -112,4 +112,20 @@ test('séance sans rien à faire : file vide, terminée tout de suite', () => {
   s.series.forEach((x) => { x.reglages.dureeFixe = 0; });
   assert.deepEqual(construireFile(s), []);
   assert.ok(demarrer([]).fini);
+});
+
+test('séance interrompue : reprise en pause, refusée si trop vieille, autre profil ou illisible', () => {
+  const s = { ...nouvelleSeance('S', id), series: [serie('principale', 'circuit', { effort: 8, repos: 6, tours: 1, dureeFixe: 0 }, ['a', 'b'])] };
+  const file = construireFile(s);
+  const m = { ...demarrer(file), i: 2, faits: [1] };
+  const maintenant = 1_000_000_000;
+  const texte = (x) => JSON.stringify({ profil: 'thierry', seance: s, m, source: 'mp3', quand: maintenant - 3600e3, ...x });
+  const r = lireReprise(texte(), 'thierry', maintenant);
+  assert.equal(r.m.i, 2); assert.equal(r.m.pause, true); assert.deepEqual(r.m.faits, [1]); assert.equal(r.source, 'mp3');
+  assert.equal(lireReprise(texte(), 'severine', maintenant), null);
+  assert.equal(lireReprise(texte({ quand: maintenant - 25 * 3600e3 }), 'thierry', maintenant), null);
+  assert.equal(lireReprise(texte({ m: { ...m, i: 99 } }), 'thierry', maintenant), null);
+  assert.equal(lireReprise(texte({ m: { ...m, fini: true } }), 'thierry', maintenant), null);
+  assert.equal(lireReprise('{abc', 'thierry', maintenant), null);
+  assert.equal(lireReprise(null, 'thierry', maintenant), null);
 });

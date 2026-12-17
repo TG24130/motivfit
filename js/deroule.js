@@ -194,3 +194,16 @@ export function repere(e) {
   if (e.nbExos > 1) bits.push(`EXO ${e.exo}/${e.nbExos}`);
   return bits.join(' · ');
 }
+
+// Séance interrompue (app fermée, iPhone redémarré) : état gardé au fil de l'eau dans le téléphone.
+// Renvoie { seance, m, quand } à reprendre (en pause) ou null (illisible, trop vieille, autre profil, finie).
+export const REPRISE_HEURES = 24;
+export function lireReprise(texte, profilId, maintenant = Date.now()) {
+  let d;
+  try { d = JSON.parse(texte); } catch { return null; }
+  if (!d || d.profil !== profilId || !d.seance?.series || !d.m || !Array.isArray(d.m.faits)) return null;
+  if (!(maintenant - d.quand < REPRISE_HEURES * 3600e3) || d.m.fini) return null;
+  const file = construireFile(d.seance);
+  if (!Number.isInteger(d.m.i) || d.m.i < 0 || d.m.i >= file.length) return null;
+  return { seance: d.seance, m: { ...d.m, pause: true, faits: d.m.faits.filter((k) => Number.isInteger(k) && k < file.length) }, quand: d.quand, source: d.source };
+}

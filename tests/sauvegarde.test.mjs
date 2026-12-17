@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { etatInitial, completer, profilActif, MATERIEL } from '../js/modele.js';
-import { exporter, lire, nomFichier } from '../js/sauvegarde.js';
+import { exporter, lire, nomFichier, rappelSauvegarde } from '../js/sauvegarde.js';
 
 test('état initial : deux profils, aucun actif', () => {
   const e = etatInitial();
@@ -44,4 +44,17 @@ test('profil actif inconnu est remis à zéro', () => {
 
 test('nom du fichier de sauvegarde daté', () => {
   assert.equal(nomFichier(new Date(2026, 11, 5)), 'motivfit-sauvegarde-2026-12-05.json');
+});
+
+test('rappel de sauvegarde : jamais ou 14 jours, seulement avec des données, « plus tard » 3 jours', () => {
+  const e = etatInitial();
+  const t = new Date('2026-12-17T12:00:00');
+  assert.equal(rappelSauvegarde(e, t), null); // rien à perdre
+  e.profils.thierry.historique.push({ date: '2026-12-10' });
+  assert.deepEqual(rappelSauvegarde(e, t), { jours: null });
+  e.derniereSauvegarde = '2026-12-10T12:00:00'; assert.equal(rappelSauvegarde(e, t), null);
+  e.derniereSauvegarde = '2026-12-01T12:00:00'; assert.deepEqual(rappelSauvegarde(e, t), { jours: 16 });
+  e.rappelPlusTard = '2026-12-16T12:00:00'; assert.equal(rappelSauvegarde(e, t), null);
+  e.rappelPlusTard = '2026-12-13T12:00:00'; assert.deepEqual(rappelSauvegarde(e, t), { jours: 16 });
+  assert.equal(completer(e).derniereSauvegarde, '2026-12-01T12:00:00'); // gardé à la relecture
 });

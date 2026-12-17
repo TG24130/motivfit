@@ -17,21 +17,32 @@ const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart
 let en = null; // séance en cours : { seance, file, m, ex, enregistrer, quandFerme, el, boucle, dernier, i, pause, confirmer }
 
 // À appeler directement dans le toucher « Lancer » (son et musique doivent démarrer dans le geste).
-export function lancer({ seance, profil, ex, enregistrer, quandFerme, source = 'mp3' }) {
+// Séance en cours gardée dans le téléphone (reprise après fermeture de l'app, js/deroule.js lireReprise).
+export const CLE_REPRISE = 'motivfit-seance-en-cours';
+function garderReprise() {
+  if (!en || en.fin) return;
+  try { localStorage.setItem(CLE_REPRISE, JSON.stringify({ profil: en.profilId, seance: en.seance, m: en.m, source: en.source, quand: Date.now() })); } catch { /* stockage plein : tant pis */ }
+}
+const oublierReprise = () => { try { localStorage.removeItem(CLE_REPRISE); } catch { /* rien */ } };
+
+// `reprise` : état du déroulé d'une séance interrompue (repart en pause).
+export function lancer({ seance, profil, ex, enregistrer, quandFerme, source = 'mp3', reprise = null }) {
   if (en) return;
   const file = construireFile(seance);
   son.activerSon(son.coachDuProfil(profil));
   // Nos MP3 seulement si choisis : avec Spotify ou Deezer, leur app joue déjà la musique.
-  const musique = source === 'mp3' ? son.demarrerMusique() : false;
+  const musique = source === 'mp3' && !reprise ? son.demarrerMusique() : false;
   const el = document.createElement('div');
   el.className = 'live'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'Séance en cours');
   document.body.appendChild(el);
   document.body.classList.add('en-seance');
-  en = { seance, file, m: demarrer(file), ex, enregistrer, quandFerme, source, el, dernier: Date.now(), i: -1, pause: null, confirmer: false, musique, fin: null };
+  en = { seance, file, m: reprise || demarrer(file), profilId: profil.id, ex, enregistrer, quandFerme, source, el, dernier: Date.now(), i: -1, pause: null, confirmer: false, musique, fin: null };
   son.garderEcranAllume();
   el.addEventListener('click', clic);
   en.boucle = setInterval(battement, 200);
+  en.garde = setInterval(garderReprise, 5000);
   dessiner();
+  garderReprise();
 }
 
 export const enCours = () => !!en;
@@ -69,6 +80,7 @@ function puces() {
 
 function dessiner() {
   const { file, m, el } = en;
+  if (m.i !== en.i) garderReprise();
   en.i = m.i; en.pause = m.pause;
   const e = file[m.i];
   const effort = e.type === 'effort';
@@ -171,7 +183,7 @@ function clic(ev) {
 
 // `garder` : false quand on arrête sans enregistrer (l'activité est annulée).
 function terminer(complete, garder = true) {
-  clearInterval(en.boucle);
+  clearInterval(en.boucle); clearInterval(en.garde); oublierReprise();
   son.arreterMusique();
   son.relacherEcran();
   const entree = entreeHistorique(en.seance, en.file, en.m);
@@ -201,6 +213,7 @@ function fermer() {
 }
 
 document.addEventListener('visibilitychange', () => {
+  if (en && document.hidden) garderReprise();
   if (!en || document.hidden || en.fin) return;
   son.garderEcranAllume(); son.reveiller();
 });

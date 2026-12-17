@@ -93,7 +93,7 @@
 const SECTIONS = [
   ['Installation et mise à jour', [
     ['inst-accueil', "L'app s'ouvre depuis son icône de l'écran d'accueil", "Pas depuis Safari."],
-    ['inst-version', 'La version affichée en bas de l\'onglet Moi est la 0.8.1 (ou plus)', "Sinon, fermer et rouvrir l'app une ou deux fois."],
+    ['inst-version', 'La version affichée en bas de l\'onglet Moi est la 0.9.0 (ou plus)', "Sinon, fermer et rouvrir l'app une ou deux fois."],
     ['inst-avion', "L'app s'ouvre et une séance se lance en mode avion", 'Les photos des exercices peuvent manquer, le reste doit marcher.']
   ]],
   ['Ma semaine et rappels', [
@@ -119,11 +119,12 @@ const SECTIONS = [
   ]],
   ['Séance en cours', [
     ['live-bips', 'Bips 5-4-3-2-1 à la fin de chaque effort et de chaque repos', ''],
-    ['live-voix', 'Voix du coach : « GO ! » au départ, « BRAVO ! » à la fin', ''],
+    ['live-voix', 'Voix du coach : seulement « GO ! » au départ et « BRAVO ! » à la fin, sans autre phrase', 'Aussi : Moi → « Écouter GO puis BRAVO ».'],
     ['live-ecran', "L'écran reste allumé pendant toute la séance", ''],
     ['live-verrou', 'Écran verrouillé ou autre app ouverte : que se passe-t-il ? (bips, minuteur au retour)', 'Décrire ce qui se passe.'],
     ['live-commandes', 'Pause, Fait, exercice précédent / suivant', ''],
     ['live-arreter', 'Bouton « Arrêter » : « Arrêter et enregistrer » puis « Arrêter sans enregistrer »', 'Vérifier dans Progrès que seule la première compte.'],
+    ['live-reprise', "Fermer l'app en pleine séance puis la rouvrir : « Séance interrompue » propose de reprendre ou d'enregistrer", ''],
     ['live-photos', 'Photos des exercices lisibles pendant la séance', ''],
     ['live-repos', "Pendant le repos, l'exercice suivant s'affiche en grand", '']
   ]],
@@ -139,6 +140,7 @@ const SECTIONS = [
     ['ex-recherche', 'Rechercher un exercice, filtres (muscles, matériel, niveau)', ''],
     ['ex-fiche', "Fiche d'un exercice : photos, consignes ; la flèche ramène à l'écran d'avant", ''],
     ['pro-fiche', 'Progrès : séances, minutes, régularité, records, trophées à jour après une séance', ''],
+    ['sauv-rappel', "Aujourd'hui rappelle de sauvegarder (si jamais fait ou plus de 14 jours) ; « Sauvegarder maintenant » range le fichier dans Fichiers", ''],
     ['sauv-export', 'Moi → « Exporter une sauvegarde », puis la réimporter', 'À faire avant de supprimer l\'icône de l\'app.']
   ]]
 ];

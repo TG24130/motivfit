@@ -5,18 +5,18 @@ import { silhouette, schemaComplet, schemaCliquable } from './corps.js';
 import { proposerSeance, hasard, DUREES } from './proposer.js';
 import { JOURS, semaineVisee, lundiDe, ajouterJours, dateCle, lireDate, basculerJour, prevuLe, minutesPrevues, fichierIcs, indexJour } from './planning.js';
 import { PROGRAMMES, programmeDe, minutesParSemaine, etatProgramme, seanceDuJour as seanceProgJour, demarrerProgramme, composerSeanceProgramme } from './programmes.js';
-import { exporter, lire, nomFichier } from './sauvegarde.js';
+import { exporter, lire, nomFichier, rappelSauvegarde } from './sauvegarde.js';
 import { nouvelleSeance, nouvelleSerie, changerFormat, dupliquer, garderSeance, reprendreSeance, dureeSerie, dureeSeance, formaterDuree,
   etiquettes, resumeSerie, verifier, FORMATS, FORMATS_PAR_ROLE, REGLAGES } from './seance.js';
 import { charger, enregistrer, protegerStockage } from './db.js';
-import { construireFile } from './deroule.js';
-import { lancer } from './seance-en-cours.js';
-import { prechargerMusique, changerOrdre, nbMorceaux } from './sons.js';
+import { construireFile, lireReprise, entreeHistorique } from './deroule.js';
+import { lancer, CLE_REPRISE } from './seance-en-cours.js';
+import { prechargerMusique, changerOrdre, nbMorceaux, ecouterCoach, coachDuProfil } from './sons.js';
 import { morceauxDe, ajouter, supprimer, place } from './musique-db.js';
 import { totaux, semaines, regularite, serieSemaines, records, trophees, texteMesure, texteDuree } from './progres.js';
 import { trierImports, titreMorceau, taille, ordreValide, ORDRES, MAX_MORCEAUX, SOURCES, sourceValide, lienValide, lienApp } from './musique.js';
 
-export const VERSION_APP = '0.8.1';
+export const VERSION_APP = '0.9.0';
 
 let etat = null;
 const app = document.getElementById('app');
@@ -69,8 +69,16 @@ let attente = null;
 function sauver() {
   etat.majLe = new Date().toISOString();
   clearTimeout(attente);
-  attente = setTimeout(() => enregistrer(etat).catch(() => message("Enregistrement impossible sur ce téléphone.")), 200);
+  attente = setTimeout(ecrireMaintenant, 200);
 }
+function ecrireMaintenant() {
+  attente = null;
+  return enregistrer(etat).catch(() => message("Enregistrement impossible sur ce téléphone."));
+}
+// L'app passe en arrière-plan ou se ferme : on écrit tout de suite ce qui attendait.
+const vider = () => { if (attente) { clearTimeout(attente); ecrireMaintenant(); } };
+document.addEventListener('visibilitychange', () => { if (document.hidden) vider(); });
+window.addEventListener('pagehide', vider);
 
 function appliquerTheme(p) {
   const c = COULEURS[p?.couleur] || COULEURS.citron;
@@ -111,6 +119,8 @@ function ecranAujourdhui(p) {
       <div><div class="gros-titre" style="font-size:17px">${fait} / ${obj} séances cette semaine</div>
         <p>${fait >= obj ? 'Objectif atteint, bravo !' : 'Objectif : ' + obj + ' séances par semaine.'}</p></div>
     </div>
+    ${carteReprise(p)}
+    ${carteRappelSauvegarde()}
     ${carteSemaine(p)}
     ${cartePrevue(p)}
     <div class="grille3">
@@ -121,6 +131,33 @@ function ecranAujourdhui(p) {
     <a class="carte" href="suivi/" style="text-decoration:none;color:inherit">
       <h2>Construction de l'app</h2><p>Voir où en est le projet et ce qu'il reste à faire →</p></a>
   </div>`;
+}
+
+// Séance interrompue (app fermée en pleine séance) : la reprendre, garder ce qui est fait, ou l'abandonner.
+const repriseDe = (p) => { try { return lireReprise(localStorage.getItem(CLE_REPRISE), p.id); } catch { return null; } };
+function carteReprise(p) {
+  const r = repriseDe(p);
+  if (!r) return '';
+  const n = r.m.faits.length;
+  return `<div class="carte accent">
+    <h2 style="color:inherit">Séance interrompue</h2>
+    <div class="gros-titre">${esc(r.seance.nom)}</div>
+    <p>Commencée ${esc(new Date(r.quand).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' }))} · ${n} effort${n > 1 ? 's' : ''} fait${n > 1 ? 's' : ''}.</p>
+    <button class="bouton sombre" data-action="reprise-lancer">${ic(ICONES.lecture, 18)} Reprendre où j'en étais</button>
+    ${n ? '<button class="bouton secondaire" data-action="reprise-garder">Enregistrer ce qui est fait</button>' : ''}
+    <button class="lien-sombre" data-action="reprise-oublier" style="background:none;border:none">Abandonner cette séance</button></div>`;
+}
+
+// Rappel de sauvegarde : les données ne vivent que sur ce téléphone.
+function carteRappelSauvegarde() {
+  const r = rappelSauvegarde(etat);
+  if (!r) return '';
+  return `<div class="carte">
+    <h2>Sauvegarde</h2>
+    <p>${r.jours === null ? 'Aucune sauvegarde pour l\'instant.' : `Dernière sauvegarde il y a ${r.jours} jours.`}
+      Vos séances et vos progrès ne sont que sur ce téléphone : rangez une copie dans Fichiers (iCloud Drive).</p>
+    <button class="bouton" data-action="exporter">Sauvegarder maintenant</button>
+    <button class="lien-sombre" data-action="rappel-plus-tard" style="background:none;border:none;color:var(--doux);width:100%">Plus tard</button></div>`;
 }
 
 // Les 7 jours de la semaine : prévus (cerclés), faits (pleins), aujourd'hui souligné.
@@ -258,6 +295,12 @@ function ecranMoi(p) {
           <label class="nom" for="mat-${m.id}">${esc(m.nom)}</label>
           ${m.charges ? `<input type="text" inputmode="decimal" aria-label="Poids ${esc(m.nom)}" data-action="charges" data-id="${m.id}" value="${esc((r.charges || []).join(', ').replace(/\./g, ','))}">` : ''}</div>`;
       }).join('')}</div>
+    </div>
+
+    <div class="carte">
+      <h2>Voix du coach</h2>
+      <p>Pendant les séances, le coach dit seulement « GO ! » au départ de chaque effort et « BRAVO ! » à la fin.</p>
+      <button class="bouton secondaire" data-action="ecouter-coach">Écouter GO puis BRAVO</button>
     </div>
 
     <div class="carte" id="carte-musique">
@@ -807,14 +850,15 @@ function rendre(garderScroll = false) {
 async function exporterSauvegarde() {
   const texte = exporter(etat), nom = nomFichier();
   const fichier = new File([texte], nom, { type: 'application/json' });
+  const fait = (texteMsg) => { etat.derniereSauvegarde = new Date().toISOString(); sauver(); if (texteMsg) message(texteMsg); if (routeCourante() === 'aujourdhui') rendre(true); };
   if (navigator.canShare && navigator.canShare({ files: [fichier] })) {
-    try { await navigator.share({ files: [fichier], title: 'Sauvegarde MotivFit' }); return; }
+    try { await navigator.share({ files: [fichier], title: 'Sauvegarde MotivFit' }); fait('Sauvegarde envoyée.'); return; }
     catch (e) { if (e.name === 'AbortError') return; }
   }
   const a = document.createElement('a');
   a.href = URL.createObjectURL(fichier); a.download = nom; a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 5000);
-  message('Sauvegarde téléchargée.');
+  fait('Sauvegarde téléchargée.');
 }
 
 async function importerSauvegarde(fichier) {
@@ -890,6 +934,25 @@ document.addEventListener('click', (e) => {
       p.zonesSensibles = p.zonesSensibles.includes(id) ? p.zonesSensibles.filter((z) => z !== id) : [...p.zonesSensibles, id];
       sauver(); b.setAttribute('aria-pressed', p.zonesSensibles.includes(id)); break;
     case 'exporter': exporterSauvegarde(); break;
+    case 'rappel-plus-tard': etat.rappelPlusTard = new Date().toISOString(); sauver(); rendre(true); break;
+    case 'ecouter-coach': ecouterCoach(coachDuProfil(p)); break;
+    case 'reprise-lancer': {
+      const r = repriseDe(p);
+      if (!r) { rendre(true); break; }
+      lancer({ seance: r.seance, profil: p, ex: (x) => bib?.parId.get(x), source: r.source || 'aucune', reprise: r.m,
+        enregistrer: (entree) => { p.historique.push(entree); sauver(); },
+        quandFerme: () => { location.hash = '#/aujourdhui'; rendre(); } });
+      if (!bib) chargerBibliotheque();
+      break;
+    }
+    case 'reprise-garder': {
+      const r = repriseDe(p);
+      if (r?.m.faits.length) { p.historique.push(entreeHistorique(r.seance, construireFile(r.seance), r.m, new Date(r.quand))); sauver(); message('Séance enregistrée dans vos progrès.'); }
+      localStorage.removeItem(CLE_REPRISE); rendre(true); break;
+    }
+    case 'reprise-oublier':
+      if (!confirm('Abandonner cette séance ? Rien ne sera enregistré.')) break;
+      localStorage.removeItem(CLE_REPRISE); rendre(true); break;
     case 'progres-de': progresDe = id; historiqueTout = false; rendre(true); break;
     case 'historique-tout': historiqueTout = true; rendre(true); break;
     case 'musique-ordre':

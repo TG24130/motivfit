@@ -9,8 +9,10 @@ import { ordreLecture, suivant, titreMorceau, ordreValide, MAX_MORCEAUX } from '
 // Voix de coach : un MP3 par coach, découpé en phrases (début, fin en secondes) ; gain pour égaliser le volume.
 // Voix de femme pour Thierry, voix d'homme pour Séverine.
 const COACHS = {
-  'coach-thierry': { gain: 2.0, go: [0, 0.5], bravo: [3.0, 5.55] },
-  'coach-severine': { gain: 1.28, go: [0.02, 0.5], bravo: [3.46, 6.2] }
+// « bravo » = le dernier morceau de voix du fichier (silences mesurés le 2026-12-17 : l'ancien découpage
+// prenait aussi la phrase d'avant).
+  'coach-thierry': { gain: 2.0, go: [0, 0.5], bravo: [4.4, 5.55] },
+  'coach-severine': { gain: 1.28, go: [0.02, 0.5], bravo: [5.02, 6.3] }
 };
 export const coachDuProfil = (p) => (p.id === 'severine' || (p.id !== 'thierry' && p.couleur === 'corail') ? 'coach-severine' : 'coach-thierry');
 
@@ -29,6 +31,13 @@ export function activerSon(nomCoach) {
   } catch { ctx = null; }
   if (coach !== nomCoach) { coach = nomCoach; coachBuf = null; }
   chargerVoix();
+}
+
+// Écouter « GO » puis « BRAVO » du coach (onglet Moi), à appeler dans le toucher.
+export async function ecouterCoach(nomCoach) {
+  activerSon(nomCoach);
+  await chargerVoix();
+  jouer(['go', 'bravo']);
 }
 
 async function chargerVoix() {
