@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MotivFit · tests d'écrans</title>
+<style>
+  body { font: 15px/1.4 system-ui, sans-serif; background: #0E0F12; color: #F4F5F7; margin: 0; padding: 16px; }
+  h1 { margin: 0 0 4px; font-size: 20px; }
+  .note { color: #A3A7B0; margin: 0 0 12px; }
+  #bilan { font-weight: 700; margin: 8px 0; }
+  #liste { list-style: none; padding: 0; margin: 0 0 16px; }
+  #liste li { padding: 4px 0; border-bottom: 1px solid #2A2D34; }
+  .ok { color: #D4FF3A; } .ko { color: #FF8A66; }
+  iframe { width: 390px; height: 760px; border: 1px solid #2A2D34; border-radius: 16px; background: #0E0F12; }
+</style>
+</head>
+<body>
+<h1>Tests d'écrans</h1>
+<p class="note">Ouvre l'app dans le cadre ci-dessous avec une base d'essai à part (« motivfit-ecrans ») : les vraies données ne sont pas touchées.
+La séance d'essai joue les sons du coach.</p>
+<div id="bilan">En cours…</div>
+<ul id="liste"></ul>
+<iframe id="app" title="MotivFit en test"></iframe>
+<script type="module">
+import { etatInitial } from '../js/modele.js';
+import { nouvelleSeance, nouvelleSerie } from '../js/seance.js';
+
+const BASE = 'motivfit-ecrans', EX = 'squat-au-poids-du-corps';
+const cadre = document.getElementById('app'), liste = document.getElementById('liste');
+const erreurs = [];
+const pause = (ms) => new Promise((ok) => setTimeout(ok, ms));
+const doc = () => cadre.contentDocument;
+const $ = (sel) => doc().querySelector(sel);
+const texte = () => doc().body.innerText;
+
+function idb(action) {
+  return new Promise((ok, ko) => {
+    const r = indexedDB.open(BASE, 1);
+    r.onupgradeneeded = () => r.result.createObjectStore('donnees');
+    r.onerror = () => ko(r.error);
+    r.onsuccess = () => {
+      const db = r.result, t = db.transaction('donnees', 'readwrite'), m = t.objectStore('donnees');
+      const q = action(m);
+      t.oncomplete = () => { db.close(); ok(q?.result); };
+      t.onerror = () => ko(t.error);
+    };
+  });
+}
+const effacer = () => new Promise((ok) => { const r = indexedDB.deleteDatabase(BASE); r.onsuccess = r.onerror = r.onblocked = () => ok(); });
+const lireEtat = () => idb((m) => m.get('etat'));
+
+// Attend qu'une condition soit vraie (3 s au plus).
+async function attendre(cond, quoi) {
+  for (let i = 0; i < 30; i++) { try { if (cond()) return; } catch { /* pas encore */ } await pause(100); }
+  throw new Error(`pas trouvé : ${quoi}`);
+}
+function ecouter() {
+  const w = cadre.contentWindow;
+  w.addEventListener('error', (e) => erreurs.push(e.message));
+  w.addEventListener('unhandledrejection', (e) => erreurs.push(String(e.reason)));
+  const ce = w.console.error.bind(w.console);
+  w.console.error = (...a) => { erreurs.push(a.join(' ')); ce(...a); };
+}
+async function ouvrir(hash) {
+  await new Promise((ok) => { cadre.onload = ok; cadre.src = `../index.html?ecrans${hash}`; });
+  ecouter();
+  await attendre(() => !texte().includes('Chargement de MotivFit'), 'app chargée');
+}
+async function aller(hash, attendu) {
+  cadre.contentWindow.location.hash = hash;
+  await attendre(() => texte().includes(attendu), `« ${attendu} » sur ${hash}`);
+}
+const cliquer = async (sel) => { await attendre(() => $(sel), sel); $(sel).click(); await pause(150); };
+
+let bons = 0, mauvais = 0;
+async function cas(nom, fn) {
+  const li = document.createElement('li'); li.textContent = `… ${nom}`; liste.appendChild(li);
+  const avant = erreurs.length;
+  try {
+    await fn();
+    if (erreurs.length > avant) throw new Error(erreurs.slice(avant).join(' | '));
+    li.textContent = `✔ ${nom}`; li.className = 'ok'; bons++;
+  } catch (e) { li.textContent = `✘ ${nom} : ${e.message}`; li.className = 'ko'; mauvais++; }
+}
+
+// Données d'essai : profil Thierry, une séance d'une seule série (1 × 10, 6 kg ; échauffement et retour au calme
+// vides et sans durée, pour la finir en deux touchers), une séance passée notée « dur ».
+const s = nouvelleSeance('Essai écrans');
+const serie = nouvelleSerie('principale', 'series');
+serie.reglages = { ...serie.reglages, series: 1, reps: 10, charge: '6 kg' };
+serie.exercices = [{ id: EX, detail: '' }];
+const vide = (role) => { const x = nouvelleSerie(role, 'circuit'); x.reglages.dureeFixe = 0; return x; };
+s.series = [vide('echauffement'), serie, vide('retour')];
+const etat = etatInitial();
+etat.profilActif = 'thierry';
+const p = etat.profils.thierry;
+p.seances = [s];
+const hier = new Date(Date.now() - 86400000).toISOString();
+p.historique = [{ date: hier, seanceId: s.id, seance: s.nom, minutes: 20, secondes: 1200, exercices: [EX], efforts: 3, complete: true,
+  perfs: [{ id: EX, series: 3, reps: 10, kg: 0, duree: 0 }], ressenti: 3 }];
+
+await effacer();
+await idb((m) => m.put(etat, 'etat'));
+
+await cas('Ouverture sur Aujourd\'hui', () => ouvrir('#/aujourdhui').then(() => attendre(() => texte().includes('Essai écrans') || $('.ecran'), 'écran Aujourd\'hui')));
+await cas('Séances', () => aller('#/seances', 'Essai écrans'));
+await cas('Composer la séance', () => aller(`#/seances/${s.id}`, '6 kg'));
+await cas('Exercices', () => aller('#/exercices', 'dans la bibliothèque'));
+await cas('Fiche d\'exercice', () => aller(`#/exercices/${EX}`, 'Squat au poids du corps'));
+await cas('Progrès (ressenti « dur » dans l\'historique)', () => aller('#/progres', 'dur'));
+await cas('Moi', () => aller('#/moi', 'MON PROFIL'));
+await cas('Ma semaine', () => aller('#/semaine', 'semaine'));
+await cas('Séance proposée', () => aller('#/proposer', 'Lancer'));
+
+await cas('Lancer : rappel « Musculation » sur la montre', async () => {
+  await aller(`#/seances/${s.id}`, '6 kg');
+  await cliquer('[data-action="lancer"]');
+  await attendre(() => $('.choix-musique .rappel-montre')?.textContent.includes('Musculation'), 'rappel montre');
+});
+await cas('Séance jusqu\'au bout puis écran de fin', async () => {
+  await cliquer('[data-m="source"][data-id="aucune"]');
+  await cliquer('[data-m="lancer"]');
+  await attendre(() => $('.live'), 'séance en cours');
+  await cliquer('[data-a="passer"]');            // préparation
+  await cliquer('[data-a="fait"]');              // la seule série, seul effort de la séance
+  await attendre(() => texte().includes('SÉANCE TERMINÉE'), 'écran de fin');
+  await attendre(() => $('[data-a="ressenti"]'), 'choix du ressenti');
+});
+await cas('Ressenti « Facile » : conseil 6 → 7 kg puis appliqué', async () => {
+  await cliquer('[data-a="ressenti"][data-v="1"]');
+  await attendre(() => texte().includes('charge 6 → 7 kg'), 'conseil 6 → 7 kg');
+  await cliquer('[data-a="conseils"]');
+  await attendre(() => texte().includes('C\'est noté dans la séance'), 'confirmation');
+  await pause(500);
+  const e = await lireEtat();
+  const lu = e.profils.thierry;
+  const charge = lu.seances[0].series.find((x) => x.role === 'principale').reglages.charge;
+  if (charge !== '7 kg') throw new Error(`charge enregistrée : ${charge}`);
+  if (lu.historique.at(-1).ressenti !== 1) throw new Error('ressenti non enregistré');
+});
+await cas('Terminer : retour sur Aujourd\'hui', async () => {
+  await cliquer('[data-a="fermer"]');
+  await attendre(() => !$('.live') && cadre.contentWindow.location.hash === '#/aujourdhui', 'retour');
+});
+await cas('Progrès : séance du jour notée « facile »', () => aller('#/progres', 'facile'));
+
+document.getElementById('bilan').innerHTML = mauvais
+  ? `<span class="ko">${mauvais} échec${mauvais > 1 ? 's' : ''}</span>, ${bons} réussi${bons > 1 ? 's' : ''}`
+  : `<span class="ok">${bons} tests d'écrans réussis</span>`;
+document.title = mauvais ? `✘ ${mauvais} échec(s)` : `✔ ${bons} réussis`;
+</script>
+</body>
+</html>

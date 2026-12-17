@@ -1,6 +1,7 @@
 // Écran plein écran « Séance en cours » : affiche le déroulé (js/deroule.js) et joue les sons (js/sons.js).
 import { construireFile, demarrer, tic, fait, passer, precedent, basculerPause, progression, entreeHistorique, repere } from './deroule.js';
 import * as son from './sons.js';
+import { RESSENTIS, ressentiValide } from './ressenti.js';
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const ic = (d, w = 22, plein = false) => `<svg width="${w}" height="${w}" viewBox="0 0 24 24" ${plein ? 'fill="currentColor"' : 'fill="none" stroke="currentColor"'} stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
@@ -26,7 +27,9 @@ function garderReprise() {
 const oublierReprise = () => { try { localStorage.removeItem(CLE_REPRISE); } catch { /* rien */ } };
 
 // `reprise` : état du déroulé d'une séance interrompue (repart en pause).
-export function lancer({ seance, profil, ex, enregistrer, quandFerme, source = 'mp3', reprise = null }) {
+// `noter(entree)` : enregistre l'effort ressenti et renvoie les conseils pour la fois suivante (js/ressenti.js) ;
+// `appliquerConseils(liste)` : les reporte dans la séance.
+export function lancer({ seance, profil, ex, enregistrer, quandFerme, source = 'mp3', reprise = null, noter = () => [], appliquerConseils = () => {} }) {
   if (en) return;
   const file = construireFile(seance);
   son.activerSon(son.coachDuProfil(profil));
@@ -36,7 +39,7 @@ export function lancer({ seance, profil, ex, enregistrer, quandFerme, source = '
   el.className = 'live'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'Séance en cours');
   document.body.appendChild(el);
   document.body.classList.add('en-seance');
-  en = { seance, file, m: reprise || demarrer(file), profilId: profil.id, ex, enregistrer, quandFerme, source, el, dernier: Date.now(), i: -1, pause: null, confirmer: false, musique, fin: null };
+  en = { seance, file, m: reprise || demarrer(file), profilId: profil.id, ex, enregistrer, quandFerme, noter, appliquerConseils, conseils: [], applique: false, source, el, dernier: Date.now(), i: -1, pause: null, confirmer: false, musique, fin: null };
   son.garderEcranAllume();
   el.addEventListener('click', clic);
   en.boucle = setInterval(battement, 200);
@@ -178,6 +181,15 @@ function clic(ev) {
     case 'stop': en.confirmer = false; terminer(false); break;
     case 'annuler': en.confirmer = false; terminer(false, false); break;
     case 'fermer': fermer(); break;
+    case 'ressenti':
+      if (!en.fin) break;
+      en.fin.ressenti = ressentiValide(b.dataset.v);
+      en.conseils = en.noter(en.fin) || []; en.applique = false;
+      dessinerRessenti(); break;
+    case 'conseils':
+      if (!en.conseils.length || en.applique) break;
+      en.appliquerConseils(en.conseils); en.applique = true;
+      dessinerRessenti(); break;
   }
 }
 
@@ -197,11 +209,30 @@ function terminer(complete, garder = true) {
     <p class="live-seance">${esc(en.seance.nom)}</p>
     <div class="grille3">
       <div class="carte"><div class="gros-titre">${mmss(s)}</div><p>durée réelle</p></div>
-      <div class="carte"><div class="gros-titre">${entree.efforts}</div><p>effort${entree.efforts > 1 ? 's' : ''} faits</p></div>
+      <div class="carte"><div class="gros-titre">${entree.efforts}</div><p>effort${entree.efforts > 1 ? 's' : ''} fait${entree.efforts > 1 ? 's' : ''}</p></div>
       <div class="carte"><div class="gros-titre">${entree.exercices.length}</div><p>exercice${entree.exercices.length > 1 ? 's' : ''}</p></div>
     </div>
     <p>${en.fin ? 'Séance enregistrée dans vos progrès.' : 'Aucun effort terminé : rien n\'est enregistré.'}</p>
+    ${en.fin ? '<div class="ressenti" id="live-ressenti"></div>' : ''}
     <button class="bouton" data-a="fermer">Terminer</button></div>`;
+  if (en.fin) dessinerRessenti();
+}
+
+// Effort ressenti (facile → très dur) puis, s'il y a lieu, le conseil pour la fois suivante.
+function dessinerRessenti() {
+  const z = en.el.querySelector('#live-ressenti');
+  if (!z) return;
+  const r = en.fin.ressenti;
+  let suite = '';
+  if (r && en.conseils.length) {
+    suite = `<p class="ressenti-titre">${r === 1 ? 'Prochaine fois, un peu plus :' : 'Prochaine fois, plus doux :'}</p>
+      <ul class="ressenti-conseils">${en.conseils.map((c) => `<li>${esc(c.texte)}</li>`).join('')}</ul>
+      ${en.applique ? '<p class="note">C\'est noté dans la séance.</p>'
+        : '<button class="bouton secondaire" data-a="conseils">Appliquer à la séance</button>'}`;
+  } else if (r) suite = `<p class="note">${r === 1 && !en.fin.complete ? 'Séance pas finie : on garde les mêmes réglages.' : 'On garde les mêmes réglages la prochaine fois.'}</p>`;
+  z.innerHTML = `<p class="ressenti-titre">Comment c'était ?</p>
+    <div class="puces ressenti-choix">${RESSENTIS.map((x) => `<button class="puce" data-a="ressenti" data-v="${x.v}" aria-pressed="${x.v === r}">${x.nom}</button>`).join('')}</div>
+    ${suite}`;
 }
 
 function fermer() {

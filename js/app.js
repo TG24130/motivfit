@@ -11,12 +11,13 @@ import { nouvelleSeance, nouvelleSerie, changerFormat, dupliquer, garderSeance, 
 import { charger, enregistrer, protegerStockage } from './db.js';
 import { construireFile, lireReprise, entreeHistorique } from './deroule.js';
 import { lancer, CLE_REPRISE } from './seance-en-cours.js';
+import { conseils, appliquer as appliquerConseils, nomRessenti } from './ressenti.js';
 import { prechargerMusique, changerOrdre, nbMorceaux, ecouterCoach, coachDuProfil } from './sons.js';
 import { morceauxDe, ajouter, supprimer, place } from './musique-db.js';
 import { totaux, semaines, regularite, serieSemaines, records, trophees, texteMesure, texteDuree } from './progres.js';
 import { trierImports, titreMorceau, taille, ordreValide, ORDRES, MAX_MORCEAUX, SOURCES, sourceValide, lienValide, lienApp } from './musique.js';
 
-export const VERSION_APP = '0.9.0';
+export const VERSION_APP = '0.10.0';
 
 let etat = null;
 const app = document.getElementById('app');
@@ -40,7 +41,8 @@ const ICONES = {
   croix: 'M6 6l12 12M18 6L6 18',
   poignee: 'M5 8h14M5 12h14M5 16h14',
   coche: 'M5 12l5 5 9-10',
-  lecture: 'M7 4l13 8-13 8z'
+  lecture: 'M7 4l13 8-13 8z',
+  montre: 'M9 2h6l1 4H8zM9 22h6l1-4H8zM12 9v3l2 1M6 12a6 6 0 1012 0 6 6 0 00-12 0'
 };
 const ONGLETS = [
   { id: 'aujourdhui', nom: "Aujourd'hui" },
@@ -257,7 +259,7 @@ function ecranProgres(moi) {
     <div class="pr-trophees">${tro.map((x) => `<div class="pr-trophee${x.obtenu ? ' ok' : ''}" title="${esc(x.texte)}">
       ${ic(x.obtenu ? TROPHEE : 'M7 11V8a5 5 0 0110 0v3M5 11h14v9H5z', 22)}<span>${esc(x.nom)}</span></div>`).join('')}</div>
     <h2>Historique</h2>
-    <div class="carte pr-histo">${vus.map((x) => `<div class="pr-ligne"><div><b>${esc(x.seance || 'Séance')}</b><p>${quand(x.date)} · ${texteDuree(x.secondes ?? (x.minutes || 0) * 60)}</p></div>
+    <div class="carte pr-histo">${vus.map((x) => `<div class="pr-ligne"><div><b>${esc(x.seance || 'Séance')}</b><p>${quand(x.date)} · ${texteDuree(x.secondes ?? (x.minutes || 0) * 60)}${x.ressenti ? ' · ' + nomRessenti(x.ressenti).toLowerCase() : ''}</p></div>
       <span class="pr-etat${x.complete ? ' ok' : ''}">${x.complete ? 'complète' : 'arrêtée'}</span></div>`).join('')}</div>
     ${liste.length > vus.length ? `<button class="bouton secondaire" data-action="historique-tout">Voir les ${liste.length} séances</button>` : ''}
   </div>`;
@@ -940,7 +942,7 @@ document.addEventListener('click', (e) => {
       const r = repriseDe(p);
       if (!r) { rendre(true); break; }
       lancer({ seance: r.seance, profil: p, ex: (x) => bib?.parId.get(x), source: r.source || 'aucune', reprise: r.m,
-        enregistrer: (entree) => { p.historique.push(entree); sauver(); },
+        enregistrer: (entree) => { p.historique.push(entree); sauver(); }, ...suiteSeance(p, r.seance.id),
         quandFerme: () => { location.hash = '#/aujourdhui'; rendre(); } });
       if (!bib) chargerBibliotheque();
       break;
@@ -1039,6 +1041,7 @@ function choisirMusique(p, s) {
     const src = sourceValide(p.musique.source), nom = SOURCES.find((x) => x.id === src).nom, n = nbMorceaux();
     const app = src === 'spotify' || src === 'deezer';
     el.innerHTML = `<div>
+      <p class="rappel-montre">${ic(ICONES.montre, 20)} Lance « Musculation » sur ta montre.</p>
       <h2>Musique</h2><p>${esc(s.nom)}</p>
       <div class="puces">${SOURCES.map((x) => `<button class="puce" data-m="source" data-id="${x.id}" aria-pressed="${x.id === src}">${x.nom}</button>`).join('')}</div>
       ${src === 'mp3' ? `<p class="note">${n ? `${n} morceau${n > 1 ? 'x' : ''} importé${n > 1 ? 's' : ''} pour ${esc(p.prenom)}.` : 'Aucun MP3 pour ce profil : importez-les dans l\'onglet Moi.'}</p>` : ''}
@@ -1059,7 +1062,7 @@ function choisirMusique(p, s) {
       el.remove();
       // Directement dans le toucher : sur iPhone, son et musique ne démarrent que dans le geste.
       lancer({ seance: s, profil: p, ex: (id) => bib?.parId.get(id), source: sourceValide(p.musique.source),
-        enregistrer: (entree) => { p.historique.push(entree); sauver(); },
+        enregistrer: (entree) => { p.historique.push(entree); sauver(); }, ...suiteSeance(p, s.id),
         quandFerme: () => { location.hash = '#/aujourdhui'; rendre(); } });
     }
   });
@@ -1071,6 +1074,15 @@ function choisirMusique(p, s) {
   });
   dessiner();
   document.body.appendChild(el);
+}
+
+// Fin de séance : effort ressenti gardé dans l'historique, conseils (js/ressenti.js) seulement pour une séance
+// enregistrée dans « Séances » (une séance proposée ou automatique n'a pas de réglages à garder).
+function suiteSeance(p, sid) {
+  return {
+    noter: (entree) => { sauver(); const s = p.seances.find((x) => x.id === sid); return s ? conseils(s, entree) : []; },
+    appliquerConseils: (liste) => { const s = p.seances.find((x) => x.id === sid); if (s && appliquerConseils(s, liste)) modifie(s, false); }
+  };
 }
 
 function modifie(s, redessiner = true) { s.majLe = new Date().toISOString(); sauver(); if (redessiner) rendre(true); }

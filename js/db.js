@@ -1,5 +1,6 @@
 // Stockage sur le téléphone (IndexedDB) : un seul document « etat ».
-const NOM_BASE = 'motivfit';
+// « ?ecrans » dans l'adresse : base à part pour les tests d'écrans (tests/ecrans.html), sans toucher aux vraies données.
+export const NOM_BASE = typeof location !== 'undefined' && new URLSearchParams(location.search).has('ecrans') ? 'motivfit-ecrans' : 'motivfit';
 const MAGASIN = 'donnees';
 const CLE = 'etat';
 

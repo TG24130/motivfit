@@ -305,3 +305,10 @@ a.ajout-serie { text-decoration: none; display: flex; align-items: center; justi
 .semaines-prog small { display: block; font-size: 10px; font-weight: 400; opacity: .7; }
 .semaines-prog .allegee { opacity: .6; }
 .semaines-prog .actuelle { background: var(--sur-acc); color: var(--acc); opacity: 1; }
+/* Rappel montre et effort ressenti (0.10.0) */
+.rappel-montre { display: flex; align-items: center; gap: 8px; margin: 0; padding: 10px 12px; border-radius: 12px; background: color-mix(in srgb, var(--acc) 18%, transparent); color: var(--texte, inherit) !important; font-weight: 600; }
+.rappel-montre svg { stroke: var(--acc); flex: none; }
+.ressenti { display: flex; flex-direction: column; gap: 10px; align-items: center; }
+.ressenti-titre { margin: 0; font-weight: 700; }
+.ressenti-choix { justify-content: center; }
+.ressenti-conseils { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 4px; }
