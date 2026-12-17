@@ -12,12 +12,13 @@ import { charger, enregistrer, protegerStockage } from './db.js';
 import { construireFile, lireReprise, entreeHistorique } from './deroule.js';
 import { lancer, CLE_REPRISE } from './seance-en-cours.js';
 import { conseils, appliquer as appliquerConseils, nomRessenti } from './ressenti.js';
+import { CACHE_PHOTOS, photosDesSeances, toutesLesPhotos, moEstimes } from './photos.js';
 import { prechargerMusique, changerOrdre, nbMorceaux, ecouterCoach, coachDuProfil } from './sons.js';
 import { morceauxDe, ajouter, supprimer, place } from './musique-db.js';
 import { totaux, semaines, regularite, serieSemaines, records, trophees, texteMesure, texteDuree } from './progres.js';
 import { trierImports, titreMorceau, taille, ordreValide, ORDRES, MAX_MORCEAUX, SOURCES, sourceValide, lienValide, lienApp } from './musique.js';
 
-export const VERSION_APP = '0.10.0';
+export const VERSION_APP = '0.11.0';
 
 let etat = null;
 const app = document.getElementById('app');
@@ -317,6 +318,12 @@ function ecranMoi(p) {
         Sur iPhone, la musique ne baisse pas pendant la voix du coach (Safari ne le permet pas).
         Au lancement d'une séance, vous choisissez : vos MP3, Spotify, Deezer ou sans musique (choix gardé pour la fois suivante).
         Spotify et Deezer s'ouvrent dans leur app, déjà connectée sur le téléphone : MotivFit ne demande aucun compte. Sur iPhone, leur musique peut se couper (à vérifier chez vous).</p>
+    </div>
+
+    <div class="carte" id="carte-photos">
+      <h2>Photos hors ligne</h2>
+      <p class="note">Les photos des exercices de vos séances sont gardées sur ce téléphone dès qu'elles s'affichent une fois avec du réseau.</p>
+      <div id="photos-etat"><p class="note">Calcul…</p></div>
     </div>
 
     <div class="carte">
@@ -845,7 +852,63 @@ function rendre(garderScroll = false) {
   else if (scrollARendre && scrollARendre.hash === location.hash) window.scrollTo(0, scrollARendre.y);
   else if (!garderScroll) window.scrollTo(0, 0);
   scrollARendre = null;
-  if (r === 'moi') majMusique(p);
+  if (r === 'moi') { majMusique(p); majPhotos(); }
+}
+
+// ---------- photos hors ligne (js/photos.js, sw.js) ----------
+let photosEnCours = null; // { faites, total } pendant « Garder toutes les photos »
+async function photosGardees() {
+  try { return new Set((await (await caches.open(CACHE_PHOTOS)).keys()).map((r) => r.url)); } catch { return new Set(); }
+}
+// Charge les photos pas encore gardées (4 à la fois) : le service worker les met en cache au passage.
+async function garderPhotos(urls, progres = () => {}) {
+  if (!('serviceWorker' in navigator) || !navigator.serviceWorker.controller || !navigator.onLine) return 0;
+  const deja = await photosGardees();
+  const file = urls.filter((u) => !deja.has(u)), total = file.length;
+  let faites = 0;
+  const un = () => new Promise((ok) => {
+    const u = file.shift(); if (!u) { ok(false); return; }
+    const img = new Image(); img.onload = img.onerror = () => { faites++; progres(faites, total); ok(true); }; img.src = u;
+  });
+  const fil = async () => { while (await un()); };
+  await Promise.all([fil(), fil(), fil(), fil()]);
+  return faites;
+}
+// Au démarrage : photos des séances des deux profils.
+async function garderPhotosSeances() {
+  await chargerBibliotheque();
+  if (!bib) return;
+  const seances = Object.values(etat.profils).flatMap((x) => [...(x.seances || []), ...(x.seancesGardees || [])]);
+  await garderPhotos(photosDesSeances(seances, bib.parId));
+  if (routeCourante() === 'moi') majPhotos();
+}
+async function majPhotos() {
+  const zone = document.getElementById('photos-etat');
+  if (!zone) return;
+  await chargerBibliotheque();
+  if (!bib || document.getElementById('photos-etat') !== zone) return;
+  const toutes = toutesLesPhotos(bib.liste ?? [...bib.parId.values()]), gardees = await photosGardees();
+  const n = toutes.filter((u) => gardees.has(u)).length, reste = toutes.length - n;
+  zone.innerHTML = `<p><b>${n} / ${toutes.length}</b> photos gardées sur ce téléphone.</p>
+    ${photosEnCours ? `<p class="note">Téléchargement : ${photosEnCours.faites} / ${photosEnCours.total}…</p>`
+      : reste ? `<button class="bouton secondaire" data-action="photos-toutes">Garder toutes les photos (environ ${moEstimes(reste)} Mo)</button>
+        <p class="note">À faire en Wi-Fi. Ensuite, toute la bibliothèque s'affiche sans réseau.</p>`
+      : '<p class="note">Toute la bibliothèque s\'affiche sans réseau.</p>'}`;
+}
+async function garderToutesPhotos() {
+  if (photosEnCours) return;
+  if (!navigator.onLine) { message('Pas de réseau : réessayez en Wi-Fi.'); return; }
+  if (!navigator.serviceWorker?.controller) { message('Rouvrez l\'app une fois, puis réessayez.'); return; }
+  await chargerBibliotheque();
+  if (!bib) return;
+  protegerStockage();
+  photosEnCours = { faites: 0, total: 0 }; majPhotos();
+  let dernier = 0;
+  await garderPhotos(toutesLesPhotos(bib.liste ?? [...bib.parId.values()]), (faites, total) => {
+    photosEnCours = { faites, total };
+    if (Date.now() - dernier > 500) { dernier = Date.now(); majPhotos(); }
+  });
+  photosEnCours = null; majPhotos(); message('Photos gardées sur ce téléphone.');
 }
 
 // ---------- actions ----------
@@ -936,6 +999,7 @@ document.addEventListener('click', (e) => {
       p.zonesSensibles = p.zonesSensibles.includes(id) ? p.zonesSensibles.filter((z) => z !== id) : [...p.zonesSensibles, id];
       sauver(); b.setAttribute('aria-pressed', p.zonesSensibles.includes(id)); break;
     case 'exporter': exporterSauvegarde(); break;
+    case 'photos-toutes': garderToutesPhotos(); break;
     case 'rappel-plus-tard': etat.rappelPlusTard = new Date().toISOString(); sauver(); rendre(true); break;
     case 'ecouter-coach': ecouterCoach(coachDuProfil(p)); break;
     case 'reprise-lancer': {
@@ -1315,4 +1379,5 @@ window.addEventListener('hashchange', rendre);
   rendre();
   chargerBibliotheque(); prechargerMusique(profilActif(etat));
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+  setTimeout(garderPhotosSeances, 3000);
 })();
