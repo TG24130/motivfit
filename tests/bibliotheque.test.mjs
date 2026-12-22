@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { MATERIEL, ZONES_SENSIBLES, ZONES, CATEGORIES } from '../js/modele.js';
-import { groupesDe, normaliser, ALIAS } from '../js/catalogue.js';
+import { groupesDe, normaliser, ALIAS, pourPartie, correspondRecherche } from '../js/catalogue.js';
 
 const DOSSIER = new URL('../donnees/', import.meta.url);
 const index = JSON.parse(readFileSync(new URL('index.json', DOSSIER), 'utf8'));
@@ -20,8 +20,8 @@ test('index : tous les fichiers listés, total exact', () => {
   assert.equal(index.total, exercices.length);
 });
 
-test('environ 460 exercices', () => {
-  assert.ok(exercices.length >= 450 && exercices.length <= 520, `${exercices.length} exercices`);
+test('entre 450 et 560 exercices', () => {
+  assert.ok(exercices.length >= 450 && exercices.length <= 560, `${exercices.length} exercices`);
 });
 
 test('identifiants uniques', () => {
@@ -99,4 +99,16 @@ test('step et home trainer : matériel connu, exercices présents', () => {
     assert.ok(MAT.has(m), m);
     assert.ok(exercices.some((e) => e.materiel.includes(m)), m);
   }
+});
+
+test('barres à dips : corps de séance, échauffement et retour au calme, retrouvables en français', () => {
+  assert.ok(MAT.has('barres-dips'));
+  const liste = exercices.filter((e) => e.materiel.includes('barres-dips'));
+  const nb = (partie) => liste.filter((e) => pourPartie(e, partie)).length;
+  assert.ok(nb('echauffement') >= 5 && nb('retour') >= 5, 'échauffement / retour');
+  assert.ok(liste.filter((e) => e.categorie === 'renforcement').length >= 15, 'corps de séance');
+  for (const e of liste) assert.ok(correspondRecherche(e, 'barres dips'), e.id);
+  // Presque toutes les zones musculaires sont couvertes.
+  for (const g of ['pectoraux', 'epaules', 'biceps', 'triceps', 'dos', 'abdos', 'quadriceps', 'fessiers', 'ischios', 'mollets', 'adducteurs', 'abducteurs', 'trapezes'])
+    assert.ok(liste.some((e) => groupesDe(e).includes(g)), g);
 });

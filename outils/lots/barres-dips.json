@@ -1,0 +1,1227 @@
+{
+ "bd-parallel-bar-triceps-dips": {
+  "manuel": true,
+  "nom": "Parallel Bar Triceps Dips",
+  "zones": [
+   "bras"
+  ],
+  "muscles": [
+   "triceps",
+   "pectoraux",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "sollicite": [
+   "epaules"
+  ],
+  "consignes": [
+   "Une main sur chaque barre, bras tendus, pieds décollés.",
+   "Buste droit, coudes près du corps.",
+   "Descends jusqu'à avoir les coudes à 90°, pas plus bas.",
+   "Remonte en poussant dans les mains."
+  ],
+  "erreurs": [
+   "Descendre trop bas",
+   "Hausser les épaules",
+   "Écarter les coudes"
+  ],
+  "alternative": "bd-bodyweight-triceps-extension",
+  "photos": "Dips_-_Triceps_Version"
+ },
+ "bd-parallel-bar-chest-dips": {
+  "manuel": true,
+  "nom": "Parallel Bar Chest Dips",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "triceps",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "sollicite": [
+   "epaules"
+  ],
+  "consignes": [
+   "Une main sur chaque barre, bras tendus, genoux pliés.",
+   "Penche le buste en avant.",
+   "Descends jusqu'à avoir les bras à l'horizontale.",
+   "Remonte sans à-coup."
+  ],
+  "erreurs": [
+   "Descendre trop bas",
+   "Hausser les épaules"
+  ],
+  "alternative": "bd-neutral-grip-incline-push-up",
+  "photos": "Parallel_Bar_Dip"
+ },
+ "bd-feet-assisted-dips": {
+  "manuel": true,
+  "nom": "Feet-Assisted Dips",
+  "zones": [
+   "bras"
+  ],
+  "muscles": [
+   "triceps",
+   "pectoraux",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "sollicite": [
+   "epaules"
+  ],
+  "consignes": [
+   "Une main sur chaque barre, genoux pliés, pieds au sol.",
+   "Descends lentement, coudes vers l'arrière.",
+   "Arrête coudes à 90°.",
+   "Remonte en t'aidant des jambes autant que nécessaire."
+  ],
+  "erreurs": [
+   "Pousser seulement avec les jambes",
+   "Hausser les épaules"
+  ],
+  "alternative": "bd-neutral-grip-incline-push-up"
+ },
+ "bd-negative-dips": {
+  "manuel": true,
+  "nom": "Negative Dips",
+  "zones": [
+   "bras"
+  ],
+  "muscles": [
+   "triceps",
+   "pectoraux",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "sollicite": [
+   "epaules"
+  ],
+  "consignes": [
+   "Monte en appui bras tendus en t'aidant des pieds.",
+   "Décolle les pieds et descends en 4 à 5 secondes.",
+   "Arrête coudes à 90° et repose les pieds.",
+   "Remonte avec les jambes et recommence."
+  ],
+  "erreurs": [
+   "Se laisser tomber",
+   "Descendre trop bas"
+  ],
+  "alternative": "bd-bodyweight-triceps-extension"
+ },
+ "bd-neutral-grip-incline-push-up": {
+  "manuel": true,
+  "nom": "Neutral-Grip Incline Push-Up",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "triceps",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "sollicite": [],
+  "consignes": [
+   "Entre les deux barres, une main sur chacune, paumes face à face.",
+   "Recule les pieds : le corps forme une ligne droite.",
+   "Descends la poitrine entre les barres.",
+   "Pousse pour revenir bras tendus."
+  ],
+  "erreurs": [
+   "Creuser le bas du dos",
+   "Descendre trop bas entre les barres"
+  ]
+ },
+ "bd-bodyweight-triceps-extension": {
+  "manuel": true,
+  "nom": "Bodyweight Triceps Extension",
+  "zones": [
+   "bras"
+  ],
+  "muscles": [
+   "triceps",
+   "épaules (deltoïdes)",
+   "abdominaux"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "sollicite": [],
+  "consignes": [
+   "Mains sur une seule barre, calée contre un mur, pieds reculés.",
+   "Corps gainé, plie les coudes : le front va vers la barre.",
+   "Garde les coudes serrés.",
+   "Tends les bras pour revenir."
+  ],
+  "erreurs": [
+   "Écarter les coudes",
+   "Casser aux hanches",
+   "Barre non calée"
+  ],
+  "photos": "Body_Tricep_Press"
+ },
+ "bd-dip-support-hold": {
+  "manuel": true,
+  "nom": "Dip Support Hold",
+  "zones": [
+   "epaules",
+   "bras"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "triceps",
+   "trapèzes",
+   "abdominaux"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "sollicite": [
+   "epaules"
+  ],
+  "consignes": [
+   "Une main sur chaque barre, bras tendus.",
+   "Décolle les pieds, épaules loin des oreilles.",
+   "Serre le ventre et les fessiers.",
+   "Tiens 10 à 30 secondes en respirant."
+  ],
+  "erreurs": [
+   "S'affaisser dans les épaules",
+   "Bloquer la respiration"
+  ],
+  "alternative": "bd-supported-scapular-shrugs"
+ },
+ "bd-scapular-dips": {
+  "manuel": true,
+  "nom": "Scapular Dips",
+  "zones": [
+   "epaules",
+   "dos"
+  ],
+  "muscles": [
+   "trapèzes",
+   "épaules (deltoïdes)",
+   "grand dorsal"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "sollicite": [
+   "epaules"
+  ],
+  "consignes": [
+   "En appui bras tendus, pieds décollés.",
+   "Laisse monter doucement les épaules vers les oreilles.",
+   "Repousse les barres pour les abaisser au maximum.",
+   "Garde les bras tendus tout du long."
+  ],
+  "erreurs": [
+   "Plier les coudes",
+   "Aller trop vite"
+  ],
+  "alternative": "bd-supported-scapular-shrugs"
+ },
+ "bd-bent-knee-inverted-row": {
+  "manuel": true,
+  "nom": "Bent-Knee Inverted Row",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "milieu du dos",
+   "grand dorsal",
+   "biceps",
+   "trapèzes"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "sollicite": [],
+  "consignes": [
+   "Sous une barre au plus haut, mains un peu plus larges que les épaules.",
+   "Genoux pliés, pieds à plat, corps gainé.",
+   "Tire la poitrine vers la barre, omoplates serrées.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Laisser tomber les hanches",
+   "Tirer avec la nuque"
+  ]
+ },
+ "bd-straight-leg-inverted-row": {
+  "manuel": true,
+  "nom": "Straight-Leg Inverted Row",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "milieu du dos",
+   "grand dorsal",
+   "biceps",
+   "trapèzes"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "sollicite": [],
+  "consignes": [
+   "Sous une barre au plus haut, jambes tendues, talons au sol.",
+   "Corps droit des épaules aux talons.",
+   "Tire la poitrine vers la barre.",
+   "Redescends bras tendus, sans relâcher le gainage."
+  ],
+  "erreurs": [
+   "Creuser ou casser le bassin",
+   "Hausser les épaules"
+  ],
+  "photos": "Inverted_Row"
+ },
+ "bd-neutral-grip-inverted-row": {
+  "manuel": true,
+  "nom": "Neutral-Grip Inverted Row",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "grand dorsal",
+   "milieu du dos",
+   "biceps"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "sollicite": [],
+  "consignes": [
+   "Allongé entre les deux barres, une main sur chacune.",
+   "Paumes face à face, talons au sol, corps gainé.",
+   "Tire les coudes vers les côtes.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Tirer vers l'intérieur : les barres bougent",
+   "Laisser tomber les hanches"
+  ]
+ },
+ "bd-underhand-inverted-row": {
+  "manuel": true,
+  "nom": "Underhand Inverted Row",
+  "zones": [
+   "bras",
+   "dos"
+  ],
+  "muscles": [
+   "biceps",
+   "milieu du dos",
+   "grand dorsal"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "sollicite": [],
+  "consignes": [
+   "Sous une barre, paumes tournées vers toi, largeur d'épaules.",
+   "Genoux pliés ou jambes tendues selon ta force.",
+   "Tire en serrant les coudes près du corps.",
+   "Redescends bras tendus."
+  ],
+  "erreurs": [
+   "Casser les poignets",
+   "Donner un élan avec les hanches"
+  ]
+ },
+ "bd-feet-elevated-inverted-row": {
+  "manuel": true,
+  "nom": "Feet-Elevated Inverted Row",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "milieu du dos",
+   "grand dorsal",
+   "biceps",
+   "trapèzes"
+  ],
+  "materiel": [
+   "barres-dips",
+   "banc"
+  ],
+  "niveau": 3,
+  "categorie": "renforcement",
+  "sollicite": [],
+  "consignes": [
+   "Sous une barre, talons posés sur le banc.",
+   "Corps droit et gainé.",
+   "Tire la poitrine jusqu'à la barre.",
+   "Redescends en 2 à 3 secondes."
+  ],
+  "erreurs": [
+   "Laisser tomber les hanches",
+   "Banc trop loin ou instable"
+  ],
+  "alternative": "bd-straight-leg-inverted-row"
+ },
+ "bd-parallel-bar-knee-raises": {
+  "manuel": true,
+  "nom": "Parallel Bar Knee Raises",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "quadriceps"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "sollicite": [
+   "epaules"
+  ],
+  "consignes": [
+   "En appui bras tendus entre les barres.",
+   "Monte les genoux vers la poitrine en enroulant le bassin.",
+   "Marque un temps d'arrêt.",
+   "Redescends lentement, sans balancer."
+  ],
+  "erreurs": [
+   "Prendre de l'élan",
+   "S'affaisser dans les épaules"
+  ],
+  "alternative": "gainage-planche"
+ },
+ "bd-parallel-bar-leg-raises": {
+  "manuel": true,
+  "nom": "Parallel Bar Leg Raises",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "quadriceps"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 3,
+  "categorie": "renforcement",
+  "sollicite": [
+   "epaules",
+   "dos"
+  ],
+  "consignes": [
+   "En appui bras tendus, jambes serrées.",
+   "Monte les jambes tendues jusqu'à l'horizontale.",
+   "Garde le ventre serré et le buste droit.",
+   "Redescends en contrôlant."
+  ],
+  "erreurs": [
+   "Creuser le dos",
+   "Balancer les jambes"
+  ],
+  "alternative": "bd-parallel-bar-knee-raises"
+ },
+ "bd-oblique-knee-raises": {
+  "manuel": true,
+  "nom": "Oblique Knee Raises",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "quadriceps"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "sollicite": [
+   "epaules"
+  ],
+  "consignes": [
+   "En appui bras tendus entre les barres.",
+   "Monte les genoux vers la droite, puis redescends.",
+   "Recommence vers la gauche.",
+   "Garde les épaules basses et fixes."
+  ],
+  "erreurs": [
+   "Tourner les épaules",
+   "Aller trop vite"
+  ],
+  "alternative": "gainage-lateral"
+ },
+ "bd-supported-bicycle-kicks": {
+  "manuel": true,
+  "nom": "Supported Bicycle Kicks",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "quadriceps"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "sollicite": [
+   "epaules"
+  ],
+  "consignes": [
+   "En appui bras tendus entre les barres.",
+   "Monte un genou pendant que l'autre jambe s'allonge.",
+   "Alterne comme sur un vélo, à rythme calme.",
+   "Garde le buste droit."
+  ],
+  "erreurs": [
+   "Balancer le buste",
+   "S'affaisser dans les épaules"
+  ],
+  "alternative": "gainage-planche"
+ },
+ "bd-tuck-hold": {
+  "manuel": true,
+  "nom": "Tuck Hold",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "sollicite": [
+   "epaules"
+  ],
+  "consignes": [
+   "En appui bras tendus entre les barres.",
+   "Monte les genoux à hauteur de hanches.",
+   "Tiens 10 à 20 secondes en respirant.",
+   "Repose les pieds doucement."
+  ],
+  "erreurs": [
+   "Bloquer la respiration",
+   "Laisser descendre les genoux"
+  ],
+  "alternative": "gainage-planche"
+ },
+ "bd-l-sit-hold": {
+  "manuel": true,
+  "nom": "L-Sit Hold",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "quadriceps",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 3,
+  "categorie": "renforcement",
+  "sollicite": [
+   "epaules",
+   "dos"
+  ],
+  "consignes": [
+   "En appui bras tendus, épaules basses.",
+   "Monte les jambes tendues à l'horizontale.",
+   "Tiens 5 à 15 secondes.",
+   "Si le dos creuse, plie les genoux."
+  ],
+  "erreurs": [
+   "Arrondir les épaules",
+   "Forcer si le dos tire"
+  ],
+  "alternative": "bd-tuck-hold"
+ },
+ "bd-supported-squat": {
+  "manuel": true,
+  "nom": "Supported Squat",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "fessiers"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "sollicite": [
+   "genoux"
+  ],
+  "consignes": [
+   "Debout entre les barres, une main sur chacune.",
+   "Descends les fesses en arrière, talons au sol.",
+   "Aide-toi des mains juste ce qu'il faut.",
+   "Remonte en poussant dans les talons."
+  ],
+  "erreurs": [
+   "Genoux qui rentrent",
+   "Se suspendre aux barres"
+  ],
+  "alternative": "squat-tenu-a-l-espalier"
+ },
+ "bd-supported-reverse-lunge": {
+  "manuel": true,
+  "nom": "Supported Reverse Lunge",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "sollicite": [
+   "genoux",
+   "tfl"
+  ],
+  "consignes": [
+   "Debout entre les barres, une main sur chacune.",
+   "Recule un pied et plie les deux genoux.",
+   "Garde le buste droit et le genou avant au-dessus du pied.",
+   "Reviens en poussant dans le talon avant, puis alterne."
+  ],
+  "erreurs": [
+   "Genou avant qui rentre",
+   "Pas trop court"
+  ],
+  "alternative": "squat-tenu-a-l-espalier"
+ },
+ "bd-supported-single-leg-deadlift": {
+  "manuel": true,
+  "nom": "Supported Single-Leg Deadlift",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "fessiers"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "sollicite": [
+   "ischios"
+  ],
+  "consignes": [
+   "Une main sur une barre, en équilibre sur une jambe, genou souple.",
+   "Penche le buste en avant, l'autre jambe part en arrière.",
+   "Garde le dos plat et le bassin de face.",
+   "Remonte en serrant la fesse, puis change de côté."
+  ],
+  "erreurs": [
+   "Dos rond",
+   "Bassin qui s'ouvre"
+  ],
+  "alternative": "pont-fessier"
+ },
+ "bd-supported-single-leg-calf-raise": {
+  "manuel": true,
+  "nom": "Supported Single-Leg Calf Raise",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "mollets"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "sollicite": [],
+  "consignes": [
+   "Mains sur les barres, debout sur un pied.",
+   "Monte sur la pointe le plus haut possible.",
+   "Tiens 1 seconde en haut.",
+   "Redescends lentement, puis change de jambe."
+  ],
+  "erreurs": [
+   "Rebondir en bas",
+   "Tirer sur les bras"
+  ]
+ },
+ "bd-supported-high-knees-march": {
+  "manuel": true,
+  "nom": "Supported High Knees March",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "abdominaux",
+   "mollets"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "cardio",
+  "sollicite": [],
+  "consignes": [
+   "Debout entre les barres, mains posées légèrement.",
+   "Monte un genou à hauteur de hanche, puis l'autre.",
+   "Reste grand, ventre serré.",
+   "Accélère un peu au fil des secondes."
+  ],
+  "erreurs": [
+   "Se pencher en arrière",
+   "Taper des pieds"
+  ]
+ },
+ "bd-supported-heel-kicks": {
+  "manuel": true,
+  "nom": "Supported Heel Kicks",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "mollets"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "cardio",
+  "sollicite": [],
+  "consignes": [
+   "Debout entre les barres, mains posées légèrement.",
+   "Ramène un talon vers la fesse, puis l'autre, sans sauter.",
+   "Garde les genoux vers le bas.",
+   "Trouve un rythme régulier."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Sauter dès le début"
+  ]
+ },
+ "bd-supported-front-leg-swings": {
+  "manuel": true,
+  "nom": "Supported Front Leg Swings",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "fessiers",
+   "quadriceps"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "sollicite": [
+   "ischios"
+  ],
+  "consignes": [
+   "Une main sur une barre, debout sur une jambe.",
+   "Balance l'autre jambe d'avant en arrière, sans forcer.",
+   "Augmente l'amplitude petit à petit.",
+   "10 à 15 balancements, puis change de côté."
+  ],
+  "erreurs": [
+   "Balancer trop haut trop vite",
+   "Cambrer le dos"
+  ],
+  "alternative": "bd-supported-hip-circles"
+ },
+ "bd-supported-side-leg-swings": {
+  "manuel": true,
+  "nom": "Supported Side Leg Swings",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "adducteurs",
+   "abducteurs (moyen fessier)"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "sollicite": [
+   "tfl"
+  ],
+  "consignes": [
+   "Face à une barre, les deux mains dessus.",
+   "Balance une jambe de gauche à droite devant toi.",
+   "Garde le bassin de face.",
+   "10 à 15 balancements, puis change de jambe."
+  ],
+  "erreurs": [
+   "Tourner le buste",
+   "Forcer l'amplitude"
+  ],
+  "alternative": "bd-supported-hip-circles"
+ },
+ "bd-supported-hip-circles": {
+  "manuel": true,
+  "nom": "Supported Hip Circles",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "fessiers",
+   "abducteurs (moyen fessier)"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "sollicite": [],
+  "consignes": [
+   "Une main sur une barre, debout sur une jambe.",
+   "Monte l'autre genou, ouvre-le sur le côté, puis repose.",
+   "Dessine un cercle lent et contrôlé.",
+   "8 cercles dans chaque sens, puis change de jambe."
+  ],
+  "erreurs": [
+   "Pencher le buste",
+   "Aller trop vite"
+  ]
+ },
+ "bd-supported-scapular-shrugs": {
+  "manuel": true,
+  "nom": "Supported Scapular Shrugs",
+  "zones": [
+   "mobilite",
+   "epaules"
+  ],
+  "muscles": [
+   "trapèzes",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "sollicite": [],
+  "consignes": [
+   "Entre les barres, mains en appui, pieds au sol.",
+   "Garde les bras tendus et une partie du poids sur les jambes.",
+   "Laisse monter les épaules, puis abaisse-les.",
+   "10 à 15 mouvements lents."
+  ],
+  "erreurs": [
+   "Plier les coudes",
+   "Mettre tout le poids sur les bras"
+  ]
+ },
+ "bd-supported-ankle-rocks": {
+  "manuel": true,
+  "nom": "Supported Ankle Rocks",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "mollets"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "sollicite": [],
+  "consignes": [
+   "Mains sur les barres, pieds largeur de bassin.",
+   "Monte sur les pointes, puis bascule sur les talons.",
+   "Garde les jambes presque tendues.",
+   "15 à 20 bascules lentes."
+  ],
+  "erreurs": [
+   "Plier les hanches",
+   "Aller trop vite"
+  ]
+ },
+ "bd-supported-single-leg-balance": {
+  "manuel": true,
+  "nom": "Supported Single-Leg Balance",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "mollets",
+   "abducteurs (moyen fessier)"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "equilibre",
+  "sollicite": [],
+  "consignes": [
+   "Debout entre les barres, mains juste au-dessus.",
+   "Lève un pied et stabilise-toi.",
+   "Touche les barres seulement si tu perds l'équilibre.",
+   "20 à 30 secondes par jambe."
+  ],
+  "erreurs": [
+   "Bloquer le genou",
+   "Regarder ses pieds"
+  ]
+ },
+ "bd-supported-deep-squat-hold": {
+  "manuel": true,
+  "nom": "Supported Deep Squat Hold",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "adducteurs",
+   "fessiers",
+   "quadriceps"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "sollicite": [
+   "genoux"
+  ],
+  "consignes": [
+   "Face à une barre calée, tiens-la à deux mains.",
+   "Descends en squat aussi bas que c'est confortable.",
+   "Écarte doucement les genoux, dos long.",
+   "Tiens 20 à 30 secondes en respirant."
+  ],
+  "erreurs": [
+   "Décoller les talons",
+   "Forcer sur les genoux"
+  ],
+  "alternative": "bd-supported-hip-circles"
+ },
+ "bd-supported-lat-stretch": {
+  "manuel": true,
+  "nom": "Supported Lat Stretch",
+  "zones": [
+   "mobilite",
+   "dos"
+  ],
+  "muscles": [
+   "grand dorsal",
+   "milieu du dos",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "sollicite": [],
+  "consignes": [
+   "Mains sur une barre, recule les pieds.",
+   "Pousse les fesses en arrière, buste vers le sol.",
+   "Laisse descendre la poitrine entre les bras.",
+   "Tiens 20 à 30 secondes en respirant."
+  ],
+  "erreurs": [
+   "Creuser le bas du dos",
+   "Forcer sur les épaules"
+  ]
+ },
+ "bd-kneeling-chest-stretch": {
+  "manuel": true,
+  "nom": "Kneeling Chest Stretch",
+  "zones": [
+   "mobilite",
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "barres-dips",
+   "tapis-sol"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "sollicite": [
+   "epaules"
+  ],
+  "consignes": [
+   "À genoux à côté d'une barre, avant-bras posé dessus.",
+   "Tourne doucement le buste du côté opposé.",
+   "Garde l'épaule basse.",
+   "Tiens 20 à 30 secondes, puis change de côté."
+  ],
+  "erreurs": [
+   "Forcer dans l'épaule",
+   "Cambrer le dos"
+  ],
+  "alternative": "etirement-des-pectoraux-au-montant-de-l-espalier"
+ },
+ "bd-supported-quad-stretch": {
+  "manuel": true,
+  "nom": "Supported Quad Stretch",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "sollicite": [
+   "genoux"
+  ],
+  "consignes": [
+   "Une main sur une barre, debout sur une jambe.",
+   "Attrape l'autre cheville et ramène le talon vers la fesse.",
+   "Garde les genoux côte à côte.",
+   "Tiens 20 à 30 secondes, puis change de jambe."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Tirer fort sur le genou"
+  ],
+  "alternative": "bd-supported-hip-flexor-stretch"
+ },
+ "bd-supported-hip-flexor-stretch": {
+  "manuel": true,
+  "nom": "Supported Hip Flexor Stretch",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "fessiers"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "sollicite": [],
+  "consignes": [
+   "Mains sur les barres, un pied loin derrière, talon décollé.",
+   "Serre la fesse de la jambe arrière.",
+   "Avance un peu le bassin, buste droit.",
+   "Tiens 20 à 30 secondes, puis change de côté."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Pencher le buste"
+  ]
+ },
+ "bd-supported-hamstring-stretch": {
+  "manuel": true,
+  "nom": "Supported Hamstring Stretch",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "mollets"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "sollicite": [
+   "ischios"
+  ],
+  "consignes": [
+   "Mains sur les barres, un talon posé devant, jambe tendue.",
+   "Penche le buste en avant, dos plat.",
+   "Arrête dès que ça tire doucement.",
+   "Tiens 20 à 30 secondes, puis change de jambe."
+  ],
+  "erreurs": [
+   "Arrondir le dos",
+   "Faire des à-coups"
+  ],
+  "alternative": "bd-supported-calf-stretch"
+ },
+ "bd-supported-calf-stretch": {
+  "manuel": true,
+  "nom": "Supported Calf Stretch",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "mollets"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "sollicite": [],
+  "consignes": [
+   "Mains sur les barres, un pied loin derrière.",
+   "Garde le talon arrière au sol, jambe tendue.",
+   "Avance le bassin jusqu'à sentir le mollet.",
+   "Tiens 20 à 30 secondes, puis change de jambe."
+  ],
+  "erreurs": [
+   "Décoller le talon",
+   "Tourner le pied vers l'extérieur"
+  ]
+ },
+ "bd-supported-figure-four-stretch": {
+  "manuel": true,
+  "nom": "Supported Figure-Four Stretch",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "fessiers",
+   "abducteurs (moyen fessier)"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "sollicite": [
+   "genoux"
+  ],
+  "consignes": [
+   "Mains sur les barres, une cheville posée sur l'autre genou.",
+   "Descends les fesses en arrière, comme pour t'asseoir.",
+   "Garde le dos long.",
+   "Tiens 20 à 30 secondes, puis change de côté."
+  ],
+  "erreurs": [
+   "Appuyer sur le genou",
+   "Arrondir le dos"
+  ]
+ },
+ "bd-supported-adductor-stretch": {
+  "manuel": true,
+  "nom": "Supported Adductor Stretch",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "adducteurs"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "sollicite": [],
+  "consignes": [
+   "Face à une barre, mains dessus, pieds très écartés.",
+   "Plie un peu un genou, l'autre jambe reste tendue.",
+   "Garde les deux pieds à plat.",
+   "Tiens 20 à 30 secondes, puis change de côté."
+  ],
+  "erreurs": [
+   "Genou qui rentre",
+   "Descendre trop bas"
+  ]
+ },
+ "bd-supported-side-bend-stretch": {
+  "manuel": true,
+  "nom": "Supported Side Bend Stretch",
+  "zones": [
+   "mobilite",
+   "dos",
+   "abdos"
+  ],
+  "muscles": [
+   "grand dorsal",
+   "abdominaux"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "sollicite": [],
+  "consignes": [
+   "Debout, une main sur la barre à côté de toi.",
+   "Lève l'autre bras et penche-toi vers la barre.",
+   "Garde le bassin de face.",
+   "Tiens 20 secondes, puis change de côté."
+  ],
+  "erreurs": [
+   "Pencher le buste en avant",
+   "Bloquer la respiration"
+  ]
+ }
+}

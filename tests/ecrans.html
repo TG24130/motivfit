@@ -107,6 +107,12 @@ await cas('Ouverture sur Aujourd\'hui', () => ouvrir('#/aujourdhui').then(() => 
 await cas('Séances', () => aller('#/seances', 'Essai écrans'));
 await cas('Composer la séance', () => aller(`#/seances/${s.id}`, '6 kg'));
 await cas('Exercices', () => aller('#/exercices', 'dans la bibliothèque'));
+await cas('Barres à dips : 41 exercices trouvés, équipement dans Moi', async () => {
+  const c = $('#recherche-ex'); c.value = 'barres dips';
+  c.dispatchEvent(new cadre.contentWindow.Event('input', { bubbles: true }));
+  await attendre(() => $('#compte-ex').textContent === '41 exercices', '41 exercices');
+  await aller('#/moi', 'Barres à dips');
+});
 await cas('Fiche d\'exercice', () => aller(`#/exercices/${EX}`, 'Squat au poids du corps'));
 await cas('Progrès (ressenti « dur » dans l\'historique)', () => aller('#/progres', 'dur'));
 await cas('Moi', () => aller('#/moi', 'MON PROFIL'));

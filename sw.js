@@ -1,6 +1,6 @@
 // Service worker de MotivFit : l'app s'ouvre même sans réseau.
 // Incrémenter CACHE_NAME à chaque livraison.
-const CACHE_NAME = 'motivfit-v23';
+const CACHE_NAME = 'motivfit-v24';
 // Photos d'exercices (GitHub) : cache à part, gardé d'une version à l'autre (mêmes noms dans js/photos.js).
 const CACHE_PHOTOS = 'motivfit-photos';
 const ORIGINE_PHOTOS = 'https://raw.githubusercontent.com/yuhonas/free-exercise-db/';
@@ -9,7 +9,7 @@ const FICHIERS = ['./', './index.html', './manifest.webmanifest', './css/app.css
   './js/deroule.js', './js/sons.js', './js/seance-en-cours.js', './js/musique.js', './js/musique-db.js', './js/progres.js', './js/planning.js', './js/proposer.js', './js/programmes.js', './js/ressenti.js', './js/photos.js', './js/fit.js', './sons/coach-thierry.mp3', './sons/coach-severine.mp3',
   './icones/icone-192.png', './icones/apple-touch-icon.png',
   // Bibliothèque d'exercices (photos : cache à part ci-dessous).
-  './donnees/index.json', ...['abdos', 'bras', 'complements', 'corps-entier', 'dos', 'epaules', 'espalier', 'jambes', 'mobilite', 'poitrine']
+  './donnees/index.json', ...['abdos', 'barres-dips', 'bras', 'complements', 'corps-entier', 'dos', 'epaules', 'espalier', 'jambes', 'mobilite', 'poitrine']
     .map((z) => `./donnees/exercices-${z}.json`)];
 
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE_NAME).then((c) => c.addAll(FICHIERS))); self.skipWaiting(); });

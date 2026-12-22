@@ -6,7 +6,8 @@
 // - Un lot donne, par identifiant source : nom, consignes, erreurs (en français) et, si besoin, des
 //   corrections (materiel, sollicite, zones, niveau, categorie, alternative). Le reste est déduit ici :
 //   muscles traduits, zones, matériel, niveau, catégorie, zones sensibles sollicitées, alternative douce, images.
-// - Les exercices écrits à la main (espalier) portent `manuel: true` et tous leurs champs.
+// - Les exercices écrits à la main (espalier, barres à dips…) portent `manuel: true` et tous leurs champs
+//   (et, si besoin, `photos` : id source dont on reprend les photos).
 //
 // Utilisation :  node outils/construire-bibliotheque.mjs [--source exercises.json] [--candidats]
 //   --candidats : liste les exercices compatibles qui ne sont dans aucun lot (aide au choix).
@@ -94,6 +95,12 @@ function construire() {
   const fiches = []; // { lot, fiche, cle }
   const idSource = new Map(); // id source -> id français
   const erreurs = [];
+  // `photos` d'une fiche manuelle : id source dont les photos montrent le même mouvement.
+  const photosDe = (id) => {
+    if (!id) return [];
+    if (!parId.has(id)) { erreurs.push(`photos : « ${id} » absent de la base source`); return []; }
+    return parId.get(id).images.map((p) => URL_BASE + 'exercises/' + p);
+  };
 
   for (const f of lots) {
     const lot = f.replace(/\.json$/, '');
@@ -104,7 +111,7 @@ function construire() {
         fiche = {
           id: t.id || slug(t.nom), nom: t.nom, zones: t.zones, muscles: t.muscles, materiel: t.materiel, niveau: t.niveau,
           categorie: t.categorie, consignes: t.consignes, erreurs: t.erreurs, sollicite: t.sollicite || [],
-          alternativeDouce: t.alternative || null, images: [], source: { nom: 'MotivFit', licence: 'domaine public' }
+          alternativeDouce: t.alternative || null, images: photosDe(t.photos), source: { nom: 'MotivFit', licence: 'domaine public' }
         };
         idSource.set(cle, fiche.id);
       } else {

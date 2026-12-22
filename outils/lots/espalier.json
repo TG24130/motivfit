@@ -1,5 +1,5 @@
 {
-"espalier-suspension": {"manuel": true, "nom": "Suspension à la barre", "zones": ["dos", "mobilite"], "muscles": ["grand dorsal", "avant-bras", "épaules (deltoïdes)"],
+"espalier-suspension": {"manuel": true, "nom": "Suspension à la barre", "alternative": "etirement-du-flanc-tenu-a-l-espalier", "zones": ["dos", "mobilite"], "muscles": ["grand dorsal", "avant-bras", "épaules (deltoïdes)"],
  "materiel": ["espalier"], "niveau": 1, "categorie": "mobilite", "sollicite": ["epaules"],
  "consignes": ["Attrape la barre de traction, mains largeur d'épaules.", "Laisse-toi pendre bras tendus, pieds touchant le sol au début si besoin.", "Relâche le dos et respire calmement.", "Tiens 10 à 30 secondes, descends doucement."],
  "erreurs": ["Lâcher d'un coup", "Se balancer"]},

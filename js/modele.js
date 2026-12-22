@@ -64,7 +64,8 @@ export const MATERIEL = [
   { id: 'rouleau', nom: 'Rouleau de massage' },
   { id: 'tapis-course', nom: 'Tapis de course connecté' },
   { id: 'step', nom: 'Step (hauteur réglable)' },
-  { id: 'home-trainer', nom: 'Vélo sur home trainer' }
+  { id: 'home-trainer', nom: 'Vélo sur home trainer' },
+  { id: 'barres-dips', nom: 'Barres à dips (2 barres réglables, 93 cm au plus haut)' }
 ];
 
 export function nouveauProfil(id, prenom, couleur) {

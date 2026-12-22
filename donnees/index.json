@@ -3,6 +3,7 @@
  "images": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/",
  "fichiers": [
   "exercices-abdos.json",
+  "exercices-barres-dips.json",
   "exercices-bras.json",
   "exercices-complements.json",
   "exercices-corps-entier.json",
@@ -13,5 +14,5 @@
   "exercices-mobilite.json",
   "exercices-poitrine.json"
  ],
- "total": 487
+ "total": 528
 }

@@ -1,0 +1,1459 @@
+[
+ {
+  "id": "parallel-bar-triceps-dips",
+  "nom": "Parallel Bar Triceps Dips",
+  "zones": [
+   "bras"
+  ],
+  "muscles": [
+   "triceps",
+   "pectoraux",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Une main sur chaque barre, bras tendus, pieds décollés.",
+   "Buste droit, coudes près du corps.",
+   "Descends jusqu'à avoir les coudes à 90°, pas plus bas.",
+   "Remonte en poussant dans les mains."
+  ],
+  "erreurs": [
+   "Descendre trop bas",
+   "Hausser les épaules",
+   "Écarter les coudes"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "bodyweight-triceps-extension",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dips_-_Triceps_Version/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dips_-_Triceps_Version/1.jpg"
+  ],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "parallel-bar-chest-dips",
+  "nom": "Parallel Bar Chest Dips",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "triceps",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Une main sur chaque barre, bras tendus, genoux pliés.",
+   "Penche le buste en avant.",
+   "Descends jusqu'à avoir les bras à l'horizontale.",
+   "Remonte sans à-coup."
+  ],
+  "erreurs": [
+   "Descendre trop bas",
+   "Hausser les épaules"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "neutral-grip-incline-push-up",
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Parallel_Bar_Dip/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Parallel_Bar_Dip/1.jpg"
+  ],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "feet-assisted-dips",
+  "nom": "Feet-Assisted Dips",
+  "zones": [
+   "bras"
+  ],
+  "muscles": [
+   "triceps",
+   "pectoraux",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Une main sur chaque barre, genoux pliés, pieds au sol.",
+   "Descends lentement, coudes vers l'arrière.",
+   "Arrête coudes à 90°.",
+   "Remonte en t'aidant des jambes autant que nécessaire."
+  ],
+  "erreurs": [
+   "Pousser seulement avec les jambes",
+   "Hausser les épaules"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "neutral-grip-incline-push-up",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "negative-dips",
+  "nom": "Negative Dips",
+  "zones": [
+   "bras"
+  ],
+  "muscles": [
+   "triceps",
+   "pectoraux",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Monte en appui bras tendus en t'aidant des pieds.",
+   "Décolle les pieds et descends en 4 à 5 secondes.",
+   "Arrête coudes à 90° et repose les pieds.",
+   "Remonte avec les jambes et recommence."
+  ],
+  "erreurs": [
+   "Se laisser tomber",
+   "Descendre trop bas"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "bodyweight-triceps-extension",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "neutral-grip-incline-push-up",
+  "nom": "Neutral-Grip Incline Push-Up",
+  "zones": [
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "triceps",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Entre les deux barres, une main sur chacune, paumes face à face.",
+   "Recule les pieds : le corps forme une ligne droite.",
+   "Descends la poitrine entre les barres.",
+   "Pousse pour revenir bras tendus."
+  ],
+  "erreurs": [
+   "Creuser le bas du dos",
+   "Descendre trop bas entre les barres"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "bodyweight-triceps-extension",
+  "nom": "Bodyweight Triceps Extension",
+  "zones": [
+   "bras"
+  ],
+  "muscles": [
+   "triceps",
+   "épaules (deltoïdes)",
+   "abdominaux"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Mains sur une seule barre, calée contre un mur, pieds reculés.",
+   "Corps gainé, plie les coudes : le front va vers la barre.",
+   "Garde les coudes serrés.",
+   "Tends les bras pour revenir."
+  ],
+  "erreurs": [
+   "Écarter les coudes",
+   "Casser aux hanches",
+   "Barre non calée"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Body_Tricep_Press/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Body_Tricep_Press/1.jpg"
+  ],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "dip-support-hold",
+  "nom": "Dip Support Hold",
+  "zones": [
+   "epaules",
+   "bras"
+  ],
+  "muscles": [
+   "épaules (deltoïdes)",
+   "triceps",
+   "trapèzes",
+   "abdominaux"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Une main sur chaque barre, bras tendus.",
+   "Décolle les pieds, épaules loin des oreilles.",
+   "Serre le ventre et les fessiers.",
+   "Tiens 10 à 30 secondes en respirant."
+  ],
+  "erreurs": [
+   "S'affaisser dans les épaules",
+   "Bloquer la respiration"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "supported-scapular-shrugs",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "scapular-dips",
+  "nom": "Scapular Dips",
+  "zones": [
+   "epaules",
+   "dos"
+  ],
+  "muscles": [
+   "trapèzes",
+   "épaules (deltoïdes)",
+   "grand dorsal"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "En appui bras tendus, pieds décollés.",
+   "Laisse monter doucement les épaules vers les oreilles.",
+   "Repousse les barres pour les abaisser au maximum.",
+   "Garde les bras tendus tout du long."
+  ],
+  "erreurs": [
+   "Plier les coudes",
+   "Aller trop vite"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "supported-scapular-shrugs",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "bent-knee-inverted-row",
+  "nom": "Bent-Knee Inverted Row",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "milieu du dos",
+   "grand dorsal",
+   "biceps",
+   "trapèzes"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Sous une barre au plus haut, mains un peu plus larges que les épaules.",
+   "Genoux pliés, pieds à plat, corps gainé.",
+   "Tire la poitrine vers la barre, omoplates serrées.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Laisser tomber les hanches",
+   "Tirer avec la nuque"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "straight-leg-inverted-row",
+  "nom": "Straight-Leg Inverted Row",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "milieu du dos",
+   "grand dorsal",
+   "biceps",
+   "trapèzes"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Sous une barre au plus haut, jambes tendues, talons au sol.",
+   "Corps droit des épaules aux talons.",
+   "Tire la poitrine vers la barre.",
+   "Redescends bras tendus, sans relâcher le gainage."
+  ],
+  "erreurs": [
+   "Creuser ou casser le bassin",
+   "Hausser les épaules"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Inverted_Row/0.jpg",
+   "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Inverted_Row/1.jpg"
+  ],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "neutral-grip-inverted-row",
+  "nom": "Neutral-Grip Inverted Row",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "grand dorsal",
+   "milieu du dos",
+   "biceps"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Allongé entre les deux barres, une main sur chacune.",
+   "Paumes face à face, talons au sol, corps gainé.",
+   "Tire les coudes vers les côtes.",
+   "Redescends lentement."
+  ],
+  "erreurs": [
+   "Tirer vers l'intérieur : les barres bougent",
+   "Laisser tomber les hanches"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "underhand-inverted-row",
+  "nom": "Underhand Inverted Row",
+  "zones": [
+   "bras",
+   "dos"
+  ],
+  "muscles": [
+   "biceps",
+   "milieu du dos",
+   "grand dorsal"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Sous une barre, paumes tournées vers toi, largeur d'épaules.",
+   "Genoux pliés ou jambes tendues selon ta force.",
+   "Tire en serrant les coudes près du corps.",
+   "Redescends bras tendus."
+  ],
+  "erreurs": [
+   "Casser les poignets",
+   "Donner un élan avec les hanches"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "feet-elevated-inverted-row",
+  "nom": "Feet-Elevated Inverted Row",
+  "zones": [
+   "dos"
+  ],
+  "muscles": [
+   "milieu du dos",
+   "grand dorsal",
+   "biceps",
+   "trapèzes"
+  ],
+  "materiel": [
+   "barres-dips",
+   "banc"
+  ],
+  "niveau": 3,
+  "categorie": "renforcement",
+  "consignes": [
+   "Sous une barre, talons posés sur le banc.",
+   "Corps droit et gainé.",
+   "Tire la poitrine jusqu'à la barre.",
+   "Redescends en 2 à 3 secondes."
+  ],
+  "erreurs": [
+   "Laisser tomber les hanches",
+   "Banc trop loin ou instable"
+  ],
+  "sollicite": [],
+  "alternativeDouce": "straight-leg-inverted-row",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "parallel-bar-knee-raises",
+  "nom": "Parallel Bar Knee Raises",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "quadriceps"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "En appui bras tendus entre les barres.",
+   "Monte les genoux vers la poitrine en enroulant le bassin.",
+   "Marque un temps d'arrêt.",
+   "Redescends lentement, sans balancer."
+  ],
+  "erreurs": [
+   "Prendre de l'élan",
+   "S'affaisser dans les épaules"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "gainage-planche",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "parallel-bar-leg-raises",
+  "nom": "Parallel Bar Leg Raises",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "quadriceps"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 3,
+  "categorie": "renforcement",
+  "consignes": [
+   "En appui bras tendus, jambes serrées.",
+   "Monte les jambes tendues jusqu'à l'horizontale.",
+   "Garde le ventre serré et le buste droit.",
+   "Redescends en contrôlant."
+  ],
+  "erreurs": [
+   "Creuser le dos",
+   "Balancer les jambes"
+  ],
+  "sollicite": [
+   "epaules",
+   "dos"
+  ],
+  "alternativeDouce": "parallel-bar-knee-raises",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "oblique-knee-raises",
+  "nom": "Oblique Knee Raises",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "quadriceps"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "En appui bras tendus entre les barres.",
+   "Monte les genoux vers la droite, puis redescends.",
+   "Recommence vers la gauche.",
+   "Garde les épaules basses et fixes."
+  ],
+  "erreurs": [
+   "Tourner les épaules",
+   "Aller trop vite"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "gainage-lateral",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "supported-bicycle-kicks",
+  "nom": "Supported Bicycle Kicks",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "quadriceps"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "En appui bras tendus entre les barres.",
+   "Monte un genou pendant que l'autre jambe s'allonge.",
+   "Alterne comme sur un vélo, à rythme calme.",
+   "Garde le buste droit."
+  ],
+  "erreurs": [
+   "Balancer le buste",
+   "S'affaisser dans les épaules"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "gainage-planche",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "tuck-hold",
+  "nom": "Tuck Hold",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "En appui bras tendus entre les barres.",
+   "Monte les genoux à hauteur de hanches.",
+   "Tiens 10 à 20 secondes en respirant.",
+   "Repose les pieds doucement."
+  ],
+  "erreurs": [
+   "Bloquer la respiration",
+   "Laisser descendre les genoux"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "gainage-planche",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "l-sit-hold",
+  "nom": "L-Sit Hold",
+  "zones": [
+   "abdos"
+  ],
+  "muscles": [
+   "abdominaux",
+   "quadriceps",
+   "épaules (deltoïdes)",
+   "triceps"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 3,
+  "categorie": "renforcement",
+  "consignes": [
+   "En appui bras tendus, épaules basses.",
+   "Monte les jambes tendues à l'horizontale.",
+   "Tiens 5 à 15 secondes.",
+   "Si le dos creuse, plie les genoux."
+  ],
+  "erreurs": [
+   "Arrondir les épaules",
+   "Forcer si le dos tire"
+  ],
+  "sollicite": [
+   "epaules",
+   "dos"
+  ],
+  "alternativeDouce": "tuck-hold",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "supported-squat",
+  "nom": "Supported Squat",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "fessiers"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout entre les barres, une main sur chacune.",
+   "Descends les fesses en arrière, talons au sol.",
+   "Aide-toi des mains juste ce qu'il faut.",
+   "Remonte en poussant dans les talons."
+  ],
+  "erreurs": [
+   "Genoux qui rentrent",
+   "Se suspendre aux barres"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "squat-tenu-a-l-espalier",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "supported-reverse-lunge",
+  "nom": "Supported Reverse Lunge",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "fessiers",
+   "ischio-jambiers"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Debout entre les barres, une main sur chacune.",
+   "Recule un pied et plie les deux genoux.",
+   "Garde le buste droit et le genou avant au-dessus du pied.",
+   "Reviens en poussant dans le talon avant, puis alterne."
+  ],
+  "erreurs": [
+   "Genou avant qui rentre",
+   "Pas trop court"
+  ],
+  "sollicite": [
+   "genoux",
+   "tfl"
+  ],
+  "alternativeDouce": "squat-tenu-a-l-espalier",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "supported-single-leg-deadlift",
+  "nom": "Supported Single-Leg Deadlift",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "fessiers"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 2,
+  "categorie": "renforcement",
+  "consignes": [
+   "Une main sur une barre, en équilibre sur une jambe, genou souple.",
+   "Penche le buste en avant, l'autre jambe part en arrière.",
+   "Garde le dos plat et le bassin de face.",
+   "Remonte en serrant la fesse, puis change de côté."
+  ],
+  "erreurs": [
+   "Dos rond",
+   "Bassin qui s'ouvre"
+  ],
+  "sollicite": [
+   "ischios"
+  ],
+  "alternativeDouce": "pont-fessier",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "supported-single-leg-calf-raise",
+  "nom": "Supported Single-Leg Calf Raise",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "mollets"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "renforcement",
+  "consignes": [
+   "Mains sur les barres, debout sur un pied.",
+   "Monte sur la pointe le plus haut possible.",
+   "Tiens 1 seconde en haut.",
+   "Redescends lentement, puis change de jambe."
+  ],
+  "erreurs": [
+   "Rebondir en bas",
+   "Tirer sur les bras"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "supported-high-knees-march",
+  "nom": "Supported High Knees March",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "abdominaux",
+   "mollets"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "cardio",
+  "consignes": [
+   "Debout entre les barres, mains posées légèrement.",
+   "Monte un genou à hauteur de hanche, puis l'autre.",
+   "Reste grand, ventre serré.",
+   "Accélère un peu au fil des secondes."
+  ],
+  "erreurs": [
+   "Se pencher en arrière",
+   "Taper des pieds"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "supported-heel-kicks",
+  "nom": "Supported Heel Kicks",
+  "zones": [
+   "corps-entier",
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "mollets"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "cardio",
+  "consignes": [
+   "Debout entre les barres, mains posées légèrement.",
+   "Ramène un talon vers la fesse, puis l'autre, sans sauter.",
+   "Garde les genoux vers le bas.",
+   "Trouve un rythme régulier."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Sauter dès le début"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "supported-front-leg-swings",
+  "nom": "Supported Front Leg Swings",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "fessiers",
+   "quadriceps"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Une main sur une barre, debout sur une jambe.",
+   "Balance l'autre jambe d'avant en arrière, sans forcer.",
+   "Augmente l'amplitude petit à petit.",
+   "10 à 15 balancements, puis change de côté."
+  ],
+  "erreurs": [
+   "Balancer trop haut trop vite",
+   "Cambrer le dos"
+  ],
+  "sollicite": [
+   "ischios"
+  ],
+  "alternativeDouce": "supported-hip-circles",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "supported-side-leg-swings",
+  "nom": "Supported Side Leg Swings",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "adducteurs",
+   "abducteurs (moyen fessier)"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Face à une barre, les deux mains dessus.",
+   "Balance une jambe de gauche à droite devant toi.",
+   "Garde le bassin de face.",
+   "10 à 15 balancements, puis change de jambe."
+  ],
+  "erreurs": [
+   "Tourner le buste",
+   "Forcer l'amplitude"
+  ],
+  "sollicite": [
+   "tfl"
+  ],
+  "alternativeDouce": "supported-hip-circles",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "supported-hip-circles",
+  "nom": "Supported Hip Circles",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "fessiers",
+   "abducteurs (moyen fessier)"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Une main sur une barre, debout sur une jambe.",
+   "Monte l'autre genou, ouvre-le sur le côté, puis repose.",
+   "Dessine un cercle lent et contrôlé.",
+   "8 cercles dans chaque sens, puis change de jambe."
+  ],
+  "erreurs": [
+   "Pencher le buste",
+   "Aller trop vite"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "supported-scapular-shrugs",
+  "nom": "Supported Scapular Shrugs",
+  "zones": [
+   "mobilite",
+   "epaules"
+  ],
+  "muscles": [
+   "trapèzes",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Entre les barres, mains en appui, pieds au sol.",
+   "Garde les bras tendus et une partie du poids sur les jambes.",
+   "Laisse monter les épaules, puis abaisse-les.",
+   "10 à 15 mouvements lents."
+  ],
+  "erreurs": [
+   "Plier les coudes",
+   "Mettre tout le poids sur les bras"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "supported-ankle-rocks",
+  "nom": "Supported Ankle Rocks",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "mollets"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Mains sur les barres, pieds largeur de bassin.",
+   "Monte sur les pointes, puis bascule sur les talons.",
+   "Garde les jambes presque tendues.",
+   "15 à 20 bascules lentes."
+  ],
+  "erreurs": [
+   "Plier les hanches",
+   "Aller trop vite"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "supported-single-leg-balance",
+  "nom": "Supported Single-Leg Balance",
+  "zones": [
+   "jambes"
+  ],
+  "muscles": [
+   "mollets",
+   "abducteurs (moyen fessier)"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "equilibre",
+  "consignes": [
+   "Debout entre les barres, mains juste au-dessus.",
+   "Lève un pied et stabilise-toi.",
+   "Touche les barres seulement si tu perds l'équilibre.",
+   "20 à 30 secondes par jambe."
+  ],
+  "erreurs": [
+   "Bloquer le genou",
+   "Regarder ses pieds"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "supported-deep-squat-hold",
+  "nom": "Supported Deep Squat Hold",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "adducteurs",
+   "fessiers",
+   "quadriceps"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "mobilite",
+  "consignes": [
+   "Face à une barre calée, tiens-la à deux mains.",
+   "Descends en squat aussi bas que c'est confortable.",
+   "Écarte doucement les genoux, dos long.",
+   "Tiens 20 à 30 secondes en respirant."
+  ],
+  "erreurs": [
+   "Décoller les talons",
+   "Forcer sur les genoux"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "supported-hip-circles",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "supported-lat-stretch",
+  "nom": "Supported Lat Stretch",
+  "zones": [
+   "mobilite",
+   "dos"
+  ],
+  "muscles": [
+   "grand dorsal",
+   "milieu du dos",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Mains sur une barre, recule les pieds.",
+   "Pousse les fesses en arrière, buste vers le sol.",
+   "Laisse descendre la poitrine entre les bras.",
+   "Tiens 20 à 30 secondes en respirant."
+  ],
+  "erreurs": [
+   "Creuser le bas du dos",
+   "Forcer sur les épaules"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "kneeling-chest-stretch",
+  "nom": "Kneeling Chest Stretch",
+  "zones": [
+   "mobilite",
+   "poitrine"
+  ],
+  "muscles": [
+   "pectoraux",
+   "épaules (deltoïdes)"
+  ],
+  "materiel": [
+   "barres-dips",
+   "tapis-sol"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "À genoux à côté d'une barre, avant-bras posé dessus.",
+   "Tourne doucement le buste du côté opposé.",
+   "Garde l'épaule basse.",
+   "Tiens 20 à 30 secondes, puis change de côté."
+  ],
+  "erreurs": [
+   "Forcer dans l'épaule",
+   "Cambrer le dos"
+  ],
+  "sollicite": [
+   "epaules"
+  ],
+  "alternativeDouce": "etirement-des-pectoraux-au-montant-de-l-espalier",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "supported-quad-stretch",
+  "nom": "Supported Quad Stretch",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Une main sur une barre, debout sur une jambe.",
+   "Attrape l'autre cheville et ramène le talon vers la fesse.",
+   "Garde les genoux côte à côte.",
+   "Tiens 20 à 30 secondes, puis change de jambe."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Tirer fort sur le genou"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "supported-hip-flexor-stretch",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "supported-hip-flexor-stretch",
+  "nom": "Supported Hip Flexor Stretch",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "quadriceps",
+   "fessiers"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Mains sur les barres, un pied loin derrière, talon décollé.",
+   "Serre la fesse de la jambe arrière.",
+   "Avance un peu le bassin, buste droit.",
+   "Tiens 20 à 30 secondes, puis change de côté."
+  ],
+  "erreurs": [
+   "Cambrer le dos",
+   "Pencher le buste"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "supported-hamstring-stretch",
+  "nom": "Supported Hamstring Stretch",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "ischio-jambiers",
+   "mollets"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Mains sur les barres, un talon posé devant, jambe tendue.",
+   "Penche le buste en avant, dos plat.",
+   "Arrête dès que ça tire doucement.",
+   "Tiens 20 à 30 secondes, puis change de jambe."
+  ],
+  "erreurs": [
+   "Arrondir le dos",
+   "Faire des à-coups"
+  ],
+  "sollicite": [
+   "ischios"
+  ],
+  "alternativeDouce": "supported-calf-stretch",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "supported-calf-stretch",
+  "nom": "Supported Calf Stretch",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "mollets"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Mains sur les barres, un pied loin derrière.",
+   "Garde le talon arrière au sol, jambe tendue.",
+   "Avance le bassin jusqu'à sentir le mollet.",
+   "Tiens 20 à 30 secondes, puis change de jambe."
+  ],
+  "erreurs": [
+   "Décoller le talon",
+   "Tourner le pied vers l'extérieur"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "supported-figure-four-stretch",
+  "nom": "Supported Figure-Four Stretch",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "fessiers",
+   "abducteurs (moyen fessier)"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Mains sur les barres, une cheville posée sur l'autre genou.",
+   "Descends les fesses en arrière, comme pour t'asseoir.",
+   "Garde le dos long.",
+   "Tiens 20 à 30 secondes, puis change de côté."
+  ],
+  "erreurs": [
+   "Appuyer sur le genou",
+   "Arrondir le dos"
+  ],
+  "sollicite": [
+   "genoux"
+  ],
+  "alternativeDouce": "supported-hip-circles",
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "supported-adductor-stretch",
+  "nom": "Supported Adductor Stretch",
+  "zones": [
+   "mobilite",
+   "jambes"
+  ],
+  "muscles": [
+   "adducteurs"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Face à une barre, mains dessus, pieds très écartés.",
+   "Plie un peu un genou, l'autre jambe reste tendue.",
+   "Garde les deux pieds à plat.",
+   "Tiens 20 à 30 secondes, puis change de côté."
+  ],
+  "erreurs": [
+   "Genou qui rentre",
+   "Descendre trop bas"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ },
+ {
+  "id": "supported-side-bend-stretch",
+  "nom": "Supported Side Bend Stretch",
+  "zones": [
+   "mobilite",
+   "dos",
+   "abdos"
+  ],
+  "muscles": [
+   "grand dorsal",
+   "abdominaux"
+  ],
+  "materiel": [
+   "barres-dips"
+  ],
+  "niveau": 1,
+  "categorie": "etirement",
+  "consignes": [
+   "Debout, une main sur la barre à côté de toi.",
+   "Lève l'autre bras et penche-toi vers la barre.",
+   "Garde le bassin de face.",
+   "Tiens 20 secondes, puis change de côté."
+  ],
+  "erreurs": [
+   "Pencher le buste en avant",
+   "Bloquer la respiration"
+  ],
+  "sollicite": [],
+  "alternativeDouce": null,
+  "images": [],
+  "source": {
+   "nom": "MotivFit",
+   "licence": "domaine public"
+  }
+ }
+]
